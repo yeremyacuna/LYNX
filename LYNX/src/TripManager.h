@@ -29,9 +29,8 @@ private:
         return a.getTripId() < b.getTripId();
     }
 
-    // NOTA: se le agrego desempate por tripId. Sin esto, dos viajes con el
-    // MISMO precio se pisarian entre si al insertarlos en el AVLTree (el
-    // arbol trata claves iguales como "actualizar", no como "insertar aparte")
+    /* desempate por tripId.Sino dos viajes con el
+    MISMO precio se pisarian al insertarlos en el AVLTree */
     static bool tripPriceLess(const Trip& a, const Trip& b)
     {
         if (a.getPrice() != b.getPrice())

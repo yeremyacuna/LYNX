@@ -124,8 +124,9 @@ private:
         return balancear(nodo);
     }
 
+
+    // -----FUNCION NUEVA PARA ADMIIIN---------
     // recorre podando ramas que quedan FUERA del rango [minimo, maximo]
-    // mais rapido que recorrer todo el arbol y filtrar despues
     void enRangoHelper(NodoAVL* nodo, const T& minimo, const T& maximo, vector<T>& resultado) const {
         if (nodo == nullptr) return;
 
