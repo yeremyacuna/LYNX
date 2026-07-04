@@ -4,6 +4,7 @@
 #include "../include/Stack.h"
 #include "../include/AdvancedSorts.h"
 #include "../include/SearchAlgorithms.h"
+#include "../include/AVLTree.h"
 #include "Trip.h"
 #include "AuthManager.h"
 #include <iostream>
@@ -28,9 +29,14 @@ private:
         return a.getTripId() < b.getTripId();
     }
 
+    // NOTA: se le agrego desempate por tripId. Sin esto, dos viajes con el
+    // MISMO precio se pisarian entre si al insertarlos en el AVLTree (el
+    // arbol trata claves iguales como "actualizar", no como "insertar aparte")
     static bool tripPriceLess(const Trip& a, const Trip& b)
     {
-        return a.getPrice() < b.getPrice();
+        if (a.getPrice() != b.getPrice())
+            return a.getPrice() < b.getPrice();
+        return a.getTripId() < b.getTripId();
     }
 
     static bool tripPriceGreater(const Trip& a, const Trip& b)
@@ -288,12 +294,12 @@ public:
         int n = 0;
         Trip* arr = historyToArray(n);
 
-        if (!arr) 
+        if (!arr)
             return 0;
 
         int count = 0;
         for (int i = 0; i < n; i++) {
-            if (arr[i].getStatus() == "completado") 
+            if (arr[i].getStatus() == "completado")
                 count++;
         }
 
@@ -306,12 +312,12 @@ public:
         int n = 0;
         Trip* arr = historyToArray(n);
 
-        if (!arr) 
+        if (!arr)
             return 0;
 
         int count = 0;
         for (int i = 0; i < n; i++) {
-            if (arr[i].getStatus() == "cancelado") 
+            if (arr[i].getStatus() == "cancelado")
                 count++;
         }
 
@@ -509,7 +515,7 @@ public:
         vector<Trip> trips = exportAllTrips();
         int n = (int)trips.size();
 
-        if (n <= 1) 
+        if (n <= 1)
             return trips;
 
         Trip* arr = trips.data();
@@ -555,14 +561,29 @@ public:
         return trips[pos];
     }
 
-   
+    /* AVLTree con TODOS los viajes (en espera + activos + historial),
+    indexados por precio, y devuelve solo los que caen dentro de
+    [precioMin, precioMax] (ambos incluidos)*/
+    vector<Trip> buscarViajesPorRangoPrecio(float precioMin, float precioMax)
+    {
+        vector<Trip> todos = exportAllTrips();
+
+        AVLTree<Trip> arbol(tripPriceLess);
+        for (int i = 0; i < (int)todos.size(); i++)
+            arbol.insertar(todos[i]);
+
+        Trip minimo; minimo.setPrice(precioMin); minimo.setTripId("");
+        Trip maximo; maximo.setPrice(precioMax); maximo.setTripId("~"); // '~' > cualquier ID real, asegura inclusividad
+
+        return arbol.buscarEnRango(minimo, maximo);
+    }
 
     // exportar todos los viajes
     vector<Trip> exportAllTrips()
     {
         vector<Trip> trips;
 
-        waitingQueue.forEach([&](Trip t){
+        waitingQueue.forEach([&](Trip t) {
             trips.push_back(t);
             });
 
