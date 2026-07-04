@@ -27,6 +27,8 @@ private:
     string rutaAdmins;
     string rutaTrips;
     string rutaPasswordsBin;
+    string rutaCitiesCSV;
+    string rutaConnectionsCSV;
 
     struct PasswordRecordBin {      // para hacer binarios necesito chars asi que arreglo de charcitos para guardar
         char tipo[16];
@@ -49,6 +51,20 @@ private:
         {
             partes.push_back(parte);
         }
+        return partes;
+    }
+
+    vector<string> dividirLineaCSV(const string& linea)
+    {
+        vector<string> partes;
+        stringstream cinString(linea);
+        string parte; //temp
+
+        while (getline(cinString, parte, ','))
+        {
+            partes.push_back(parte);
+        }
+
         return partes;
     }
 
@@ -104,6 +120,22 @@ public:
         string password;
     };
 
+    struct City
+    {
+        string id;
+        string name;
+        string country;
+    };
+
+    struct Connection {
+        string idfrom;
+        string idto;
+        string from;
+        string to;
+        double weight;   // distancia (km) u otro coste
+    };
+
+
     FileManager() {
         separador = '|';
         rutaDrivers = "assets/drivers.txt";
@@ -111,6 +143,8 @@ public:
         rutaAdmins = "assets/admins.txt";
         rutaTrips = "assets/trips.txt";
         rutaPasswordsBin = "assets/passwords.bin";
+        rutaCitiesCSV = "assets/cities.csv";
+        rutaConnectionsCSV = "assets/connections.csv";
     }
 
 
@@ -122,6 +156,8 @@ public:
         rutaAdmins = "assets/admins.txt";
         rutaTrips = "assets/trips.txt";
         rutaPasswordsBin = "assets/passwords.bin";
+        rutaCitiesCSV = "assets/cities.csv";
+        rutaConnectionsCSV = "assets/connections.csv";
     }
 
     ~FileManager()
@@ -634,7 +670,11 @@ public:
         usernamesUsados.push_back("Salvador");
         passwordsUsados.push_back("tyranitar");
 
-        int idContador = 4; // pa que no agarre nuestros passwords y users
+        listaDeAdmins.push_back({ "ADM-04", "Edson", "mendiolaza" });
+        usernamesUsados.push_back("Edson");
+        passwordsUsados.push_back("mendiolaza");
+
+        int idContador = 5; // pa que no agarre nuestros passwords y users
 
         for (int i = 0; i < 111; i++) {
             // generar el ID secuencial 
@@ -664,6 +704,107 @@ public:
 
         return guardarAdminsTXT(listaDeAdmins);
 
+    }
+
+
+    //  Formato de cada linea csv cities:
+    //  id,city,city_ascii,country
+    vector<City> leerCitiesCSV()
+    {
+        vector<City> listaDeCiudades;
+        std::ifstream MyFile(rutaCitiesCSV);   // MyFile: como esta con ifstream, sirve para leer
+
+        if (!MyFile.is_open()) {
+
+            std::ofstream crearArchivo(rutaCitiesCSV); // crea si no existe o no lo abre o no lee
+            crearArchivo.close();   // crea y cierra
+
+            MyFile.open(rutaCitiesCSV);
+
+            std::cout << "[ALERTA] El archivo se acaba de crear: " << rutaCitiesCSV << "\n";
+            return listaDeCiudades;
+        }
+
+        std::string linea;
+        while (getline(MyFile, linea))
+        {
+            if (linea.empty())
+                continue;
+
+            vector<string> c = dividirLineaCSV(linea);
+
+            
+            if ((int)c.size() < 4)
+            {
+                cout << "[PELIGRO] Línea incompleta, se omite.\n";
+                continue;
+            }
+
+            if (c[0] == "id")
+                continue;
+
+            City cit;
+            cit.id = c[0]; // id
+            cit.name = c[2]; // city_ascii
+            cit.country = c[3]; // country
+
+            listaDeCiudades.push_back(cit);
+        }
+
+        MyFile.close();
+        cout << "[OK] " << listaDeCiudades.size() << " ciudades leídas de: " << rutaCitiesCSV << "\n";
+        return listaDeCiudades;
+    }
+
+    //  Formato de cada linea en trips.txt:
+    // from_id, from_city_assqui, to_id, to_city_assqui, distance_km
+    vector<Connection> leerConnectionsCSV()
+    {
+        vector<Connection> listaDeConexiones;
+        std::ifstream MyFile(rutaConnectionsCSV);   // MyFile: como esta con ifstream, sirve para leer
+
+        if (!MyFile.is_open()) {
+
+            std::ofstream crearArchivo(rutaConnectionsCSV); // crea si no existe o no lo abre o no lee
+            crearArchivo.close();   // crea y cierra
+
+            MyFile.open(rutaConnectionsCSV);
+
+            std::cout << "[ALERTA] El archivo se acaba de crear: " << rutaConnectionsCSV << "\n";
+            return listaDeConexiones;
+        }
+
+        string linea; int i = 1;
+        while (getline(MyFile, linea)) {
+
+            if (linea.empty()) 
+                continue;
+
+            vector<string> c = dividirLineaCSV(linea);
+
+            
+            if ((int)c.size() <5)
+            {
+                cout << "[PELIGRO] Línea incompleta, se omite.\n";
+                continue;
+            }
+
+            if (c[0] == "from_id")
+                continue;
+
+            Connection con;
+            con.idfrom = c[0];  // id from city
+            con.from = c[1];       // from_city_ascii
+            con.idto = c[2]; // id to city
+            con.to = c[3];            // to_city_ascii
+            con.weight = stod(c[4]);  // distance_km
+
+            listaDeConexiones.push_back(con);
+        }
+
+        MyFile.close();
+        cout << "[OK] " << listaDeConexiones.size() << " conexiones leídas de: " << rutaConnectionsCSV << "\n";
+        return listaDeConexiones;
     }
 
 };

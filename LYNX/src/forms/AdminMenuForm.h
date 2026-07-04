@@ -3,6 +3,7 @@
 #include "../library/FormsStatus.h"
 #include "../AuthManager.h"    
 #include "../TripManager.h" 
+#include "../../include/FileManager.h"
 #include "../../include/AdvancedOrders.h"
 #include <msclr/marshal_cppstd.h> 
 
@@ -28,10 +29,12 @@ namespace LYNX {
 		}
 
        
-		AdminMenuForm(AuthManager* auth, TripManager* trips, String^ adminId, String^ adminUsername)
+		AdminMenuForm(AuthManager* auth, TripManager* trips, FileManager* file, String^ adminId, String^ adminUsername)
 		{
 			this->authManager = auth;
 			this->tripManager = trips;
+            this->fileManager = file;
+
             this->adminId = adminId;
             this->adminUsername = adminUsername;
 			InitializeComponent();
@@ -48,6 +51,7 @@ namespace LYNX {
 	private:
 		AuthManager* authManager = nullptr;
 		TripManager* tripManager = nullptr;
+        FileManager* fileManager = nullptr;
 
         String^ adminId = "";
         String^ adminUsername = "";
@@ -125,7 +129,7 @@ namespace LYNX {
     private: System::Windows::Forms::Button^ btnMaximo;
     private: System::Windows::Forms::Button^ btnBuscarDeListado;
     private: System::Windows::Forms::TextBox^ txtIDViajeBuscar;
-private: System::Windows::Forms::Button^ btnOrden3;
+    private: System::Windows::Forms::Button^ btnOrden3;
 
     private: System::ComponentModel::Container^ components;
 
@@ -727,9 +731,9 @@ private: System::Windows::Forms::Button^ btnOrden3;
             this->onlineChip->Font = (gcnew System::Drawing::Font(L"Segoe UI", 9, System::Drawing::FontStyle::Bold));
             this->onlineChip->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(194)), static_cast<System::Int32>(static_cast<System::Byte>(239)),
                 static_cast<System::Int32>(static_cast<System::Byte>(113)));
-            this->onlineChip->Location = System::Drawing::Point(1271, 32);
+            this->onlineChip->Location = System::Drawing::Point(1213, 34);
             this->onlineChip->Name = L"onlineChip";
-            this->onlineChip->Size = System::Drawing::Size(190, 34);
+            this->onlineChip->Size = System::Drawing::Size(248, 34);
             this->onlineChip->TabIndex = 2;
             this->onlineChip->Text = L"Online";
             this->onlineChip->TextAlign = System::Drawing::ContentAlignment::MiddleCenter;
@@ -1807,12 +1811,17 @@ private: System::Windows::Forms::Button^ btnOrden3;
 
             vector<Trip> viajes = tripManager->getAllTripsSortedById();
 
+            if (fileManager != nullptr)
+            {
+                fileManager->guardarTripsTXT(viajes);
+            }
+
             if (viajes.size() == 0) {
                 rtbListado->Text = L"Sin viajes registrados.";
                 return;
             }
 
-            String^ texto = L"============== LISTA DE VIAJES ==============\n\n";
+            String^ texto = L"================================== LISTA DE VIAJES ==================================\n\n";
 
             for (int i = 0; i < (int)viajes.size(); i++) {
                 Trip t = viajes[i];

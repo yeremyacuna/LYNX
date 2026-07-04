@@ -102,7 +102,7 @@ public:
 
         return tripId + " | " + origin + " -> " + destination +
             " | S/ " + precio.str() +
-            " | " + status + "|\n"
+            " | " + status + " |\n"
             "Conductor: " + driverName +
             " | Fecha: " + date;
     }

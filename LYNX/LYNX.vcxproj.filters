@@ -111,6 +111,9 @@
     <ClInclude Include="include\AdvancedOrders.h">
       <Filter>include</Filter>
     </ClInclude>
+    <ClInclude Include="include\GraphAdjacencyList.h">
+      <Filter>include</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">
@@ -159,6 +162,12 @@
     </None>
     <None Include="docs\sync-branches.ps1">
       <Filter>docs</Filter>
+    </None>
+    <None Include="assets\cities.csv">
+      <Filter>assets</Filter>
+    </None>
+    <None Include="assets\connections.csv">
+      <Filter>assets</Filter>
     </None>
   </ItemGroup>
   <ItemGroup>

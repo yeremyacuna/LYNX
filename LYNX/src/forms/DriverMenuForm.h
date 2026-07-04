@@ -121,10 +121,10 @@ namespace LYNX {
 	private: System::Windows::Forms::Panel^ historyPanel;
 	private: System::Windows::Forms::Label^ historyTitle;
 	private: System::Windows::Forms::ListView^ historyListView;
-	private: System::Windows::Forms::Label^ label4;
-	private: System::Windows::Forms::Label^ label1;
-	private: System::Windows::Forms::Label^ lblMarco1;
-	private: System::Windows::Forms::Label^ lblMarco2;
+
+
+
+
 	private: System::Windows::Forms::PictureBox^ pictureBoxIcon;
 	private: System::Windows::Forms::Label^ lblLYNX;
 	private: System::Windows::Forms::Panel^ pnlTopBar;
@@ -174,6 +174,13 @@ private: System::Windows::Forms::Label^ lblColour;
 private: System::Windows::Forms::Label^ lblBrand;
 
 private: System::Windows::Forms::Label^ lblModel;
+private: System::Windows::Forms::Label^ lblInvisible1;
+private: System::Windows::Forms::Label^ label1;
+private: System::Windows::Forms::Label^ label2;
+private: System::Windows::Forms::Label^ label3;
+private: System::Windows::Forms::Label^ label5;
+private: System::Windows::Forms::Label^ label4;
+
 
 
 
@@ -250,13 +257,15 @@ private: System::Windows::Forms::Label^ lblModel;
 			this->btnLeft = (gcnew System::Windows::Forms::Button());
 			this->historyListView = (gcnew System::Windows::Forms::ListView());
 			this->historyTitle = (gcnew System::Windows::Forms::Label());
-			this->label4 = (gcnew System::Windows::Forms::Label());
-			this->label1 = (gcnew System::Windows::Forms::Label());
-			this->lblMarco1 = (gcnew System::Windows::Forms::Label());
-			this->lblMarco2 = (gcnew System::Windows::Forms::Label());
 			this->pictureBoxIcon = (gcnew System::Windows::Forms::PictureBox());
 			this->lblLYNX = (gcnew System::Windows::Forms::Label());
 			this->pnlTopBar = (gcnew System::Windows::Forms::Panel());
+			this->lblInvisible1 = (gcnew System::Windows::Forms::Label());
+			this->label1 = (gcnew System::Windows::Forms::Label());
+			this->label2 = (gcnew System::Windows::Forms::Label());
+			this->label3 = (gcnew System::Windows::Forms::Label());
+			this->label5 = (gcnew System::Windows::Forms::Label());
+			this->label4 = (gcnew System::Windows::Forms::Label());
 			this->topPanel->SuspendLayout();
 			this->profilePanel->SuspendLayout();
 			this->lastTripPanel->SuspendLayout();
@@ -275,15 +284,17 @@ private: System::Windows::Forms::Label^ lblModel;
 			// 
 			// topPanel
 			// 
+			this->topPanel->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Left)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->topPanel->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
 				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->topPanel->Controls->Add(this->earningsButton);
 			this->topPanel->Controls->Add(this->statusButton);
 			this->topPanel->Controls->Add(this->onlineChip);
 			this->topPanel->Controls->Add(this->topTitle);
-			this->topPanel->Location = System::Drawing::Point(28, 108);
+			this->topPanel->Location = System::Drawing::Point(-2, 90);
 			this->topPanel->Name = L"topPanel";
-			this->topPanel->Size = System::Drawing::Size(1422, 97);
+			this->topPanel->Size = System::Drawing::Size(1487, 97);
 			this->topPanel->TabIndex = 0;
 			// 
 			// earningsButton
@@ -317,25 +328,27 @@ private: System::Windows::Forms::Label^ lblModel;
 			// 
 			// onlineChip
 			// 
+			this->onlineChip->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Left)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->onlineChip->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(38)), static_cast<System::Int32>(static_cast<System::Byte>(54)),
 				static_cast<System::Int32>(static_cast<System::Byte>(43)));
 			this->onlineChip->Font = (gcnew System::Drawing::Font(L"Segoe UI", 9, System::Drawing::FontStyle::Bold));
 			this->onlineChip->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(194)), static_cast<System::Int32>(static_cast<System::Byte>(239)),
 				static_cast<System::Int32>(static_cast<System::Byte>(113)));
-			this->onlineChip->Location = System::Drawing::Point(1192, 24);
+			this->onlineChip->Location = System::Drawing::Point(1209, 28);
 			this->onlineChip->Name = L"onlineChip";
-			this->onlineChip->Size = System::Drawing::Size(190, 34);
+			this->onlineChip->Size = System::Drawing::Size(255, 34);
 			this->onlineChip->TabIndex = 2;
 			this->onlineChip->Text = L"Online";
 			this->onlineChip->TextAlign = System::Drawing::ContentAlignment::MiddleCenter;
 			// 
 			// topTitle
 			// 
-			this->topTitle->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 24, System::Drawing::FontStyle::Bold));
+			this->topTitle->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 30, System::Drawing::FontStyle::Bold));
 			this->topTitle->ForeColor = System::Drawing::Color::White;
-			this->topTitle->Location = System::Drawing::Point(25, 24);
+			this->topTitle->Location = System::Drawing::Point(19, 17);
 			this->topTitle->Name = L"topTitle";
-			this->topTitle->Size = System::Drawing::Size(517, 38);
+			this->topTitle->Size = System::Drawing::Size(1181, 55);
 			this->topTitle->TabIndex = 0;
 			this->topTitle->Text = L"Centro de control ";
 			// 
@@ -347,9 +360,9 @@ private: System::Windows::Forms::Label^ lblModel;
 			this->profilePanel->Controls->Add(this->profileInfo);
 			this->profilePanel->Controls->Add(this->profileName);
 			this->profilePanel->Controls->Add(this->profileTitle);
-			this->profilePanel->Location = System::Drawing::Point(28, 224);
+			this->profilePanel->Location = System::Drawing::Point(0, 201);
 			this->profilePanel->Name = L"profilePanel";
-			this->profilePanel->Size = System::Drawing::Size(426, 342);
+			this->profilePanel->Size = System::Drawing::Size(434, 395);
 			this->profilePanel->TabIndex = 1;
 			// 
 			// lastTripPanel
@@ -471,9 +484,9 @@ private: System::Windows::Forms::Label^ lblModel;
 			this->queuePanel->Controls->Add(this->panel2);
 			this->queuePanel->Controls->Add(this->panel1);
 			this->queuePanel->Controls->Add(this->gainsTitle);
-			this->queuePanel->Location = System::Drawing::Point(486, 224);
+			this->queuePanel->Location = System::Drawing::Point(479, 202);
 			this->queuePanel->Name = L"queuePanel";
-			this->queuePanel->Size = System::Drawing::Size(560, 342);
+			this->queuePanel->Size = System::Drawing::Size(583, 394);
 			this->queuePanel->TabIndex = 2;
 			// 
 			// panel4
@@ -632,9 +645,9 @@ private: System::Windows::Forms::Label^ lblModel;
 			this->vehiclePanel->Controls->Add(this->vehicleText);
 			this->vehiclePanel->Controls->Add(this->vehicleName);
 			this->vehiclePanel->Controls->Add(this->vehicleTitle);
-			this->vehiclePanel->Location = System::Drawing::Point(1078, 224);
+			this->vehiclePanel->Location = System::Drawing::Point(1108, 202);
 			this->vehiclePanel->Name = L"vehiclePanel";
-			this->vehiclePanel->Size = System::Drawing::Size(372, 342);
+			this->vehiclePanel->Size = System::Drawing::Size(372, 394);
 			this->vehiclePanel->TabIndex = 3;
 			// 
 			// lblYear
@@ -803,9 +816,9 @@ private: System::Windows::Forms::Label^ lblModel;
 			this->manualPanel->Controls->Add(this->tbOrigin);
 			this->manualPanel->Controls->Add(this->manualStartLabel);
 			this->manualPanel->Controls->Add(this->manualTitle);
-			this->manualPanel->Location = System::Drawing::Point(28, 598);
+			this->manualPanel->Location = System::Drawing::Point(0, 613);
 			this->manualPanel->Name = L"manualPanel";
-			this->manualPanel->Size = System::Drawing::Size(728, 264);
+			this->manualPanel->Size = System::Drawing::Size(740, 305);
 			this->manualPanel->TabIndex = 4;
 			// 
 			// btnPremium
@@ -955,9 +968,9 @@ private: System::Windows::Forms::Label^ lblModel;
 			this->historyPanel->Controls->Add(this->btnLeft);
 			this->historyPanel->Controls->Add(this->historyListView);
 			this->historyPanel->Controls->Add(this->historyTitle);
-			this->historyPanel->Location = System::Drawing::Point(788, 598);
+			this->historyPanel->Location = System::Drawing::Point(788, 613);
 			this->historyPanel->Name = L"historyPanel";
-			this->historyPanel->Size = System::Drawing::Size(662, 264);
+			this->historyPanel->Size = System::Drawing::Size(692, 305);
 			this->historyPanel->TabIndex = 5;
 			// 
 			// lblprice
@@ -1045,58 +1058,6 @@ private: System::Windows::Forms::Label^ lblModel;
 			this->historyTitle->TabIndex = 0;
 			this->historyTitle->Text = L"Historial del conductor";
 			// 
-			// label4
-			// 
-			this->label4->BackColor = System::Drawing::Color::Red;
-			this->label4->Font = (gcnew System::Drawing::Font(L"Segoe UI", 9, System::Drawing::FontStyle::Bold));
-			this->label4->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(194)), static_cast<System::Int32>(static_cast<System::Byte>(239)),
-				static_cast<System::Int32>(static_cast<System::Byte>(113)));
-			this->label4->Location = System::Drawing::Point(21, 884);
-			this->label4->Name = L"label4";
-			this->label4->Size = System::Drawing::Size(1443, 34);
-			this->label4->TabIndex = 16;
-			this->label4->TextAlign = System::Drawing::ContentAlignment::MiddleCenter;
-			this->label4->Visible = false;
-			// 
-			// label1
-			// 
-			this->label1->BackColor = System::Drawing::Color::Red;
-			this->label1->Font = (gcnew System::Drawing::Font(L"Segoe UI", 9, System::Drawing::FontStyle::Bold));
-			this->label1->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(194)), static_cast<System::Int32>(static_cast<System::Byte>(239)),
-				static_cast<System::Int32>(static_cast<System::Byte>(113)));
-			this->label1->Location = System::Drawing::Point(27, 72);
-			this->label1->Name = L"label1";
-			this->label1->Size = System::Drawing::Size(1443, 34);
-			this->label1->TabIndex = 15;
-			this->label1->TextAlign = System::Drawing::ContentAlignment::MiddleCenter;
-			this->label1->Visible = false;
-			// 
-			// lblMarco1
-			// 
-			this->lblMarco1->BackColor = System::Drawing::Color::Red;
-			this->lblMarco1->Font = (gcnew System::Drawing::Font(L"Segoe UI", 9, System::Drawing::FontStyle::Bold));
-			this->lblMarco1->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(194)), static_cast<System::Int32>(static_cast<System::Byte>(239)),
-				static_cast<System::Int32>(static_cast<System::Byte>(113)));
-			this->lblMarco1->Location = System::Drawing::Point(-1, 72);
-			this->lblMarco1->Name = L"lblMarco1";
-			this->lblMarco1->Size = System::Drawing::Size(28, 850);
-			this->lblMarco1->TabIndex = 14;
-			this->lblMarco1->TextAlign = System::Drawing::ContentAlignment::MiddleCenter;
-			this->lblMarco1->Visible = false;
-			// 
-			// lblMarco2
-			// 
-			this->lblMarco2->BackColor = System::Drawing::Color::Red;
-			this->lblMarco2->Font = (gcnew System::Drawing::Font(L"Segoe UI", 9, System::Drawing::FontStyle::Bold));
-			this->lblMarco2->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(194)), static_cast<System::Int32>(static_cast<System::Byte>(239)),
-				static_cast<System::Int32>(static_cast<System::Byte>(113)));
-			this->lblMarco2->Location = System::Drawing::Point(1454, 72);
-			this->lblMarco2->Name = L"lblMarco2";
-			this->lblMarco2->Size = System::Drawing::Size(28, 850);
-			this->lblMarco2->TabIndex = 13;
-			this->lblMarco2->TextAlign = System::Drawing::ContentAlignment::MiddleCenter;
-			this->lblMarco2->Visible = false;
-			// 
 			// pictureBoxIcon
 			// 
 			this->pictureBoxIcon->BackColor = System::Drawing::Color::Transparent;
@@ -1134,17 +1095,73 @@ private: System::Windows::Forms::Label^ lblModel;
 			this->pnlTopBar->Size = System::Drawing::Size(1517, 78);
 			this->pnlTopBar->TabIndex = 17;
 			// 
+			// lblInvisible1
+			// 
+			this->lblInvisible1->BackColor = System::Drawing::Color::Red;
+			this->lblInvisible1->Location = System::Drawing::Point(-2, 76);
+			this->lblInvisible1->Name = L"lblInvisible1";
+			this->lblInvisible1->Size = System::Drawing::Size(1487, 14);
+			this->lblInvisible1->TabIndex = 22;
+			this->lblInvisible1->Visible = false;
+			// 
+			// label1
+			// 
+			this->label1->BackColor = System::Drawing::Color::Red;
+			this->label1->Location = System::Drawing::Point(-5, 187);
+			this->label1->Name = L"label1";
+			this->label1->Size = System::Drawing::Size(1487, 14);
+			this->label1->TabIndex = 23;
+			this->label1->Visible = false;
+			// 
+			// label2
+			// 
+			this->label2->BackColor = System::Drawing::Color::Red;
+			this->label2->Location = System::Drawing::Point(434, 190);
+			this->label2->Name = L"label2";
+			this->label2->Size = System::Drawing::Size(44, 409);
+			this->label2->TabIndex = 24;
+			this->label2->Visible = false;
+			// 
+			// label3
+			// 
+			this->label3->BackColor = System::Drawing::Color::Red;
+			this->label3->Location = System::Drawing::Point(1063, 192);
+			this->label3->Name = L"label3";
+			this->label3->Size = System::Drawing::Size(44, 418);
+			this->label3->TabIndex = 25;
+			this->label3->Visible = false;
+			// 
+			// label5
+			// 
+			this->label5->BackColor = System::Drawing::Color::Red;
+			this->label5->Location = System::Drawing::Point(-7, 597);
+			this->label5->Name = L"label5";
+			this->label5->Size = System::Drawing::Size(1487, 14);
+			this->label5->TabIndex = 26;
+			this->label5->Visible = false;
+			// 
+			// label4
+			// 
+			this->label4->BackColor = System::Drawing::Color::Red;
+			this->label4->Location = System::Drawing::Point(742, 599);
+			this->label4->Name = L"label4";
+			this->label4->Size = System::Drawing::Size(44, 418);
+			this->label4->TabIndex = 27;
+			this->label4->Visible = false;
+			// 
 			// DriverMenuForm
 			// 
 			this->AutoScaleDimensions = System::Drawing::SizeF(6, 13);
 			this->AutoScaleMode = System::Windows::Forms::AutoScaleMode::Font;
 			this->BackColor = System::Drawing::SystemColors::Control;
 			this->ClientSize = System::Drawing::Size(1480, 920);
-			this->Controls->Add(this->pnlTopBar);
 			this->Controls->Add(this->label4);
+			this->Controls->Add(this->label5);
+			this->Controls->Add(this->label3);
+			this->Controls->Add(this->label2);
 			this->Controls->Add(this->label1);
-			this->Controls->Add(this->lblMarco1);
-			this->Controls->Add(this->lblMarco2);
+			this->Controls->Add(this->lblInvisible1);
+			this->Controls->Add(this->pnlTopBar);
 			this->Controls->Add(this->historyPanel);
 			this->Controls->Add(this->manualPanel);
 			this->Controls->Add(this->vehiclePanel);
@@ -1927,5 +1944,6 @@ private: System::Void btnUpdate_Click_1(System::Object^ sender, System::EventArg
 		update = false;
 	}
 }
+
 };
 }

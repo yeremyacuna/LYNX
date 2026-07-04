@@ -73,7 +73,6 @@ namespace LYNX {
 	private: System::Windows::Forms::Label^ lblMarco4;
 	private: System::Windows::Forms::Label^ lblMarco3;
 	private: System::Windows::Forms::TableLayoutPanel^ tlpOptions;
-
 	private: System::ComponentModel::Container^ components;
 		
 		// WINDOWS INITIALIZE
@@ -195,7 +194,7 @@ namespace LYNX {
 				static_cast<System::Int32>(static_cast<System::Byte>(109)));
 			this->btnEnter->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnEnter->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
-			this->btnEnter->Location = System::Drawing::Point(650, 572);
+			this->btnEnter->Location = System::Drawing::Point(649, 572);
 			this->btnEnter->Name = L"btnEnter";
 			this->btnEnter->Size = System::Drawing::Size(191, 44);
 			this->btnEnter->TabIndex = 7;
@@ -322,7 +321,7 @@ namespace LYNX {
 			this->tlpOptions->ColumnStyles->Add((gcnew System::Windows::Forms::ColumnStyle(System::Windows::Forms::SizeType::Percent, 45.38308F)));
 			this->tlpOptions->Controls->Add(this->lblAviso1, 0, 0);
 			this->tlpOptions->Controls->Add(this->llblAviso2, 1, 0);
-			this->tlpOptions->Location = System::Drawing::Point(530, 635);
+			this->tlpOptions->Location = System::Drawing::Point(528, 635);
 			this->tlpOptions->Name = L"tlpOptions";
 			this->tlpOptions->RowCount = 1;
 			this->tlpOptions->RowStyles->Add((gcnew System::Windows::Forms::RowStyle(System::Windows::Forms::SizeType::Percent, 100)));
@@ -702,15 +701,6 @@ namespace LYNX {
 				this->Hide();
 				// this->Close();
 			}
-
-
-
-
-
-
-
-
-
 
 
 

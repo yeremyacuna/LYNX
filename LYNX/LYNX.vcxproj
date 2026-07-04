@@ -122,6 +122,7 @@
     <ClInclude Include="include\AdvancedSorts.h" />
     <ClInclude Include="include\FileManager.h" />
     <ClInclude Include="include\DoublyLinkedList.h" />
+    <ClInclude Include="include\GraphAdjacencyList.h" />
     <ClInclude Include="include\HashTable.h" />
     <ClInclude Include="include\Heap.h" />
     <ClInclude Include="include\LinkedList.h" />
@@ -177,6 +178,8 @@
     <None Include="..\.github\workflows\release-exe.yml" />
     <None Include="..\.gitignore" />
     <None Include="..\README.md" />
+    <None Include="assets\cities.csv" />
+    <None Include="assets\connections.csv" />
     <None Include="assets\passwords.bin" />
     <None Include="docs\sync-branches.ps1" />
   </ItemGroup>

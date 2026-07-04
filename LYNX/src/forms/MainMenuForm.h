@@ -37,11 +37,15 @@ namespace LYNX {
 
 			// CARGAR TODOS LOS VIAJES
 			LoadTripsFromFile();
+			tripManager->sanitizeTripIds();
+			fileManager->guardarTripsTXT(tripManager->exportAllTrips());
 
 			formlg = gcnew LoginPassengerForm(authManager, tripManager, 1);
 			formrg = gcnew RegisterPassengerForm(authManager, tripManager, 1);
 			formvr = gcnew VehicleRegisterForm(authManager, tripManager);
 
+			// CARGAR GRAPH
+			tripManager->loadCityGraph(*fileManager);
 
 			// CENTRAR TODO
 			this->CenterToScreen();
@@ -546,6 +550,7 @@ namespace LYNX {
 			if (fileManager == nullptr) return;
 			std::vector<Trip> trips = fileManager->leerTripsTXT(); 
 			
+
 			for (int i = 0; i < (int)trips.size(); i++)
 			{
 				std::string status = trips[i].getStatus();
@@ -564,7 +569,7 @@ namespace LYNX {
 				}
 			}
 
-			tripManager->rebuildTripCounter();
+			tripManager->rebuildTripCounter(); tripManager->syncUsedTripIds();
 		}
 
 		//
@@ -819,7 +824,8 @@ namespace LYNX {
 				// Crea el menu de admin
 				formadminmenu = gcnew AdminMenuForm(
 					authManager,
-					tripManager,
+					tripManager, 
+					fileManager, 
 					formlg->loggedAdminId,
 					formlg->loggedAdminUsername
 				);

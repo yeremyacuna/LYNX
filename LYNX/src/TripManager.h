@@ -2,12 +2,17 @@
 #include "../include/Queue.h"
 #include "../include/DoublyLinkedList.h"
 #include "../include/Stack.h"
+#include "../include/GraphAdjacencyList.h"
 #include "../include/AdvancedSorts.h"
 #include "../include/SearchAlgorithms.h"
 #include "Trip.h"
 #include "AuthManager.h"
+#include <unordered_map>
+#include <unordered_set>
 #include <iostream>
 #include <string>
+#include <algorithm>
+
 using namespace std;
 
 //  TripManager
@@ -22,6 +27,13 @@ private:
     DoublyLinkedList<Trip> activeTrips;
     Stack<Trip> history;
     int tripCounter;
+
+    Graph<string> cityGraph;
+    vector<string> cityNames;
+    
+    unordered_map<string, string> cityIdByDisplayName;
+    unordered_set<string> usedTripIds;
+    bool graphLoaded;
 
     static bool tripIdLess(const Trip& a, const Trip& b)
     {
@@ -50,10 +62,17 @@ private:
         }
     }
 
-    // Genera ID unico: TRP-10001, TRP-10002
+    // Genera ID unico: TRP-00001, TRP-00002
     string generateId() {
-        return "TRP-" + to_string(10000 + (++tripCounter));
+        tripCounter++;
+
+        std::ostringstream line;
+        line << "TRP-" << std::setw(5) << std::setfill('0') << tripCounter;
+
+        return line.str();
     }
+
+    
 
     // Copia el Stack a un arreglo sin destruirlo (para poder recorrerlo)
     Trip* historyToArray(int& n) {
@@ -77,7 +96,10 @@ private:
     }
 
 public:
-    TripManager() : tripCounter(0) {}
+    TripManager(): tripCounter(0), cityGraph(7000, false), graphLoaded(false) {
+        
+
+    }
 
     // Acceso a las estructuras (las usa AdministratorMenu)
     Queue<Trip>& getWaitingQueue() { return waitingQueue; }
@@ -88,7 +110,15 @@ public:
     int getTotalHistoryTrips() { return history.getSize(); }
 
     // previewNextTripId: muestra cual seria el proximo id sin consumirlo todavia
-    string previewNextTripId() const { return "TRP-" + to_string(10000 + tripCounter + 1); }
+    string previewNextTripId() const {
+        std::ostringstream out;
+        out << "TRP-"
+            << std::setw(5)
+            << std::setfill('0')
+            << (tripCounter + 1);
+
+        return out.str();
+    }
 
     // reconstruir contador de viajes o ids para el file trip
     void rebuildTripCounter() {
@@ -120,7 +150,7 @@ public:
     // si no hay conductor, guarda "Por asignar" y deja driverDni vacio
     Trip createTrip(string origin, string destination, int tipo, float km,
         string driverName, string driverDni, string passengerDni, string date) {
-        Trip t(generateId(), origin, destination, 0.0f, driverName, driverDni, passengerDni, date);
+        Trip t(generateUniqueTripId(), origin, destination, 0.0f, driverName, driverDni, passengerDni, date);
         t.setTipe(tipo);
         t.setPrice(t.calcPrice(tipo, km));
         t.setStatus("pendiente");
@@ -135,7 +165,7 @@ public:
 
     Trip createTrip2(string origin, string destination, int tipo, float km,
         string driverName, string driverDni, string passengerDni, string date) {
-        Trip t(generateId(), origin, destination, 0.0f, driverName, driverDni, passengerDni, date);
+        Trip t(generateUniqueTripId(), origin, destination, 0.0f, driverName, driverDni, passengerDni, date);
         t.setTipe(tipo);
         t.setPrice(t.calcPrice(tipo, km));
         t.setStatus("completado");
@@ -260,6 +290,126 @@ public:
         }
 
         delete[] arr;
+    }
+
+    bool tripIdExists(string id)
+    {
+        bool exists = false;
+
+        waitingQueue.forEach([&](Trip t) {
+            if (t.getTripId() == id)
+                exists = true;
+            });
+
+        for (int i = 0; i < activeTrips.getSize(); i++) {
+            if (activeTrips.get(i).getTripId() == id)
+                exists = true;
+        }
+
+        int n = 0;
+        Trip* historial = historyToArray(n);
+
+        for (int i = 0; i < n; i++) {
+            if (historial[i].getTripId() == id)
+                exists = true;
+        }
+
+        delete[] historial;
+        return exists;
+    }
+
+    string generateUniqueTripId()
+    {
+        string id;
+
+        do
+        {
+            id = generateId();
+        } while (usedTripIds.find(id) != usedTripIds.end());
+
+        usedTripIds.insert(id);
+        return id;
+    }
+
+    void sanitizeTripIds()
+    {
+        vector<Trip> trips = exportAllTrips();
+        vector<string> usedIds;
+
+        rebuildTripCounter();
+        syncUsedTripIds();
+
+        for (int i = 0; i < (int)trips.size(); i++)
+        {
+            string currentId = trips[i].getTripId();
+            bool duplicated = false;
+
+            for (int j = 0; j < (int)usedIds.size(); j++)
+            {
+                if (usedIds[j] == currentId)
+                {
+                    duplicated = true;
+                    break;
+                }
+            }
+
+            if (currentId == "" || duplicated)
+            {
+                string newId;
+
+                do
+                {
+                    newId = generateId();
+                } while (std::find(usedIds.begin(), usedIds.end(), newId) != usedIds.end());
+
+                trips[i].setTripId(newId);
+                usedIds.push_back(newId);
+            }
+            else
+            {
+                usedIds.push_back(currentId);
+            }
+        }
+
+
+        waitingQueue.clear();
+        activeTrips.clear();
+        history.clear();
+
+        for (int i = 0; i < (int)trips.size(); i++)
+        {
+            string status = trips[i].getStatus();
+
+            if (status == "pendiente")
+            {
+                waitingQueue.enqueue(trips[i]);
+            }
+            else if (status == "en_curso")
+            {
+                activeTrips.pushBack(trips[i]);
+            }
+            else
+            {
+                history.push(trips[i]);
+            }
+        }
+
+        rebuildTripCounter();
+    }
+
+    void syncUsedTripIds()
+    {
+        usedTripIds.clear();
+
+        vector<Trip> trips = exportAllTrips();
+
+        for (int i = 0; i < (int)trips.size(); i++)
+        {
+            if (trips[i].getTripId() != "")
+            {
+                usedTripIds.insert(trips[i].getTripId());
+            }
+        }
     }
 
     //  LAMBDAS
@@ -433,77 +583,6 @@ public:
 
 
 
-
-    /*
-    void sortTripsByPriceHeapSort(vector<Trip>& tripVector) // Pasamos por referencia &
-    {
-        int n = (int)tripVector.size();
-
-        if (n <= 1)
-            return;
-
-        // usamos el vector directamente, no necesitamos toArray()
-        Trip* arr = tripVector.data();
-
-        //  HeapSort con comparador para el precio (Trip)
-        AdvancedSorts<Trip>::heapSort(arr, n, [](const Trip& a, const Trip& b)
-            {
-                // ordenar por PRECIO (mayor a menor)
-                return a.getPrice() > b.getPrice();
-            }
-        );
-
-    }
-
-    void sortTripsByIDHeapSort(vector<Trip>& tripVector) // Pasamos por referencia &
-    {
-        int n = (int)tripVector.size();
-
-        if (n <= 1)
-            return;
-
-        // usamos el vector directamente, no necesitamos toArray()
-        Trip* arr = tripVector.data();
-
-        //  HeapSort con comparador para el precio (Trip)
-        AdvancedSorts<Trip>::heapSort(arr, n, [](const Trip& a, const Trip& b)
-            {
-                // ordenar por PRECIO (mayor a menor)
-                return a.getTripId() > b.getTripId();
-            }
-        );
-
-    }
-
-
-    bool searchTripsByIDBinary(vector<Trip>& tripVector, string code)
-    {
-        int n = (int)tripVector.size();
-
-        if (n <= 1)
-            return;
-
-        Trip objetivo;
-        objetivo.setTripId(code);
-
-        // usamos el vector directamente, no necesitamos toArray()
-        Trip* arr = tripVector.data();
-
-        int pos = SearchAlgorithms<Trip>::binarySearchRecursive(arr, tripVector.size(), objetivo,
-            [](const Trip& a, const Trip& b) {
-                return a.getTripId() < b.getTripId();
-            }
-        );
-
-        return pos;
-    }
-
-    */
-
-
-
-
-
     vector<Trip> getAllTripsSortedByPrice()
     {
         vector<Trip> trips = exportAllTrips();
@@ -582,5 +661,159 @@ public:
         return trips;
     }
 
+    // cargar datos y construit graph
+    void loadCityGraph(FileManager& file)
+    {
+        if (graphLoaded)
+            return;
 
+        cityGraph.clear();
+        cityNames.clear();
+        cityIdByDisplayName.clear();
+   
+        vector<FileManager::City> ciudades = file.leerCitiesCSV();
+        vector<FileManager::Connection> conexiones = file.leerConnectionsCSV();
+        
+        // Hash para encontrar una ciudad en tiempo O(1)
+        unordered_map<string, int> cityIndexById;
+        cityIndexById.reserve(ciudades.size() * 2); // reservar
+
+        for (int i = 0; i < (int)ciudades.size(); i++)
+        {
+            string displayName = ciudades[i].name;
+            int graphIndex = cityGraph.addVertex(ciudades[i].id);
+
+            if (graphIndex != -1)
+            {
+                cityNames.push_back(displayName);
+                cityIdByDisplayName[displayName] = ciudades[i].id;
+                cityIndexById[ciudades[i].id] = graphIndex;
+            }
+        }
+
+
+        for (int i = 0; i < (int)conexiones.size(); i++)
+        {
+            auto itFrom = cityIndexById.find(conexiones[i].idfrom);
+            auto itTo = cityIndexById.find(conexiones[i].idto);
+
+            if (itFrom != cityIndexById.end() &&  itTo != cityIndexById.end())
+            {
+                int weightInHundredMeters = (int)(conexiones[i].weight * 100.0 + 0.5);
+                cityGraph.addEdge(itFrom->second, itTo->second, weightInHundredMeters);
+            }
+        }
+        
+        graphLoaded = true;
+
+        cout << "[OK] Grafo cargado correctamente.";
+        cout << " Ciudades: "
+            << cityGraph.getSize()
+            << "\n";
+    }
+
+    // validar si existe ciudad
+    bool cityExists(string city)
+    {
+        return cityIdByDisplayName.find(city) != cityIdByDisplayName.end();
+    }
+
+    // calcular distance
+    double calculateDistance(string origen, string destino)
+    {
+        if (!graphLoaded)
+            return -1;
+
+        auto originIt = cityIdByDisplayName.find(origen);
+        auto destinationIt = cityIdByDisplayName.find(destino);
+
+        if (originIt == cityIdByDisplayName.end() || destinationIt == cityIdByDisplayName.end())
+            return -1;
+
+        int from = cityGraph.findVertex(originIt->second);
+        int to = cityGraph.findVertex(destinationIt->second);
+
+        if (from == -1 || to == -1)
+            return -1;
+
+        int distance = cityGraph.dijkstraDistance(from, to);
+
+        if (distance == -1)
+            return -1;
+
+        return distance / 100.0;
+    }
+
+    void printCityGraph()
+    {
+        cityGraph.print();
+
+    }
+   
+    // getters 
+    Graph<string>& getCityGraph()
+    {
+        return cityGraph;
+    }
+
+    int getCityIndex(string city)
+    {
+        auto cityIt = cityIdByDisplayName.find(city);
+
+        if (cityIt == cityIdByDisplayName.end())
+            return -1;
+
+        return cityGraph.findVertex(cityIt->second);
+    }
+
+    vector<string> getCityNames()
+    {
+        return cityNames;
+    }
+
+    struct RouteResult
+    {
+        bool originExists;
+        bool destinationExists;
+        bool connected;
+        double kilometers;
+
+        RouteResult()
+        {
+            originExists = false;
+            destinationExists = false;
+            connected = false;
+            kilometers = -1.0;
+        }
+    };
+
+    RouteResult validateRoute(string origen, string destino)
+    {
+        RouteResult result;
+
+        auto originIt = cityIdByDisplayName.find(origen);
+        auto destinationIt = cityIdByDisplayName.find(destino);
+
+        result.originExists = originIt != cityIdByDisplayName.end();
+        result.destinationExists = destinationIt != cityIdByDisplayName.end();
+
+        if (!result.originExists || !result.destinationExists)
+            return result;
+
+        int from = cityGraph.findVertex(originIt->second);
+        int to = cityGraph.findVertex(destinationIt->second);
+
+        if (from == -1 || to == -1)
+            return result;
+
+        int distance = cityGraph.dijkstraDistance(from, to);
+
+        if (distance == -1)
+            return result;
+
+        result.connected = true;
+        result.kilometers = distance / 100.0;
+
+        return result;
+    }
 };
