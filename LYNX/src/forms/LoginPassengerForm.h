@@ -702,8 +702,6 @@ namespace LYNX {
 				// this->Close();
 			}
 
-
-
 			// linkerlabelClick
 			System::Void llRegister_LinkClicked(System::Object^ sender, System::Windows::Forms::LinkLabelLinkClickedEventArgs^ e) {
 				this->switchToRegister = true;

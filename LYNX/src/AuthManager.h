@@ -8,6 +8,7 @@
 #include "../include/FileManager.h"
 #include "../include/Heap.h"
 #include "../include/AdvancedSorts.h"
+#include "../include/AVLTree.h"
 #include "Passenger.h"
 #include "Driver.h"
 #include "Trip.h"
@@ -422,7 +423,7 @@ public:
     }
 
     // crearme una copia de passenger list
-    LinkedList<Passenger>* copyPassengerList() 
+    LinkedList<Passenger>* copyPassengerList()
     {
         LinkedList<Passenger>* copia = new LinkedList<Passenger>();
         for (int i = 0; i < passengerList->getSize(); i++)
@@ -581,7 +582,7 @@ public:
 
 
     // PASAJEROS
-    
+
     /*
     // userExists (old): verifica si ya existe un pasajero con ese DNI
     bool userExists(string dni) { return indexOfUser(dni) != -1; }
@@ -617,7 +618,7 @@ public:
         Passenger p;
         if (!hashPasajeros.buscar(dni, p)) return false;
         return p.login(dni, password);
-        
+
         /*
         int i = indexOfUser(dni);
         if (i == -1)
@@ -786,7 +787,7 @@ public:
     }
 
     // updatePassengerData: cambia nombre y contra de un pasajero ya registrado
-    void updateDriverData(string dni,string b, string c, string p, string m, int y) {
+    void updateDriverData(string dni, string b, string c, string p, string m, int y) {
         int i = indexOfDriver(dni);
         if (i == -1) return;
         Driver d = driverList->get(i);
@@ -856,7 +857,7 @@ public:
 
         Driver* arr = list->toArray();
 
-        AdvancedSorts<Driver>::shellSort(arr,n,
+        AdvancedSorts<Driver>::shellSort(arr, n,
             [](const Driver& a, const Driver& b)
             {
                 return a.getRating() < b.getRating();
@@ -873,7 +874,7 @@ public:
     void sortDriversByRatingHeap()
     {
         int n = driverList->getSize();
-        if (n <= 1) 
+        if (n <= 1)
             return;
 
         // el lambda compare
@@ -882,7 +883,7 @@ public:
             };
 
         // Como le pasamos al template un tipo que no tiene nombre ? Usando decltype().Esta palabra clave significa "declare type"
-        Heap<Driver, decltype(compararRating)> 
+        Heap<Driver, decltype(compararRating)>
             heap(n, compararRating);
 
         for (int i = 0; i < n; i++) {
@@ -908,7 +909,7 @@ public:
 
         Driver* arr = driverList->toArray();
 
-        AdvancedSorts<Driver>::heapSort(arr, n,[](const Driver& a, const Driver& b) 
+        AdvancedSorts<Driver>::heapSort(arr, n, [](const Driver& a, const Driver& b)
             {
                 if (a.getRating() != b.getRating())
                     return a.getRating() > b.getRating();
@@ -931,7 +932,7 @@ public:
 
         Driver* arr = driverList->toArray();
 
-        auto compare =[](const Driver& a, const Driver& b)
+        auto compare = [](const Driver& a, const Driver& b)
             {
                 if (a.getRating() != b.getRating())
                     return a.getRating() > b.getRating();
@@ -939,7 +940,7 @@ public:
                 return a.getTotalTrips() > b.getTotalTrips();
             };
 
-        Heap<Driver, decltype(compare)> 
+        Heap<Driver, decltype(compare)>
             heap(n, compare);
 
         heap.buildHeap(arr, n);
@@ -981,10 +982,29 @@ public:
         return best;
     }
 
+    /* Comparador para indexar Driver por RATING en el AVLTree
+    Desempate por DNI*/
+    static bool driverRatingLess(const Driver& a, const Driver& b)
+    {
+        if (a.getRating() != b.getRating())
+            return a.getRating() < b.getRating();
+        return a.getDni() < b.getDni();
+    }
 
+    /* AVLTree con todos los conductores (indexados por rating) y
+    devuelve solo los que caen en [ratingMin, ratingMax] como buscarViajesPorRangoPrecio*/
+    vector<Driver> buscarConductoresPorRangoRating(float ratingMin, float ratingMax)
+    {
+        AVLTree<Driver> arbol(driverRatingLess);
 
+        for (int i = 0; i < driverList->getSize(); i++)
+            arbol.insertar(driverList->get(i));
 
+        Driver minimo; minimo.setRating(ratingMin); minimo.setDni("");
+        Driver maximo; maximo.setRating(ratingMax); maximo.setDni("~"); // '~' > cualquier DNI real
 
+        return arbol.buscarEnRango(minimo, maximo);
+    }
 
     // ADMINS
     bool adminExists(string id) { return indexOfAdmin(id) != -1; }
@@ -1041,7 +1061,7 @@ public:
 
     // LAMBDA 3: usa filter() de LinkedList para obtener solo conductores disponibles
     LinkedList<Driver>* getConductoresDisponibles() {
-        return driverList->filter([](Driver d) { return d.getIsAvailable(); }); 
+        return driverList->filter([](Driver d) { return d.getIsAvailable(); });
     }
 
     /* LAMBDA 4: encola un viaje solo si el pasajero existe, con Queue::enqueueIf

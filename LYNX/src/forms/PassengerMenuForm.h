@@ -1556,7 +1556,6 @@ namespace LYNX {
 					this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::None;
 					this->WindowState = System::Windows::Forms::FormWindowState::Maximized;
 					FormsStatus::isFullscreen = true;
-					cout << "F11 activado";
 
 					// ACTUALIZAR PANELES EXISTENTES A FULLSCREEN
 					for (int i = 0; i < flowLayoutPnlHistorialDeViajes->Controls->Count; i++) {

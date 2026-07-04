@@ -19,14 +19,14 @@ namespace LYNX {
     using namespace System::Data;
     using namespace System::Drawing;
 
-	public ref class AdminMenuForm : public System::Windows::Forms::Form
-	{
-	public:
-		AdminMenuForm(void)
-		{
-			InitializeComponent();
-			ConfigureForm();
-		}
+    public ref class AdminMenuForm : public System::Windows::Forms::Form
+    {
+    public:
+        AdminMenuForm(void)
+        {
+            InitializeComponent();
+            ConfigureForm();
+        }
 
        
 		AdminMenuForm(AuthManager* auth, TripManager* trips, FileManager* file, String^ adminId, String^ adminUsername)
@@ -37,9 +37,9 @@ namespace LYNX {
 
             this->adminId = adminId;
             this->adminUsername = adminUsername;
-			InitializeComponent();
-			ConfigureForm();
-		}
+            InitializeComponent();
+            ConfigureForm();
+        }
 
     protected:
         ~AdminMenuForm()
@@ -55,7 +55,7 @@ namespace LYNX {
 
         String^ adminId = "";
         String^ adminUsername = "";
-		
+
 
         // COMPONENTES
            // Cuadros de conteo
@@ -131,11 +131,21 @@ namespace LYNX {
     private: System::Windows::Forms::TextBox^ txtIDViajeBuscar;
     private: System::Windows::Forms::Button^ btnOrden3;
 
+           // Busqueda de viajes por rango de precio
+    private: System::Windows::Forms::TextBox^ txtPrecioMin;
+    private: System::Windows::Forms::TextBox^ txtPrecioMax;
+    private: System::Windows::Forms::Button^ btnBuscarRangoPrecio;
+
+           // Busqueda de conductores por rango de rating
+    private: System::Windows::Forms::TextBox^ txtRatingMin;
+    private: System::Windows::Forms::TextBox^ txtRatingMax;
+    private: System::Windows::Forms::Button^ btnBuscarRangoRating;
+
     private: System::ComponentModel::Container^ components;
 
-        // WINDOWS INITIALIZE
+           // WINDOWS INITIALIZE
     private:
-    #pragma region Windows Form Designer generated code
+#pragma region Windows Form Designer generated code
         void InitializeComponent(void)
         {
             this->pnlTarjetaViajes = (gcnew System::Windows::Forms::Panel());
@@ -164,6 +174,12 @@ namespace LYNX {
             this->btnOrden2 = (gcnew System::Windows::Forms::Button());
             this->rtbListado = (gcnew System::Windows::Forms::RichTextBox());
             this->txtIDViajeBuscar = (gcnew System::Windows::Forms::TextBox());
+            this->txtPrecioMin = (gcnew System::Windows::Forms::TextBox());
+            this->txtPrecioMax = (gcnew System::Windows::Forms::TextBox());
+            this->btnBuscarRangoPrecio = (gcnew System::Windows::Forms::Button());
+            this->txtRatingMin = (gcnew System::Windows::Forms::TextBox());
+            this->txtRatingMax = (gcnew System::Windows::Forms::TextBox());
+            this->btnBuscarRangoRating = (gcnew System::Windows::Forms::Button());
             this->lblInvisible1 = (gcnew System::Windows::Forms::Label());
             this->pnlTopBar = (gcnew System::Windows::Forms::Panel());
             this->pictureBoxIcon = (gcnew System::Windows::Forms::PictureBox());
@@ -418,6 +434,12 @@ namespace LYNX {
             this->pnlListados->Controls->Add(this->btnOrden2);
             this->pnlListados->Controls->Add(this->rtbListado);
             this->pnlListados->Controls->Add(this->txtIDViajeBuscar);
+            this->pnlListados->Controls->Add(this->txtPrecioMin);
+            this->pnlListados->Controls->Add(this->txtPrecioMax);
+            this->pnlListados->Controls->Add(this->btnBuscarRangoPrecio);
+            this->pnlListados->Controls->Add(this->txtRatingMin);
+            this->pnlListados->Controls->Add(this->txtRatingMax);
+            this->pnlListados->Controls->Add(this->btnBuscarRangoRating);
             this->pnlListados->Location = System::Drawing::Point(609, 208);
             this->pnlListados->Name = L"pnlListados";
             this->pnlListados->Size = System::Drawing::Size(871, 456);
@@ -443,8 +465,7 @@ namespace LYNX {
             // 
             // btnBuscarDeListado
             // 
-            this->btnBuscarDeListado->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Left)
-                | System::Windows::Forms::AnchorStyles::Right));
+            this->btnBuscarDeListado->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Left));
             this->btnBuscarDeListado->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(57)),
                 static_cast<System::Int32>(static_cast<System::Byte>(107)), static_cast<System::Int32>(static_cast<System::Byte>(239)));
             this->btnBuscarDeListado->Cursor = System::Windows::Forms::Cursors::Hand;
@@ -460,6 +481,90 @@ namespace LYNX {
             this->btnBuscarDeListado->Visible = false;
             this->btnBuscarDeListado->Click += gcnew System::EventHandler(this, &AdminMenuForm::btnBuscarDeListado_Click);
             // 
+            // txtPrecioMin
+            this->txtPrecioMin->BorderStyle = System::Windows::Forms::BorderStyle::FixedSingle;
+            this->txtPrecioMin->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+            this->txtPrecioMin->ForeColor = System::Drawing::Color::Gray;
+            this->txtPrecioMin->Location = System::Drawing::Point(545, 93);
+            this->txtPrecioMin->Name = L"txtPrecioMin";
+            this->txtPrecioMin->Size = System::Drawing::Size(85, 24);
+            this->txtPrecioMin->TabIndex = 11;
+            this->txtPrecioMin->Text = L"Precio min";
+            this->txtPrecioMin->Visible = false;
+            this->txtPrecioMin->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtPrecioMin_Enter);
+            this->txtPrecioMin->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtPrecioMin_Leave);
+
+            // txtPrecioMax
+            this->txtPrecioMax->BorderStyle = System::Windows::Forms::BorderStyle::FixedSingle;
+            this->txtPrecioMax->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+            this->txtPrecioMax->ForeColor = System::Drawing::Color::Gray;
+            this->txtPrecioMax->Location = System::Drawing::Point(637, 93);
+            this->txtPrecioMax->Name = L"txtPrecioMax";
+            this->txtPrecioMax->Size = System::Drawing::Size(85, 24);
+            this->txtPrecioMax->TabIndex = 12;
+            this->txtPrecioMax->Text = L"Precio max";
+            this->txtPrecioMax->Visible = false;
+            this->txtPrecioMax->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtPrecioMax_Enter);
+            this->txtPrecioMax->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtPrecioMax_Leave);
+
+            // btnBuscarRangoPrecio
+            this->btnBuscarRangoPrecio->BackColor = System::Drawing::Color::FromArgb(57, 107, 239);
+            this->btnBuscarRangoPrecio->Cursor = System::Windows::Forms::Cursors::Hand;
+            this->btnBuscarRangoPrecio->FlatAppearance->BorderSize = 0;
+            this->btnBuscarRangoPrecio->FlatStyle = System::Windows::Forms::FlatStyle::Flat;
+            this->btnBuscarRangoPrecio->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 8, System::Drawing::FontStyle::Bold));
+            this->btnBuscarRangoPrecio->ForeColor = System::Drawing::Color::White;
+            this->btnBuscarRangoPrecio->Location = System::Drawing::Point(729, 92);
+            this->btnBuscarRangoPrecio->Name = L"btnBuscarRangoPrecio";
+            this->btnBuscarRangoPrecio->Size = System::Drawing::Size(120, 26);
+            this->btnBuscarRangoPrecio->TabIndex = 13;
+            this->btnBuscarRangoPrecio->Text = L"Buscar rango";
+            this->btnBuscarRangoPrecio->UseVisualStyleBackColor = false;
+            this->btnBuscarRangoPrecio->Visible = false;
+            this->btnBuscarRangoPrecio->Click += gcnew System::EventHandler(this, &AdminMenuForm::btnBuscarRangoPrecio_Click);
+
+            // txtRatingMin
+            this->txtRatingMin->BorderStyle = System::Windows::Forms::BorderStyle::FixedSingle;
+            this->txtRatingMin->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+            this->txtRatingMin->ForeColor = System::Drawing::Color::Gray;
+            this->txtRatingMin->Location = System::Drawing::Point(545, 93);
+            this->txtRatingMin->Name = L"txtRatingMin";
+            this->txtRatingMin->Size = System::Drawing::Size(85, 24);
+            this->txtRatingMin->TabIndex = 14;
+            this->txtRatingMin->Text = L"Rating min";
+            this->txtRatingMin->Visible = false;
+            this->txtRatingMin->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtRatingMin_Enter);
+            this->txtRatingMin->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtRatingMin_Leave);
+
+            // txtRatingMax
+            this->txtRatingMax->BorderStyle = System::Windows::Forms::BorderStyle::FixedSingle;
+            this->txtRatingMax->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+            this->txtRatingMax->ForeColor = System::Drawing::Color::Gray;
+            this->txtRatingMax->Location = System::Drawing::Point(637, 93);
+            this->txtRatingMax->Name = L"txtRatingMax";
+            this->txtRatingMax->Size = System::Drawing::Size(85, 24);
+            this->txtRatingMax->TabIndex = 15;
+            this->txtRatingMax->Text = L"Rating max";
+            this->txtRatingMax->Visible = false;
+            this->txtRatingMax->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtRatingMax_Enter);
+            this->txtRatingMax->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtRatingMax_Leave);
+
+            // btnBuscarRangoRating
+            this->btnBuscarRangoRating->BackColor = System::Drawing::Color::FromArgb(39, 50, 120);
+            this->btnBuscarRangoRating->Cursor = System::Windows::Forms::Cursors::Hand;
+            this->btnBuscarRangoRating->FlatAppearance->BorderSize = 0;
+            this->btnBuscarRangoRating->FlatStyle = System::Windows::Forms::FlatStyle::Flat;
+            this->btnBuscarRangoRating->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 8, System::Drawing::FontStyle::Bold));
+            this->btnBuscarRangoRating->ForeColor = System::Drawing::Color::White;
+            this->btnBuscarRangoRating->Location = System::Drawing::Point(729, 92);
+            this->btnBuscarRangoRating->Name = L"btnBuscarRangoRating";
+            this->btnBuscarRangoRating->Size = System::Drawing::Size(120, 26);
+            this->btnBuscarRangoRating->TabIndex = 16;
+            this->btnBuscarRangoRating->Text = L"Buscar rango";
+            this->btnBuscarRangoRating->UseVisualStyleBackColor = false;
+            this->btnBuscarRangoRating->Visible = false;
+            this->btnBuscarRangoRating->Click += gcnew System::EventHandler(this, &AdminMenuForm::btnBuscarRangoRating_Click);
+
             // btnMinimo
             // 
             this->btnMinimo->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(33)), static_cast<System::Int32>(static_cast<System::Byte>(181)),
@@ -1225,157 +1330,145 @@ namespace LYNX {
 
 
         // LOGICA y PUBLIC
-        #pragma endregion
-        public:
+#pragma endregion
+    public:
 
- 
-	    private:
+
+    private:
         //
         // Configuracion global de form
         //
-			void ConfigureForm()
-			{
+        void ConfigureForm()
+        {
 
-                this->CenterToScreen();
-                this->KeyPreview = true;
-                this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::FixedSingle;
-                this->MaximizeBox = false;
+            this->CenterToScreen();
+            this->KeyPreview = true;
+            this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::FixedSingle;
+            this->MaximizeBox = false;
 
-                try { this->Icon = gcnew System::Drawing::Icon("./resources/LYNX_image.ico"); }
-                catch (...) {}
-			}
+            try { this->Icon = gcnew System::Drawing::Icon("./resources/LYNX_image.ico"); }
+            catch (...) {}
+        }
 
 
-		    System::Void previewButton_Click(System::Object^ sender, System::EventArgs^ e)
-		    {
-			    System::Windows::Forms::MessageBox::Show(
-				    L"Panel administrativo funcionando correctamente.",
-				    L"LYNX"
-			    );
-		    }
+        System::Void previewButton_Click(System::Object^ sender, System::EventArgs^ e)
+        {
+            System::Windows::Forms::MessageBox::Show(
+                L"Panel administrativo funcionando correctamente.",
+                L"LYNX"
+            );
+        }
 
         // 
         //  ESTADO INTERNO
         //
-            bool buscandoPasajero = true;   // tab activo en busqueda
-            int  listaActiva = 0;      // 0=Pasajeros, 1=Conductores, 2=Viajes
+        bool buscandoPasajero = true;   // tab activo en busqueda
+        int  listaActiva = 0;      // 0=Pasajeros, 1=Conductores, 2=Viajes
 
-            System::Drawing::Size normalSize;
-            System::Drawing::Point normalLocation;
-            System::Windows::Forms::FormWindowState normalState;
+        System::Drawing::Size normalSize;
+        System::Drawing::Point normalLocation;
+        System::Windows::Forms::FormWindowState normalState;
 
         // 
         //  LOAD
         // 
-            System::Void AdminMenuForm_Load(System::Object^ sender, System::EventArgs^ e)
-            {
-                normalSize = this->Size;
-                normalLocation = this->Location;
-                normalState = this->WindowState;
+        System::Void AdminMenuForm_Load(System::Object^ sender, System::EventArgs^ e)
+        {
+            normalSize = this->Size;
+            normalLocation = this->Location;
+            normalState = this->WindowState;
 
-                // Cargar imagen de la barra LYNX
-                try {
-                    this->Icon = gcnew System::Drawing::Icon("./resources/LYNX_image.ico");
-                    this->pictureBoxIcon->Image = System::Drawing::Image::FromFile("resources/LYNX_image.png");
-                    this->pictureBoxIcon->SizeMode = System::Windows::Forms::PictureBoxSizeMode::Zoom;
-                }
-                catch (...) {}
-
-                // Cargar datos del CONDUCTOR desde authManager
-                //LoadConductorData();
-
-                FormsStatus::SaveWindow(this);
-                if (FormsStatus::isFullscreen) FormsStatus::ApplyWindow(this);
-
-                LoadAdminData();
-                // btnListPasajeros_Click(nullptr, nullptr);
+            // Cargar imagen de la barra LYNX
+            try {
+                this->Icon = gcnew System::Drawing::Icon("./resources/LYNX_image.ico");
+                this->pictureBoxIcon->Image = System::Drawing::Image::FromFile("resources/LYNX_image.png");
+                this->pictureBoxIcon->SizeMode = System::Windows::Forms::PictureBoxSizeMode::Zoom;
             }
+            catch (...) {}
 
-            
-            void LoadAdminData()
-            {
-                // if no existe
-                if (authManager == nullptr || tripManager == nullptr) 
-                    return;
+            // Cargar datos del CONDUCTOR desde authManager
+            //LoadConductorData();
 
-                //actualizar table layout panel de contadores
-                lblNumPasajeros->Text = System::Convert::ToString(authManager->getTotalUsers());
-                lblNumConductores->Text = System::Convert::ToString(authManager->getTotalDrivers());
-                int totalViajes =
-                    tripManager->getTotalWaiting() +
-                    tripManager->getTotalActiveTrips() +
-                    tripManager->getTotalHistoryTrips();
-                lblNumViajes->Text = System::Convert::ToString(totalViajes);
+            FormsStatus::SaveWindow(this);
+            if (FormsStatus::isFullscreen) FormsStatus::ApplyWindow(this);
 
-                // izquierda de estadisticas
-                lblEstPasajerosReg->Text =
-                    L"Pasajeros registrados: " + System::Convert::ToString(authManager->getTotalUsers());
+            LoadAdminData();
+            // btnListPasajeros_Click(nullptr, nullptr);
+        }
 
-                lblEstConductoresReg->Text =
-                    L"Conductores registrados: " + System::Convert::ToString(authManager->getTotalDrivers());
 
-                lblEstConductoresDisp->Text =
-                    L"Conductores disponibles: " + System::Convert::ToString(authManager->contarConductoresDisponibles(0));
+        void LoadAdminData()
+        {
+            // if no existe
+            if (authManager == nullptr || tripManager == nullptr)
+                return;
 
-                lblEstMontoCola->Text =
-                    System::String::Format(L"Monto total en cola: S/ {0:F2}", tripManager->calcTotalEnCola());
+            //actualizar table layout panel de contadores
+            lblNumPasajeros->Text = System::Convert::ToString(authManager->getTotalUsers());
+            lblNumConductores->Text = System::Convert::ToString(authManager->getTotalDrivers());
+            int totalViajes =
+                tripManager->getTotalWaiting() +
+                tripManager->getTotalActiveTrips() +
+                tripManager->getTotalHistoryTrips();
+            lblNumViajes->Text = System::Convert::ToString(totalViajes);
 
-                lblEstCola->Text =
-                    tripManager->getTotalWaiting() == 0
-                    ? L"Cola: sin viajes en espera"
-                    : L"Cola: " + System::Convert::ToString(tripManager->getTotalWaiting()) + L" viaje(s) esperando conductor";
+            // izquierda de estadisticas
+            lblEstPasajerosReg->Text =
+                L"Pasajeros registrados: " + System::Convert::ToString(authManager->getTotalUsers());
 
-                // derecha de estadisticas
-                lblEstViajesCompletados->Text =
-                    L"Viajes completados: " + System::Convert::ToString(tripManager->contarViajesCompletados());
+            lblEstConductoresReg->Text =
+                L"Conductores registrados: " + System::Convert::ToString(authManager->getTotalDrivers());
 
-                lblEstViajesCurso->Text =
-                    L"Viajes en curso: " + System::Convert::ToString(tripManager->contarViajesEnCurso());
+            lblEstConductoresDisp->Text =
+                L"Conductores disponibles: " + System::Convert::ToString(authManager->contarConductoresDisponibles(0));
 
-                lblEstViajesCancelados->Text =
-                    L"Viajes cancelados: " + System::Convert::ToString(tripManager->contarViajesCancelados());
+            lblEstMontoCola->Text =
+                System::String::Format(L"Monto total en cola: S/ {0:F2}", tripManager->calcTotalEnCola());
 
-                lblEstViajesHistorial->Text =
-                    L"Viajes en historial: " + System::Convert::ToString(tripManager->getTotalHistoryTrips());
+            lblEstCola->Text =
+                tripManager->getTotalWaiting() == 0
+                ? L"Cola: sin viajes en espera"
+                : L"Cola: " + System::Convert::ToString(tripManager->getTotalWaiting()) + L" viaje(s) esperando conductor";
 
-                lblEstIngresosFact->Text =
-                    System::String::Format(L"Ingresos Facturados: S/ {0:F2}", tripManager->getTotalIngresosCompletados());
+            // derecha de estadisticas
+            lblEstViajesCompletados->Text =
+                L"Viajes completados: " + System::Convert::ToString(tripManager->contarViajesCompletados());
 
-                lblEstGanancias->Text =
-                    System::String::Format(L"Ganancia plataforma: S/ {0:F2}", tripManager->getTotalPlatformEarnings());
+            lblEstViajesCurso->Text =
+                L"Viajes en curso: " + System::Convert::ToString(tripManager->contarViajesEnCurso());
 
-            }
+            lblEstViajesCancelados->Text =
+                L"Viajes cancelados: " + System::Convert::ToString(tripManager->contarViajesCancelados());
+
+            lblEstViajesHistorial->Text =
+                L"Viajes en historial: " + System::Convert::ToString(tripManager->getTotalHistoryTrips());
+
+            lblEstIngresosFact->Text =
+                System::String::Format(L"Ingresos Facturados: S/ {0:F2}", tripManager->getTotalIngresosCompletados());
+
+            lblEstGanancias->Text =
+                System::String::Format(L"Ganancia plataforma: S/ {0:F2}", tripManager->getTotalPlatformEarnings());
+
+        }
 
         // 
         //  FULLSCREEN: F11, ESC sale si esta en fullscreen
         // 
-            System::Void AdminMenuForm_KeyDown(System::Object^ sender, System::Windows::Forms::KeyEventArgs^ e)
+        System::Void AdminMenuForm_KeyDown(System::Object^ sender, System::Windows::Forms::KeyEventArgs^ e)
+        {
+            if (e->KeyCode == System::Windows::Forms::Keys::F11)
             {
-                if (e->KeyCode == System::Windows::Forms::Keys::F11)
+                if (!FormsStatus::isFullscreen)
                 {
-                    if (!FormsStatus::isFullscreen)
-                    {
-                        normalSize = this->Size;
-                        normalLocation = this->Location;
-                        normalState = this->WindowState;
-                        FormsStatus::SaveWindow(this);
-                        this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::None;
-                        this->WindowState = System::Windows::Forms::FormWindowState::Maximized;
-                        FormsStatus::isFullscreen = true;
-                    }
-                    else
-                    {
-                        this->WindowState = System::Windows::Forms::FormWindowState::Normal;
-                        this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::FixedSingle;
-                        this->Size = FormsStatus::normalSize;
-                        this->Location = FormsStatus::normalLocation;
-                        FormsStatus::isFullscreen = false;
-                        this->Icon = gcnew System::Drawing::Icon("./resources/LYNX_image.ico");
-                    }
+                    normalSize = this->Size;
+                    normalLocation = this->Location;
+                    normalState = this->WindowState;
+                    FormsStatus::SaveWindow(this);
+                    this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::None;
+                    this->WindowState = System::Windows::Forms::FormWindowState::Maximized;
+                    FormsStatus::isFullscreen = true;
                 }
-
-                // ESC sale del fullscreen
-                if (e->KeyCode == System::Windows::Forms::Keys::Escape && FormsStatus::isFullscreen)
+                else
                 {
                     this->WindowState = System::Windows::Forms::FormWindowState::Normal;
                     this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::FixedSingle;
@@ -1386,11 +1479,23 @@ namespace LYNX {
                 }
             }
 
+            // ESC sale del fullscreen
+            if (e->KeyCode == System::Windows::Forms::Keys::Escape && FormsStatus::isFullscreen)
+            {
+                this->WindowState = System::Windows::Forms::FormWindowState::Normal;
+                this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::FixedSingle;
+                this->Size = FormsStatus::normalSize;
+                this->Location = FormsStatus::normalLocation;
+                FormsStatus::isFullscreen = false;
+                this->Icon = gcnew System::Drawing::Icon("./resources/LYNX_image.ico");
+            }
+        }
+
         //
         // Click functions
         // 
             // pictureLYNXClick
-            System::Void pictureBoxIcon_Click(System::Object^ sender, System::EventArgs^ e) {
+        System::Void pictureBoxIcon_Click(System::Object^ sender, System::EventArgs^ e) {
             if (FormsStatus::mainMenu != nullptr && !FormsStatus::mainMenu->IsDisposed)
             {
                 FormsStatus::SaveWindow(this);
@@ -1435,6 +1540,164 @@ namespace LYNX {
                 txtIDViajeBuscar->Text = L"Ingresa N de ID de viaje...";
                 txtIDViajeBuscar->ForeColor = System::Drawing::Color::Gray;
             }
+        }
+
+        System::Void txtPrecioMin_Enter(System::Object^ sender, System::EventArgs^ e) {
+            if (txtPrecioMin->Text == L"Precio min") {
+                txtPrecioMin->Text = L"";
+                txtPrecioMin->ForeColor = System::Drawing::Color::FromArgb(57, 107, 239);
+            }
+        }
+
+        System::Void txtPrecioMin_Leave(System::Object^ sender, System::EventArgs^ e) {
+            if (txtPrecioMin->Text == L"") {
+                txtPrecioMin->Text = L"Precio min";
+                txtPrecioMin->ForeColor = System::Drawing::Color::Gray;
+            }
+        }
+
+        System::Void txtPrecioMax_Enter(System::Object^ sender, System::EventArgs^ e) {
+            if (txtPrecioMax->Text == L"Precio max") {
+                txtPrecioMax->Text = L"";
+                txtPrecioMax->ForeColor = System::Drawing::Color::FromArgb(57, 107, 239);
+            }
+        }
+
+        System::Void txtPrecioMax_Leave(System::Object^ sender, System::EventArgs^ e) {
+            if (txtPrecioMax->Text == L"") {
+                txtPrecioMax->Text = L"Precio max";
+                txtPrecioMax->ForeColor = System::Drawing::Color::Gray;
+            }
+        }
+
+        System::Void txtRatingMin_Enter(System::Object^ sender, System::EventArgs^ e) {
+            if (txtRatingMin->Text == L"Rating min") {
+                txtRatingMin->Text = L"";
+                txtRatingMin->ForeColor = System::Drawing::Color::FromArgb(39, 50, 120);
+            }
+        }
+
+        System::Void txtRatingMin_Leave(System::Object^ sender, System::EventArgs^ e) {
+            if (txtRatingMin->Text == L"") {
+                txtRatingMin->Text = L"Rating min";
+                txtRatingMin->ForeColor = System::Drawing::Color::Gray;
+            }
+        }
+
+        System::Void txtRatingMax_Enter(System::Object^ sender, System::EventArgs^ e) {
+            if (txtRatingMax->Text == L"Rating max") {
+                txtRatingMax->Text = L"";
+                txtRatingMax->ForeColor = System::Drawing::Color::FromArgb(39, 50, 120);
+            }
+        }
+
+        System::Void txtRatingMax_Leave(System::Object^ sender, System::EventArgs^ e) {
+            if (txtRatingMax->Text == L"") {
+                txtRatingMax->Text = L"Rating max";
+                txtRatingMax->ForeColor = System::Drawing::Color::Gray;
+            }
+        }
+
+        // Buscar conductores en un rango de rating, usando el AVLTree
+        System::Void btnBuscarRangoRating_Click(System::Object^ sender, System::EventArgs^ e) {
+            if (authManager == nullptr) return;
+
+            String^ minText = txtRatingMin->Text->Trim();
+            String^ maxText = txtRatingMax->Text->Trim();
+
+            if (minText == L"" || minText == L"Rating min" || maxText == L"" || maxText == L"Rating max") {
+                rtbListado->Text = L"Ingresa un rating minimo y un rating maximo. Ej: 3.5 - 5.0";
+                return;
+            }
+
+            float ratingMin, ratingMax;
+            try {
+                ratingMin = float::Parse(minText);
+                ratingMax = float::Parse(maxText);
+            }
+            catch (...) {
+                rtbListado->Text = L"El rating debe ser un numero valido. Ej: 3.5 - 5.0";
+                return;
+            }
+
+            if (ratingMin > ratingMax) {
+                float temp = ratingMin; ratingMin = ratingMax; ratingMax = temp;
+            }
+
+            vector<Driver> conductores = authManager->buscarConductoresPorRangoRating(ratingMin, ratingMax);
+
+            if (conductores.size() == 0) {
+                rtbListado->Text = L"Ningun conductor con rating entre " + FormsStatus::ToManaged(ratingMin, 1) +
+                    L" y " + FormsStatus::ToManaged(ratingMax, 1);
+                return;
+            }
+
+            String^ texto = L"CONDUCTORES CON RATING ENTRE " + FormsStatus::ToManaged(ratingMin, 1) +
+                L" Y " + FormsStatus::ToManaged(ratingMax, 1) + L"\n\n";
+
+            for (int i = 0; i < (int)conductores.size(); i++) {
+                Driver d = conductores[i];
+                texto += L"[" + (i + 1).ToString() + L"] " + FormsStatus::ToManaged(d.getDriverId()) +
+                    L"|" + FormsStatus::ToManaged(d.getName()) +
+                    L"| DNI:" + FormsStatus::ToManaged(d.getDni()) +
+                    L" |Rating:" + FormsStatus::ToManaged(d.getRating(), 1) +
+                    L"|Disponible: " + FormsStatus::ToManaged(d.getIsAvailable() ? "Si" : "No") +
+                    L"|Viajes: " + FormsStatus::ToManaged(d.getTotalTrips()) + L"\n";
+            }
+
+            rtbListado->Text = texto;
+        }
+
+        // Buscar viajes en un rango de precio S/min - S/max,con AVLTree
+        System::Void btnBuscarRangoPrecio_Click(System::Object^ sender, System::EventArgs^ e) {
+            if (tripManager == nullptr) return;
+
+            String^ minText = txtPrecioMin->Text->Trim();
+            String^ maxText = txtPrecioMax->Text->Trim();
+
+            if (minText == L"" || minText == L"Precio min" || maxText == L"" || maxText == L"Precio max") {
+                rtbListado->Text = L"Ingresa un precio minimo y un precio maximo. Ej: 10 - 50";
+                return;
+            }
+
+            float precioMin, precioMax;
+            try {
+                precioMin = float::Parse(minText);
+                precioMax = float::Parse(maxText);
+            }
+            catch (...) {
+                rtbListado->Text = L"Los precios deben ser numeros validos. Ej: 10 - 50";
+                return;
+            }
+
+            if (precioMin > precioMax) {
+                float temp = precioMin; precioMin = precioMax; precioMax = temp;
+            }
+
+            vector<Trip> viajes = tripManager->buscarViajesPorRangoPrecio(precioMin, precioMax);
+
+            if (viajes.size() == 0) {
+                rtbListado->Text = L"Ningun viaje entre S/ " + FormsStatus::ToManaged(precioMin, 2) +
+                    L" y S/ " + FormsStatus::ToManaged(precioMax, 2);
+                return;
+            }
+
+            String^ texto = L"VIAJES ENTRE S/" + FormsStatus::ToManaged(precioMin, 2) +
+                L" Y S/" + FormsStatus::ToManaged(precioMax, 2) + L"\n\n";
+
+            for (int i = 0; i < (int)viajes.size(); i++) {
+                Trip t = viajes[i];
+                texto +=
+                    L"" + FormsStatus::ToManaged(t.getTripId()) +
+                    L"|" + FormsStatus::ToManaged(t.getOrigin()) +
+                    L"->" + FormsStatus::ToManaged(t.getDestination()) +
+                    L"|Precio: S/" + FormsStatus::ToManaged(t.getPrice(), 2) +
+                    L"|Pasajero DNI:" + FormsStatus::ToManaged(t.getPassengerDni()) +
+                    L"|Conductor DNI:" + FormsStatus::ToManaged(t.getDriverDni()) +
+                    L"\n";
+            }
+
+            rtbListado->Text = texto;
         }
 
         // 
@@ -1532,7 +1795,7 @@ namespace LYNX {
                 }
 
                 Passenger p = authManager->getUserByDni(FormsStatus::ToNormalString(dniText));
-                
+
                 if (p.getDni() == "") {
                     lblResultadoTit->Text = L"Sin resultado";
                     lblResultadoInfo->Text = L"No se encontro pasajero con DNI: " + dniText;
@@ -1548,15 +1811,15 @@ namespace LYNX {
                 lblResultadoTit->ForeColor = System::Drawing::Color::FromArgb(6, 98, 70);
                 lblResultadoInfo->BackColor = System::Drawing::Color::FromArgb(245, 250, 246);
 
-                String^ texto = 
+                String^ texto =
                     L"ID: " + FormsStatus::ToManaged(p.getPassengerId()) + L"\n" +
                     L"Nombre: " + FormsStatus::ToManaged(p.getName()) + L"\n" +
                     L"DNI: " + FormsStatus::ToManaged(p.getDni()) + L"\n" +
-                    L"Rating: "+ FormsStatus::ToManaged(p.getRating(),1) + L"\n" +
+                    L"Rating: " + FormsStatus::ToManaged(p.getRating(), 1) + L"\n" +
                     L"Viajes: " + FormsStatus::ToManaged(p.getTotalTrips()) + L"\n" +
                     System::String::Format(L"Gasto total: S/ {0:F2}", p.getTotalSpent());
 
-               if (ultimo.getTripId() != "") {
+                if (ultimo.getTripId() != "") {
                     texto += L"\nUltimo viaje: " + FormsStatus::ToManaged(ultimo.toString());
                 }
                 else {
@@ -1565,7 +1828,7 @@ namespace LYNX {
 
                 lblResultadoTit->Text = L"Pasajero encontrado";
                 lblResultadoInfo->Text = texto;
-                
+
             }
             else {
 
@@ -1591,7 +1854,7 @@ namespace LYNX {
                             FormsStatus::ToManaged(d.getDriverId()) + L" | " +
                             FormsStatus::ToManaged(d.getName()) + L" | DNI: " +
                             FormsStatus::ToManaged(d.getDni()) + L" | Rating: " +
-                            FormsStatus::ToManaged(d.getRating(),1) + L"\n";
+                            FormsStatus::ToManaged(d.getRating(), 1) + L"\n";
 
                         contador++;
                     }
@@ -1611,6 +1874,26 @@ namespace LYNX {
         //  BOTONES DE LISTADO
         // 
     private:
+        /* Resetea los campos de busqueda por rango a su texto y color placeholder
+        por defecto para que no se queden datos de una busqueda anterior*/
+        void ResetearCamposDeBusqueda()
+        {
+            txtPrecioMin->Text = L"Precio min";
+            txtPrecioMin->ForeColor = System::Drawing::Color::Gray;
+
+            txtPrecioMax->Text = L"Precio max";
+            txtPrecioMax->ForeColor = System::Drawing::Color::Gray;
+
+            txtRatingMin->Text = L"Rating min";
+            txtRatingMin->ForeColor = System::Drawing::Color::Gray;
+
+            txtRatingMax->Text = L"Rating max";
+            txtRatingMax->ForeColor = System::Drawing::Color::Gray;
+
+            txtIDViajeBuscar->Text = L"Ingresa N de ID de viaje...";
+            txtIDViajeBuscar->ForeColor = System::Drawing::Color::Gray;
+        }
+
         // Lista Pasajeros: ordenar por Viajes(1) o Gasto (2)
         System::Void btnListPasajeros_Click(System::Object^ sender, System::EventArgs^ e)
         {
@@ -1619,6 +1902,12 @@ namespace LYNX {
             btnBuscarDeListado->Visible = false;
             btnMaximo->Visible = false;
             btnMinimo->Visible = false;
+            txtPrecioMin->Visible = false;
+            txtPrecioMax->Visible = false;
+            btnBuscarRangoPrecio->Visible = false;
+            txtRatingMin->Visible = false;
+            txtRatingMax->Visible = false;
+            btnBuscarRangoRating->Visible = false;
 
             listaActiva = 0;
 
@@ -1661,7 +1950,7 @@ namespace LYNX {
             LinkedList<Passenger>* copia = authManager->copyPassengerList();
 
             if (criterio == L"Viajes") {
-                AdvancedOrders<Passenger>::timSortPassengersByTrips(copia); 
+                AdvancedOrders<Passenger>::timSortPassengersByTrips(copia);
             }
             else if (criterio == L"Gasto") {
                 AdvancedOrders<Passenger>::quickSortPassengersBySpent(copia);
@@ -1691,10 +1980,19 @@ namespace LYNX {
             // 1: viajes --- 2: rating --- 3: ganancias
         System::Void btnListConductores_Click(System::Object^ sender, System::EventArgs^ e)
         {
+            // limpiamos campos de busqueda al entrar a esta seccion
+            ResetearCamposDeBusqueda();
+
             txtIDViajeBuscar->Visible = false;
             btnBuscarDeListado->Visible = false;
             btnMaximo->Visible = false;
             btnMinimo->Visible = false;
+            txtPrecioMin->Visible = false;
+            txtPrecioMax->Visible = false;
+            btnBuscarRangoPrecio->Visible = false;
+            txtRatingMin->Visible = true;
+            txtRatingMax->Visible = true;
+            btnBuscarRangoRating->Visible = true;
 
             listaActiva = 1;
 
@@ -1753,7 +2051,7 @@ namespace LYNX {
                 Driver d = copia->get(i);
 
                 texto += L"[" + (i + 1).ToString() + L"] " + FormsStatus::ToManaged(d.getDriverId()) +
-                    L"|"+ FormsStatus::ToManaged(d.getName()) +
+                    L"|" + FormsStatus::ToManaged(d.getName()) +
                     L"| DNI:" + FormsStatus::ToManaged(d.getDni()) +
                     L" |Rating:" + FormsStatus::ToManaged(d.getRating(), 1) +
                     L"|Disponible: " + FormsStatus::ToManaged(d.getIsAvailable() ? "Si" : "No") +
@@ -1769,10 +2067,19 @@ namespace LYNX {
         // Lista Viajes: ordenar por Precio
         System::Void btnListViajes_Click(System::Object^ sender, System::EventArgs^ e)
         {
+            // limpiamos campos de busqueda al entrar a esta seccion
+            ResetearCamposDeBusqueda();
+
             txtIDViajeBuscar->Visible = true;
             btnBuscarDeListado->Visible = true;
             btnMaximo->Visible = false;
             btnMinimo->Visible = false;
+            txtPrecioMin->Visible = true;
+            txtPrecioMax->Visible = true;
+            btnBuscarRangoPrecio->Visible = true;
+            txtRatingMin->Visible = false;
+            txtRatingMax->Visible = false;
+            btnBuscarRangoRating->Visible = false;
 
             listaActiva = 2;
 
@@ -1789,17 +2096,11 @@ namespace LYNX {
             btnListConductores->BackColor = System::Drawing::Color::FromArgb(245, 247, 252);
             btnListConductores->ForeColor = System::Drawing::Color::FromArgb(39, 50, 120);
             btnListConductores->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
-            
+
             btnOrden1->Text = L"Precio";
             btnOrden2->Visible = false;
             btnOrden3->Visible = false;
 
-            if (txtIDViajeBuscar->Text == L"") {
-                txtIDViajeBuscar->Text = L"Ingresa N de ID de viaje...";
-                txtIDViajeBuscar->ForeColor = System::Drawing::Color::Gray;
-            }
-
-            
             //1
             string codigo = FormsStatus::ToNormalString(txtIDViajeBuscar->Text);
 
@@ -1807,7 +2108,7 @@ namespace LYNX {
             txtIDViajeBuscar->Text = L"";
             // Forzar el evento Leave
             txtIDViajeBuscar_Leave(sender, e);
-            
+
 
             vector<Trip> viajes = tripManager->getAllTripsSortedById();
 
@@ -1852,7 +2153,7 @@ namespace LYNX {
             btnMinimo->Visible = false;
 
             if (authManager == nullptr) return;
-             
+
             if (listaActiva == 0)
             {
                 MostrarPasajeros(L"Viajes");
@@ -1863,7 +2164,7 @@ namespace LYNX {
                 btnMaximo->Visible = false;
                 btnMinimo->Visible = false;
             }
-            else if (listaActiva == 1) 
+            else if (listaActiva == 1)
             {
                 MostrarConductores(L"Viajes");
 
@@ -1872,10 +2173,16 @@ namespace LYNX {
 
                 btnMaximo->Visible = false;
                 btnMinimo->Visible = false;
+                txtRatingMin->Visible = true;
+                txtRatingMax->Visible = true;
+                btnBuscarRangoRating->Visible = true;
             }
             else if (listaActiva == 2) {
                 txtIDViajeBuscar->Visible = true;
                 btnBuscarDeListado->Visible = true;
+                txtPrecioMin->Visible = true;
+                txtPrecioMax->Visible = true;
+                btnBuscarRangoPrecio->Visible = true;
 
                 vector<Trip> viajes = tripManager->getAllTripsSortedByPrice();
 
@@ -1895,7 +2202,7 @@ namespace LYNX {
                         L"" + FormsStatus::ToManaged(t.getTripId()) +
                         L"|" + FormsStatus::ToManaged(t.getOrigin()) +
                         L"->" + FormsStatus::ToManaged(t.getDestination()) +
-                        L"|Precio: S/" + FormsStatus::ToManaged(t.getPrice(), 2)+
+                        L"|Precio: S/" + FormsStatus::ToManaged(t.getPrice(), 2) +
                         L"|Pasajero DNI:" + FormsStatus::ToManaged(t.getPassengerDni()) +
                         L"|Conductor DNI:" + FormsStatus::ToManaged(t.getDriverDni()) +
                         L"\n";
@@ -1908,7 +2215,7 @@ namespace LYNX {
 
         // Buscar para ID de viaje
         System::Void btnBuscarDeListado_Click(System::Object^ sender, System::EventArgs^ e) {
-            if (tripManager == nullptr) 
+            if (tripManager == nullptr)
                 return;
 
             String^ codigoText = txtIDViajeBuscar->Text->Trim();
@@ -1947,6 +2254,9 @@ namespace LYNX {
         {
             txtIDViajeBuscar->Visible = false;
             btnBuscarDeListado->Visible = false;
+            txtPrecioMin->Visible = false;
+            txtPrecioMax->Visible = false;
+            btnBuscarRangoPrecio->Visible = false;
 
             if (authManager == nullptr) return;
 
@@ -1965,6 +2275,11 @@ namespace LYNX {
                 authManager->sortDriversByRatingHeapSort();
                 btnListConductores_Click(sender, e);
 
+                // Ocultamos busqueda por rango de rating porque no habia espaciom   
+                txtRatingMin->Visible = false;
+                txtRatingMax->Visible = false;
+                btnBuscarRangoRating->Visible = false;
+
                 btnMaximo->BackColor = System::Drawing::Color::FromArgb(18, 92, 255);
                 btnMinimo->BackColor = System::Drawing::Color::FromArgb(18, 92, 255);
 
@@ -1980,6 +2295,12 @@ namespace LYNX {
             btnMinimo->Visible = false;
 
             if (listaActiva == 1) {
+                // Ganancias no usa Maximo/Minimo, asi que se restaura la
+                // busqueda por rango de rating a su estado normal
+                txtRatingMin->Visible = true;
+                txtRatingMax->Visible = true;
+                btnBuscarRangoRating->Visible = true;
+
                 MostrarConductores(L"Ganancias");
             }
         }
@@ -1993,8 +2314,8 @@ namespace LYNX {
 
                 rtbListado->Text =
                     L"\t\tPASAJERO CON MAYOR RATING\n\n" +
-                    FormsStatus::ToManaged(p.getPassengerId()) + 
-                    L" | " + FormsStatus::ToManaged(p.getName()) + 
+                    FormsStatus::ToManaged(p.getPassengerId()) +
+                    L" | " + FormsStatus::ToManaged(p.getName()) +
                     L" | DNI: " + FormsStatus::ToManaged(p.getDni()) +
                     L" | Rating: " + FormsStatus::ToManaged(p.getRating(), 1) +
                     L" | Viajes: " + FormsStatus::ToManaged(p.getTotalTrips()) +
@@ -2050,7 +2371,7 @@ namespace LYNX {
         // 
         System::Void btnCargarPasswords_Click(System::Object^ sender, System::EventArgs^ e)
         {
-            if (authManager == nullptr) 
+            if (authManager == nullptr)
                 return;
 
             // Generar el binario con los datos actuales
@@ -2100,5 +2421,5 @@ namespace LYNX {
         }
 
 
-};
+    };
 }

@@ -61,7 +61,7 @@ DRV-0060|Daniel Delgado|48100802|Daniel2023|1.5|1|10|2137.6|KTJ-200|Renault|Loga
 DRV-0061|Ramiro Diaz|86637915|Ramiro2023|4.3|0|13|1960.1|MMR-350|Mazda|CX-5|Beige|2020
 DRV-0062|Moises Cabrera|65209604|moises9604|4.8|0|9|1741.9|LSD-247|Daihatsu|Sirion|Azul|2025
 DRV-0063|Patricio Quiroz|17356702|patricio6702|4.2|0|16|9810.97|BUA-216|Ferrari|Portofino|Verde|2023
-DRV-0064|Yonatan Gutierrez|68096865|Yonatan2020|3.7|1|17|3150.97|MAA-830|Kia|Soluto|Beige|2020
+DRV-0064|Yonatan Gutierrez|68096865|Yonatan2020|3.7|0|18|4845.52|MAA-830|Kia|Soluto|Beige|2020
 DRV-0065|Deyvis Perez|84913726|deyvisx9913|1.9|1|15|1405|UTL-850|Mazda|2|Gris|2008
 DRV-0066|Joaquin Tapia|77113243|joaquinx2113|2.4|0|5|258.2|WKG-994|Toyota|Corolla|Celeste|2006
 DRV-0067|Yhonatan Zapata|62849302|yhonatan_88|4.2|0|15|2461.72|EKF-388|Toyota|Avanza|Vino|2018
