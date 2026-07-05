@@ -1682,7 +1682,7 @@ namespace LYNX {
 			while ((activeT = buscarViajeActivoDePasajero(*tripManager, msclr::interop::marshal_as<std::string>(dnii))).getTripId() != "") {
 				tripManager->finishTrip(activeT.getTripId(), *authManager);
 			}
-
+			
 
 			tripManager->createTrip(msclr::interop::marshal_as<std::string>(o), msclr::interop::marshal_as<std::string>(d), originalType, distance, msclr::interop::marshal_as<std::string>(dn), msclr::interop::marshal_as<std::string>(dd), msclr::interop::marshal_as<std::string>(dnii), fechaActual());
 
@@ -1694,6 +1694,10 @@ namespace LYNX {
 			else {
 				guardarDatos(*fileManager, *authManager, *tripManager);
 			}
+			Passenger p = authManager->getUserByDni(msclr::interop::marshal_as<std::string>(dnii));
+			this->lblNumTrips->Text = gcnew String(std::to_string(p.getTotalTrips()).c_str());
+			this->lblNumSpent->Text = String::Format("S/.{0:F2}", p.getTotalSpent());
+
 
 			//Muestra el viaje en curso 
 			this->lblOriginDestination->Text = o + " -> " + d;

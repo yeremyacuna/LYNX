@@ -5,6 +5,8 @@ TRP-01113|Nashville|Florence|1560.84|1|en_curso|Franco Reyes|44355146|21456702|0
 TRP-01115|Arequipa|Moquegua|134.796|1|en_curso|Anibal Gomez|82377171|32567803|04/07/2026
 TRP-01117|London|Brighton|94.692|1|en_curso|Yimmy Carrasco|67497379|32123449|04/07/2026
 TRP-01118|Madrid|Valencia|1694.55|2|en_curso|Yonatan Gutierrez|68096865|56234560|04/07/2026
+TRP-01120|Camana|La Pampa|4.956|1|en_curso|Wilmer Velasquez|94880814|11123419|05/07/2026
+TRP-01119|Camana|La Pampa|5.934|2|completado|Emiliano Rosales|74877945|11123419|05/07/2026
 TRP-00001|Lima|Piura|58.45|1|completado|Yerson Farfan|23550241|12345611|09/04/2026
 TRP-00002|Lima|Rome|59.86|2|completado|Yerson Farfan|23550241|87654312|11/05/2026
 TRP-00003|Tacna|Cajamarca|59.19|2|completado|Yerson Farfan|23550241|23456712|23/03/2026

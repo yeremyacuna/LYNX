@@ -11,7 +11,7 @@ DRV-0010|Sergio Yupanqui|23656985|sergio6985|2.4|1|12|1363.6|EML-568|Mazda|2|Plo
 DRV-0011|Rodrigo Begazo|66664401|rodrigo_30|3.5|0|15|2258.5|MYS-602|Tesla|Model 3|Celeste|2020
 DRV-0012|Rodrigo Arriola|66166883|rodr8501_|1.7|1|15|2680|MHS-241|Volkswagen|Gol|Plata|2024
 DRV-0013|Leandro Farfan|90776217|Leandro2021|2.9|0|10|2110.3|QMW-837|Toyota|Hilux|Plomo|2012
-DRV-0014|Emiliano Rosales|74877945|emil2251_|3.2|1|7|387.9|MEK-704|Ferrari|Portofino|Plomo|2016
+DRV-0014|Emiliano Rosales|74877945|emil2251_|3.2|1|8|393.834|MEK-704|Ferrari|Portofino|Plomo|2016
 DRV-0015|Ximeno Rojas|69064728|ximenox5064|1.1|0|9|887.9|AMQ-140|Mitsubishi|Mirage|Gris|2017
 DRV-0016|Carlos Ccahuana|12357998|carl7467#|1.3|1|4|852.4|FDT-266|Ford|Fiesta|Negro|2025
 DRV-0017|Patricio Quispe|52252326|Patricio2020|2.3|0|15|1199.1|RJB-992|Daihatsu|Terios|Naranja|2024
@@ -39,7 +39,7 @@ DRV-0038|Renato Karina|63732875|renatox6732|1.3|0|5|404.1|AVS-906|Peugeot|301|Vi
 DRV-0039|Yimmy Mantilla|17257664|yimmy_76|1.3|0|5|704|NMA-835|Ferrari|Roma|Rojo|2009
 DRV-0040|Ignacio Vasquez|62035408|ignacio155|4.1|0|4|548.5|ALR-809|Honda|Civic|Blanco|2010
 DRV-0041|Ivan Morales|37762885|ivan2532_|4|0|11|522.4|LWM-143|Ford|Fiesta|Azul|2007
-DRV-0042|Wilmer Velasquez|94880814|wilm6150_|3.2|1|16|2581.1|ZGM-832|Mitsubishi|Lancer|Plata|2007
+DRV-0042|Wilmer Velasquez|94880814|wilm6150_|3.2|0|17|2586.06|ZGM-832|Mitsubishi|Lancer|Plata|2007
 DRV-0043|Renato Nina|80681450|renato_21|3.7|0|11|1823.44|SXB-456|Hyundai|i10|Beige|2011
 DRV-0044|Raul Ortiz|48347507|raul_13|3.1|1|6|1169.5|MJT-277|Hyundai|Tucson|Azul|2015
 DRV-0045|Maicol Montoya|15327072|maicol_24|0.9|1|12|778.9|KCA-276|Honda|Civic|Azul|2008
@@ -105,6 +105,6 @@ DRV-0104|Joaquin Choque|35365617|Joaquin2019|2.2|0|15|2290.2|VCT-376|Mercedes-Be
 DRV-0105|Javier Yupanqui|19232674|javierx7232|2.4|1|15|303.2|QHD-661|Audi|A3|Beige|2010
 DRV-0106|Fernando Sanchez|39867026|fern1050!|3.7|0|5|168.1|VQN-167|Chevrolet|Spark|Celeste|2019
 DRV-0107|Juan Medina|18107910|Juan2023|2.6|0|7|813.7|WHX-241|Mazda|3|Plata|2020
-DRV-0108|Henry Trujillo|43629901|henry9901|3.1|0|14|2768.5|DFD-858|Mitsubishi|ASX|Naranja|2003
-DRV-0109|Leonardo Ramos|19594327|leon3079!|4.4|0|8|1729.15|XHX-909|Volkswagen|Jetta|Rojo|2015
-DRV-0110|Giancarlo Pumacahua|35505637|giancarlo5637|2.3|0|12|1473.8|AWG-610|Chevrolet|Spark|Plata|2024
+DRV-0108|Henry Trujillo|43629901|henry9901|3.1|0|14|2768.5|x|x|x|x|2020
+DRV-0109|Leonardo Ramos|19594327|leon3079!|4.4|0|8|1729.15|a|a|a|a|2002
+DRV-0110|Giancarlo Pumacahua|35505637|giancarlo5637|2.3|0|12|1473.8|a|a|a|a|2001

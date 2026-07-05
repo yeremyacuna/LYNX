@@ -753,6 +753,7 @@ private: System::Windows::Forms::Label^ label4;
 			this->tbPlate->Name = L"tbPlate";
 			this->tbPlate->Size = System::Drawing::Size(317, 27);
 			this->tbPlate->TabIndex = 13;
+			this->tbPlate->Visible = false;
 			// 
 			// btnUpdate
 			// 
@@ -770,12 +771,12 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// vehicleText
 			// 
-			this->vehicleText->Font = (gcnew System::Drawing::Font(L"Segoe UI", 15));
+			this->vehicleText->Font = (gcnew System::Drawing::Font(L"Segoe UI", 11));
 			this->vehicleText->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(96)), static_cast<System::Int32>(static_cast<System::Byte>(102)),
 				static_cast<System::Int32>(static_cast<System::Byte>(110)));
 			this->vehicleText->Location = System::Drawing::Point(22, 126);
 			this->vehicleText->Name = L"vehicleText";
-			this->vehicleText->Size = System::Drawing::Size(280, 42);
+			this->vehicleText->Size = System::Drawing::Size(322, 52);
 			this->vehicleText->TabIndex = 2;
 			this->vehicleText->Text = L"Placa B4Q-129 | Sedan | Azul oscuro";
 			// 
@@ -1350,7 +1351,7 @@ private: System::Windows::Forms::Label^ label4;
 						normalState = this->WindowState;
 						FormsStatus::SaveWindow(this);
 
-						this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::None;
+						this->FormBorderStyle =System::Windows::Forms::FormBorderStyle::None;
 						this->WindowState = System::Windows::Forms::FormWindowState::Maximized;
 						FormsStatus::isFullscreen = true;
 					}
@@ -1756,6 +1757,7 @@ private: System::Void btnUpdate_Click(System::Object^ sender, System::EventArgs^
 
 		this->vehicleText->Visible = false;
 		update = true;
+		return;
 	}
 
 	if (update) {
@@ -1816,14 +1818,15 @@ private: System::Void btnUpdate_Click(System::Object^ sender, System::EventArgs^
 		authManager->updateDriverData(msclr::interop::marshal_as<std::string>(dn), brand, colour, plate, model, year);
 
 		Driver d = authManager->getDriverByDni(msclr::interop::marshal_as<std::string>(dn));
-		String^ models = gcnew System::String(d.getVehicle().getModel().c_str());
-		String^ brands = gcnew System::String(d.getVehicle().getBrand().c_str());
-		String^ plates = gcnew System::String(d.getVehicle().getPlate().c_str());
-		String^ colours = gcnew System::String(d.getVehicle().getColor().c_str());
+		String^ models = gcnew System::String(model.c_str());
+		String^ brands = gcnew System::String(brand.c_str());
+		String^ plates = gcnew System::String(plate.c_str());
+		String^ colours = gcnew System::String(colour.c_str());
 		int years = d.getVehicle().getYear();
 
+		
 		this->vehicleName->Text = brands;
-		this->vehicleText->Text = "Placa" + plates + " | " + models + " | " + colours + " | " + years;
+		this->vehicleText->Text = "Placa " + plates + " | " + models + " | " + colours + " | " + years;
 
 		this->lblBrand->Visible = false;
 		this->lblPlate->Visible = false;
@@ -1839,6 +1842,7 @@ private: System::Void btnUpdate_Click(System::Object^ sender, System::EventArgs^
 
 		this->vehicleText->Visible = true;
 		update = false;
+		return;
 	}
 
 	
