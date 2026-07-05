@@ -33,7 +33,7 @@ namespace LYNX {
 			this->fileManager = file;
 			this->loggedDriverDni = driverDni;
 
-			
+
 			InitializeComponent();
 			ConfigureForm();
 		}
@@ -55,7 +55,7 @@ namespace LYNX {
 
 		String^ loggedDriverDni = "";
 
-		
+
 
 		// COMPONENTES
 	private: System::Windows::Forms::Panel^ topPanel;
@@ -128,67 +128,67 @@ namespace LYNX {
 	private: System::Windows::Forms::PictureBox^ pictureBoxIcon;
 	private: System::Windows::Forms::Label^ lblLYNX;
 	private: System::Windows::Forms::Panel^ pnlTopBar;
-private: System::Windows::Forms::Button^ btnPremium;
-private: System::Windows::Forms::Button^ btnStandard;
-private: System::Windows::Forms::Button^ btnEconomic;
-private: System::Windows::Forms::Label^ lblGains;
-private: System::Windows::Forms::Label^ lblTrips;
-private: System::Windows::Forms::Label^ lblNetGainsNumber;
+	private: System::Windows::Forms::Button^ btnPremium;
+	private: System::Windows::Forms::Button^ btnStandard;
+	private: System::Windows::Forms::Button^ btnEconomic;
+	private: System::Windows::Forms::Label^ lblGains;
+	private: System::Windows::Forms::Label^ lblTrips;
+	private: System::Windows::Forms::Label^ lblNetGainsNumber;
 
-private: System::Windows::Forms::Label^ lblGainsNumber;
-private: System::Windows::Forms::Label^ lblComisionNumber;
-
-
-
-private: System::Windows::Forms::Label^ lblTripsNumber;
-private: System::Windows::Forms::Label^ lblComision;
-private: System::Windows::Forms::Label^ lblNetGains;
-private: System::Windows::Forms::Panel^ panel4;
-private: System::Windows::Forms::Panel^ panel3;
-private: System::Windows::Forms::Panel^ panel2;
-private: System::Windows::Forms::Panel^ panel1;
-private: System::Windows::Forms::Button^ btnLeft;
-private: System::Windows::Forms::Button^ btnRight;
-private: System::Windows::Forms::Label^ lbltipes;
-
-private: System::Windows::Forms::Label^ lblOtoD;
-private: System::Windows::Forms::Label^ lblprice;
-private: System::Windows::Forms::Button^ btnUpdate;
-private: System::Windows::Forms::TextBox^ tbYear;
-
-private: System::Windows::Forms::TextBox^ tbColour;
-
-private: System::Windows::Forms::TextBox^ tbModel;
-private: System::Windows::Forms::TextBox^ tbBrand;
-
-
-private: System::Windows::Forms::TextBox^ tbPlate;
-private: System::Windows::Forms::Label^ lblPlate;
-private: System::Windows::Forms::Label^ lblYear;
+	private: System::Windows::Forms::Label^ lblGainsNumber;
+	private: System::Windows::Forms::Label^ lblComisionNumber;
 
 
 
+	private: System::Windows::Forms::Label^ lblTripsNumber;
+	private: System::Windows::Forms::Label^ lblComision;
+	private: System::Windows::Forms::Label^ lblNetGains;
+	private: System::Windows::Forms::Panel^ panel4;
+	private: System::Windows::Forms::Panel^ panel3;
+	private: System::Windows::Forms::Panel^ panel2;
+	private: System::Windows::Forms::Panel^ panel1;
+	private: System::Windows::Forms::Button^ btnLeft;
+	private: System::Windows::Forms::Button^ btnRight;
+	private: System::Windows::Forms::Label^ lbltipes;
 
-private: System::Windows::Forms::Label^ lblColour;
+	private: System::Windows::Forms::Label^ lblOtoD;
+	private: System::Windows::Forms::Label^ lblprice;
+	private: System::Windows::Forms::Button^ btnUpdate;
+	private: System::Windows::Forms::TextBox^ tbYear;
 
-private: System::Windows::Forms::Label^ lblBrand;
+	private: System::Windows::Forms::TextBox^ tbColour;
 
-private: System::Windows::Forms::Label^ lblModel;
-private: System::Windows::Forms::Label^ lblInvisible1;
-private: System::Windows::Forms::Label^ label1;
-private: System::Windows::Forms::Label^ label2;
-private: System::Windows::Forms::Label^ label3;
-private: System::Windows::Forms::Label^ label5;
-private: System::Windows::Forms::Label^ label4;
+	private: System::Windows::Forms::TextBox^ tbModel;
+	private: System::Windows::Forms::TextBox^ tbBrand;
+
+
+	private: System::Windows::Forms::TextBox^ tbPlate;
+	private: System::Windows::Forms::Label^ lblPlate;
+	private: System::Windows::Forms::Label^ lblYear;
+
+
+
+
+	private: System::Windows::Forms::Label^ lblColour;
+
+	private: System::Windows::Forms::Label^ lblBrand;
+
+	private: System::Windows::Forms::Label^ lblModel;
+	private: System::Windows::Forms::Label^ lblInvisible1;
+	private: System::Windows::Forms::Label^ label1;
+	private: System::Windows::Forms::Label^ label2;
+	private: System::Windows::Forms::Label^ label3;
+	private: System::Windows::Forms::Label^ label5;
+	private: System::Windows::Forms::Label^ label4;
 
 
 
 
 	private:  System::ComponentModel::Container^ components;
 
-		// WINDOWS INITIALIZE
+		   // WINDOWS INITIALIZE
 	private:
-	#pragma region Windows Form Designer generated code
+#pragma region Windows Form Designer generated code
 		void InitializeComponent(void)
 		{
 			this->topPanel = (gcnew System::Windows::Forms::Panel());
@@ -414,7 +414,7 @@ private: System::Windows::Forms::Label^ label4;
 				static_cast<System::Int32>(static_cast<System::Byte>(241)));
 			this->metric2->Controls->Add(this->metric2Text);
 			this->metric2->Controls->Add(this->metric2Value);
-			this->metric2->Location = System::Drawing::Point(25, 162);
+			this->metric2->Location = System::Drawing::Point(22, 162);
 			this->metric2->Name = L"metric2";
 			this->metric2->Size = System::Drawing::Size(379, 70);
 			this->metric2->TabIndex = 4;
@@ -428,7 +428,7 @@ private: System::Windows::Forms::Label^ label4;
 			this->metric2Text->Name = L"metric2Text";
 			this->metric2Text->Size = System::Drawing::Size(51, 18);
 			this->metric2Text->TabIndex = 1;
-			this->metric2Text->Text = L"rating";
+			this->metric2Text->Text = L"Rating";
 			// 
 			// metric2Value
 			// 
@@ -436,7 +436,7 @@ private: System::Windows::Forms::Label^ label4;
 			this->metric2Value->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
 				static_cast<System::Int32>(static_cast<System::Byte>(31)));
 			this->metric2Value->ImageAlign = System::Drawing::ContentAlignment::MiddleRight;
-			this->metric2Value->Location = System::Drawing::Point(51, 10);
+			this->metric2Value->Location = System::Drawing::Point(50, 10);
 			this->metric2Value->Name = L"metric2Value";
 			this->metric2Value->Size = System::Drawing::Size(325, 52);
 			this->metric2Value->TabIndex = 0;
@@ -448,7 +448,7 @@ private: System::Windows::Forms::Label^ label4;
 			this->profileInfo->Font = (gcnew System::Drawing::Font(L"Segoe UI", 9));
 			this->profileInfo->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(96)), static_cast<System::Int32>(static_cast<System::Byte>(102)),
 				static_cast<System::Int32>(static_cast<System::Byte>(110)));
-			this->profileInfo->Location = System::Drawing::Point(22, 104);
+			this->profileInfo->Location = System::Drawing::Point(20, 104);
 			this->profileInfo->Name = L"profileInfo";
 			this->profileInfo->Size = System::Drawing::Size(240, 36);
 			this->profileInfo->TabIndex = 2;
@@ -459,7 +459,7 @@ private: System::Windows::Forms::Label^ label4;
 			this->profileName->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 24, System::Drawing::FontStyle::Bold));
 			this->profileName->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
 				static_cast<System::Int32>(static_cast<System::Byte>(31)));
-			this->profileName->Location = System::Drawing::Point(22, 62);
+			this->profileName->Location = System::Drawing::Point(15, 62);
 			this->profileName->Name = L"profileName";
 			this->profileName->Size = System::Drawing::Size(401, 36);
 			this->profileName->TabIndex = 1;
@@ -490,6 +490,7 @@ private: System::Windows::Forms::Label^ label4;
 			this->queuePanel->Name = L"queuePanel";
 			this->queuePanel->Size = System::Drawing::Size(583, 394);
 			this->queuePanel->TabIndex = 2;
+			this->queuePanel->Resize += gcnew System::EventHandler(this, &DriverMenuForm::queuePanel_Resize);
 			// 
 			// panel4
 			// 
@@ -497,7 +498,7 @@ private: System::Windows::Forms::Label^ label4;
 				static_cast<System::Int32>(static_cast<System::Byte>(120)));
 			this->panel4->Controls->Add(this->lblTrips);
 			this->panel4->Controls->Add(this->lblTripsNumber);
-			this->panel4->Location = System::Drawing::Point(38, 34);
+			this->panel4->Location = System::Drawing::Point(46, 64);
 			this->panel4->Name = L"panel4";
 			this->panel4->Size = System::Drawing::Size(242, 134);
 			this->panel4->TabIndex = 18;
@@ -528,7 +529,7 @@ private: System::Windows::Forms::Label^ label4;
 				static_cast<System::Int32>(static_cast<System::Byte>(239)));
 			this->panel3->Controls->Add(this->lblGainsNumber);
 			this->panel3->Controls->Add(this->lblGains);
-			this->panel3->Location = System::Drawing::Point(286, 34);
+			this->panel3->Location = System::Drawing::Point(294, 64);
 			this->panel3->Name = L"panel3";
 			this->panel3->Size = System::Drawing::Size(242, 134);
 			this->panel3->TabIndex = 17;
@@ -561,7 +562,7 @@ private: System::Windows::Forms::Label^ label4;
 				static_cast<System::Int32>(static_cast<System::Byte>(120)));
 			this->panel2->Controls->Add(this->lblNetGains);
 			this->panel2->Controls->Add(this->lblNetGainsNumber);
-			this->panel2->Location = System::Drawing::Point(286, 178);
+			this->panel2->Location = System::Drawing::Point(294, 208);
 			this->panel2->Name = L"panel2";
 			this->panel2->Size = System::Drawing::Size(242, 145);
 			this->panel2->TabIndex = 16;
@@ -592,7 +593,7 @@ private: System::Windows::Forms::Label^ label4;
 				static_cast<System::Int32>(static_cast<System::Byte>(239)));
 			this->panel1->Controls->Add(this->lblComision);
 			this->panel1->Controls->Add(this->lblComisionNumber);
-			this->panel1->Location = System::Drawing::Point(38, 178);
+			this->panel1->Location = System::Drawing::Point(46, 208);
 			this->panel1->Name = L"panel1";
 			this->panel1->Size = System::Drawing::Size(242, 145);
 			this->panel1->TabIndex = 5;
@@ -634,20 +635,20 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			this->vehiclePanel->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Right));
 			this->vehiclePanel->BackColor = System::Drawing::Color::White;
+			this->vehiclePanel->Controls->Add(this->lblBrand);
+			this->vehiclePanel->Controls->Add(this->tbPlate);
+			this->vehiclePanel->Controls->Add(this->lblModel);
+			this->vehiclePanel->Controls->Add(this->tbModel);
+			this->vehiclePanel->Controls->Add(this->tbBrand);
 			this->vehiclePanel->Controls->Add(this->lblYear);
 			this->vehiclePanel->Controls->Add(this->lblColour);
-			this->vehiclePanel->Controls->Add(this->lblBrand);
-			this->vehiclePanel->Controls->Add(this->lblModel);
 			this->vehiclePanel->Controls->Add(this->lblPlate);
 			this->vehiclePanel->Controls->Add(this->tbYear);
 			this->vehiclePanel->Controls->Add(this->tbColour);
-			this->vehiclePanel->Controls->Add(this->tbModel);
-			this->vehiclePanel->Controls->Add(this->tbBrand);
-			this->vehiclePanel->Controls->Add(this->tbPlate);
 			this->vehiclePanel->Controls->Add(this->btnUpdate);
-			this->vehiclePanel->Controls->Add(this->vehicleText);
-			this->vehiclePanel->Controls->Add(this->vehicleName);
 			this->vehiclePanel->Controls->Add(this->vehicleTitle);
+			this->vehiclePanel->Controls->Add(this->vehicleName);
+			this->vehiclePanel->Controls->Add(this->vehicleText);
 			this->vehiclePanel->Location = System::Drawing::Point(1108, 202);
 			this->vehiclePanel->Name = L"vehiclePanel";
 			this->vehiclePanel->Size = System::Drawing::Size(372, 394);
@@ -807,8 +808,9 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// manualPanel
 			// 
-			this->manualPanel->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
-				| System::Windows::Forms::AnchorStyles::Left));
+			this->manualPanel->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->manualPanel->BackColor = System::Drawing::Color::White;
 			this->manualPanel->Controls->Add(this->btnPremium);
 			this->manualPanel->Controls->Add(this->btnStandard);
@@ -832,7 +834,7 @@ private: System::Windows::Forms::Label^ label4;
 			this->btnPremium->BackColor = System::Drawing::Color::White;
 			this->btnPremium->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnPremium->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 8, System::Drawing::FontStyle::Bold));
-			this->btnPremium->Location = System::Drawing::Point(191, 178);
+			this->btnPremium->Location = System::Drawing::Point(191, 207);
 			this->btnPremium->Name = L"btnPremium";
 			this->btnPremium->Size = System::Drawing::Size(75, 33);
 			this->btnPremium->TabIndex = 12;
@@ -845,7 +847,7 @@ private: System::Windows::Forms::Label^ label4;
 			this->btnStandard->BackColor = System::Drawing::Color::White;
 			this->btnStandard->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnStandard->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 8, System::Drawing::FontStyle::Bold));
-			this->btnStandard->Location = System::Drawing::Point(110, 178);
+			this->btnStandard->Location = System::Drawing::Point(110, 207);
 			this->btnStandard->Name = L"btnStandard";
 			this->btnStandard->Size = System::Drawing::Size(75, 33);
 			this->btnStandard->TabIndex = 11;
@@ -859,7 +861,7 @@ private: System::Windows::Forms::Label^ label4;
 			this->btnEconomic->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnEconomic->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 8, System::Drawing::FontStyle::Bold));
 			this->btnEconomic->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-			this->btnEconomic->Location = System::Drawing::Point(29, 177);
+			this->btnEconomic->Location = System::Drawing::Point(29, 206);
 			this->btnEconomic->Name = L"btnEconomic";
 			this->btnEconomic->Size = System::Drawing::Size(75, 33);
 			this->btnEconomic->TabIndex = 10;
@@ -869,11 +871,12 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// btnRegister
 			// 
+			this->btnRegister->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Right));
 			this->btnRegister->BackColor = System::Drawing::Color::Black;
 			this->btnRegister->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnRegister->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
 			this->btnRegister->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
-			this->btnRegister->Location = System::Drawing::Point(516, 167);
+			this->btnRegister->Location = System::Drawing::Point(516, 196);
 			this->btnRegister->Name = L"btnRegister";
 			this->btnRegister->Size = System::Drawing::Size(154, 44);
 			this->btnRegister->TabIndex = 9;
@@ -887,18 +890,21 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// tbDistance
 			// 
+			this->tbDistance->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->tbDistance->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 12));
-			this->tbDistance->Location = System::Drawing::Point(349, 178);
+			this->tbDistance->Location = System::Drawing::Point(349, 207);
 			this->tbDistance->Name = L"tbDistance";
 			this->tbDistance->Size = System::Drawing::Size(97, 27);
 			this->tbDistance->TabIndex = 8;
 			// 
 			// manualKmLabel
 			// 
+			this->manualKmLabel->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Right));
 			this->manualKmLabel->Font = (gcnew System::Drawing::Font(L"Segoe UI", 9, System::Drawing::FontStyle::Bold));
 			this->manualKmLabel->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(30)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
 				static_cast<System::Int32>(static_cast<System::Byte>(38)));
-			this->manualKmLabel->Location = System::Drawing::Point(346, 156);
+			this->manualKmLabel->Location = System::Drawing::Point(346, 185);
 			this->manualKmLabel->Name = L"manualKmLabel";
 			this->manualKmLabel->Size = System::Drawing::Size(130, 22);
 			this->manualKmLabel->TabIndex = 7;
@@ -909,7 +915,7 @@ private: System::Windows::Forms::Label^ label4;
 			this->manualTypeLabel->Font = (gcnew System::Drawing::Font(L"Segoe UI", 9, System::Drawing::FontStyle::Bold));
 			this->manualTypeLabel->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(30)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
 				static_cast<System::Int32>(static_cast<System::Byte>(38)));
-			this->manualTypeLabel->Location = System::Drawing::Point(24, 156);
+			this->manualTypeLabel->Location = System::Drawing::Point(24, 185);
 			this->manualTypeLabel->Name = L"manualTypeLabel";
 			this->manualTypeLabel->Size = System::Drawing::Size(130, 22);
 			this->manualTypeLabel->TabIndex = 5;
@@ -917,18 +923,21 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// tbDestination
 			// 
+			this->tbDestination->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->tbDestination->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 12));
-			this->tbDestination->Location = System::Drawing::Point(349, 101);
+			this->tbDestination->Location = System::Drawing::Point(349, 130);
 			this->tbDestination->Name = L"tbDestination";
 			this->tbDestination->Size = System::Drawing::Size(237, 27);
 			this->tbDestination->TabIndex = 4;
 			// 
 			// manualEndLabel
 			// 
+			this->manualEndLabel->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Right));
 			this->manualEndLabel->Font = (gcnew System::Drawing::Font(L"Segoe UI", 9, System::Drawing::FontStyle::Bold));
 			this->manualEndLabel->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(30)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
 				static_cast<System::Int32>(static_cast<System::Byte>(38)));
-			this->manualEndLabel->Location = System::Drawing::Point(346, 76);
+			this->manualEndLabel->Location = System::Drawing::Point(346, 105);
 			this->manualEndLabel->Name = L"manualEndLabel";
 			this->manualEndLabel->Size = System::Drawing::Size(130, 22);
 			this->manualEndLabel->TabIndex = 3;
@@ -936,8 +945,10 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// tbOrigin
 			// 
+			this->tbOrigin->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left));
 			this->tbOrigin->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 12));
-			this->tbOrigin->Location = System::Drawing::Point(25, 101);
+			this->tbOrigin->Location = System::Drawing::Point(25, 130);
 			this->tbOrigin->Name = L"tbOrigin";
 			this->tbOrigin->Size = System::Drawing::Size(221, 27);
 			this->tbOrigin->TabIndex = 2;
@@ -947,7 +958,7 @@ private: System::Windows::Forms::Label^ label4;
 			this->manualStartLabel->Font = (gcnew System::Drawing::Font(L"Segoe UI", 9, System::Drawing::FontStyle::Bold));
 			this->manualStartLabel->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(30)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
 				static_cast<System::Int32>(static_cast<System::Byte>(38)));
-			this->manualStartLabel->Location = System::Drawing::Point(24, 76);
+			this->manualStartLabel->Location = System::Drawing::Point(24, 105);
 			this->manualStartLabel->Name = L"manualStartLabel";
 			this->manualStartLabel->Size = System::Drawing::Size(130, 22);
 			this->manualStartLabel->TabIndex = 1;
@@ -983,11 +994,13 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// lblprice
 			// 
+			this->lblprice->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left));
 			this->lblprice->BackColor = System::Drawing::Color::Transparent;
 			this->lblprice->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 25, System::Drawing::FontStyle::Bold));
 			this->lblprice->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
 				static_cast<System::Int32>(static_cast<System::Byte>(31)));
-			this->lblprice->Location = System::Drawing::Point(36, 137);
+			this->lblprice->Location = System::Drawing::Point(53, 152);
 			this->lblprice->Name = L"lblprice";
 			this->lblprice->Size = System::Drawing::Size(238, 68);
 			this->lblprice->TabIndex = 7;
@@ -996,11 +1009,13 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// lbltipes
 			// 
+			this->lbltipes->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->lbltipes->BackColor = System::Drawing::Color::WhiteSmoke;
 			this->lbltipes->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 22, System::Drawing::FontStyle::Bold));
 			this->lbltipes->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
 				static_cast<System::Int32>(static_cast<System::Byte>(31)));
-			this->lbltipes->Location = System::Drawing::Point(384, 156);
+			this->lbltipes->Location = System::Drawing::Point(401, 171);
 			this->lbltipes->Name = L"lbltipes";
 			this->lbltipes->Size = System::Drawing::Size(238, 34);
 			this->lbltipes->TabIndex = 6;
@@ -1009,21 +1024,25 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// lblOtoD
 			// 
+			this->lblOtoD->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Left)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->lblOtoD->BackColor = System::Drawing::Color::Transparent;
 			this->lblOtoD->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 22, System::Drawing::FontStyle::Bold));
 			this->lblOtoD->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
 				static_cast<System::Int32>(static_cast<System::Byte>(31)));
-			this->lblOtoD->Location = System::Drawing::Point(36, 76);
+			this->lblOtoD->Location = System::Drawing::Point(53, 87);
 			this->lblOtoD->Name = L"lblOtoD";
-			this->lblOtoD->Size = System::Drawing::Size(586, 34);
+			this->lblOtoD->Size = System::Drawing::Size(586, 42);
 			this->lblOtoD->TabIndex = 5;
 			this->lblOtoD->Text = L"-";
 			this->lblOtoD->TextAlign = System::Drawing::ContentAlignment::MiddleCenter;
 			// 
 			// btnRight
 			// 
+			this->btnRight->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->btnRight->Font = (gcnew System::Drawing::Font(L"Microsoft Sans Serif", 10));
-			this->btnRight->Location = System::Drawing::Point(636, 137);
+			this->btnRight->Location = System::Drawing::Point(654, 152);
 			this->btnRight->Name = L"btnRight";
 			this->btnRight->Size = System::Drawing::Size(24, 23);
 			this->btnRight->TabIndex = 3;
@@ -1033,8 +1052,10 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// btnLeft
 			// 
+			this->btnLeft->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left));
 			this->btnLeft->Font = (gcnew System::Drawing::Font(L"Microsoft Sans Serif", 10));
-			this->btnLeft->Location = System::Drawing::Point(1, 137);
+			this->btnLeft->Location = System::Drawing::Point(15, 152);
 			this->btnLeft->Name = L"btnLeft";
 			this->btnLeft->Size = System::Drawing::Size(24, 23);
 			this->btnLeft->TabIndex = 2;
@@ -1044,11 +1065,14 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// historyListView
 			// 
+			this->historyListView->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->historyListView->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(249)), static_cast<System::Int32>(static_cast<System::Byte>(250)),
 				static_cast<System::Int32>(static_cast<System::Byte>(247)));
 			this->historyListView->BorderStyle = System::Windows::Forms::BorderStyle::None;
 			this->historyListView->HideSelection = false;
-			this->historyListView->Location = System::Drawing::Point(24, 68);
+			this->historyListView->Location = System::Drawing::Point(41, 83);
 			this->historyListView->Name = L"historyListView";
 			this->historyListView->Size = System::Drawing::Size(610, 164);
 			this->historyListView->TabIndex = 1;
@@ -1203,176 +1227,166 @@ private: System::Windows::Forms::Label^ label4;
 
 		}
 
-	#pragma endregion
+#pragma endregion
 		// DATOS PUBLICOS DEL CONDUCTOR LOGUEADO
-		public:
-			String^ dni = "";
-			String^ name = "";
-			String^ password = "";
+	public:
+		String^ dni = "";
+		String^ name = "";
+		String^ password = "";
 
 
 		// LOGICA y PUBLIC
-		#pragma endregion
-		public:
+#pragma endregion
+	public:
 
 
-		private:
+	private:
 
-			
+
 		//
 		// Configuracion global de form
 		//
-			void ConfigureForm()
-			{
-				this->CenterToScreen();
-				this->KeyPreview = true;
-				this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::FixedSingle;
-				this->MaximizeBox = false;
+		void ConfigureForm()
+		{
+			this->CenterToScreen();
+			this->KeyPreview = true;
+			this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::FixedSingle;
+			this->MaximizeBox = false;
 
-				try { this->Icon = gcnew System::Drawing::Icon("./resources/LYNX_image.ico"); }
-				catch (...) {}
-			}
+			try { this->Icon = gcnew System::Drawing::Icon("./resources/LYNX_image.ico"); }
+			catch (...) {}
+		}
 
 		//
 		// Load Form
 		//
 			// Cuando cargue el formulario
-			System::Void DriverMenuForm_Load(System::Object^ sender, System::EventArgs^ e)
-			{
-				normalSize = this->Size;
-				normalLocation = this->Location;
-				normalState = this->WindowState;
+		System::Void DriverMenuForm_Load(System::Object^ sender, System::EventArgs^ e)
+		{
+			normalSize = this->Size;
+			normalLocation = this->Location;
+			normalState = this->WindowState;
 
-				if (authManager == nullptr || String::IsNullOrEmpty(loggedDriverDni))
-					return;
+			if (authManager == nullptr || String::IsNullOrEmpty(loggedDriverDni))
+				return;
 
-				String^ driverDni = loggedDriverDni;
-				std::string dniStr = msclr::interop::marshal_as<std::string>(driverDni);
-
-
-				Driver d = authManager->getDriverByDni(dniStr);
-				String^ n = gcnew System::String(d.getName().c_str());
-				String^ id = gcnew System::String(d.getDriverId().c_str());
-				float profit = d.getNetEarnings();
-				float rating = d.getRating();
-				String^ model = gcnew System::String(d.getVehicle().getModel().c_str());
-				String^ brand = gcnew System::String(d.getVehicle().getBrand().c_str());
-				String^ plate = gcnew System::String(d.getVehicle().getPlate().c_str());
-				String^ colour = gcnew System::String(d.getVehicle().getColor().c_str());
-				int year = d.getVehicle().getYear();
-
-				this->profileName->Text = n;
-				this->profileInfo->Text = "Driver ID: " + id + " | Lima metropolitana";
-				this->metric2Value->Text = "" + rating;
-				this->vehicleName->Text = brand;
-				this->vehicleText->Text = "Placa" + plate + " | " + model + " | " + colour + " | " + year;
-
-				Driver current = authManager->getDriverByDni(dniStr);
+			String^ driverDni = loggedDriverDni;
+			std::string dniStr = msclr::interop::marshal_as<std::string>(driverDni);
 
 
-				this->lblTripsNumber->Text = "" + current.getTotalTrips();
-				this->lblGainsNumber->Text = "" + current.getTotalEarnings();
-				this->lblComisionNumber->Text = "" + current.getTotalEarnings() * 0.20f;
-				this->lblNetGainsNumber->Text = "" + current.getNetEarnings();
+			Driver d = authManager->getDriverByDni(dniStr);
+			String^ n = gcnew System::String(d.getName().c_str());
+			String^ id = gcnew System::String(d.getDriverId().c_str());
+			float profit = d.getNetEarnings();
+			float rating = d.getRating();
+			String^ model = gcnew System::String(d.getVehicle().getModel().c_str());
+			String^ brand = gcnew System::String(d.getVehicle().getBrand().c_str());
+			String^ plate = gcnew System::String(d.getVehicle().getPlate().c_str());
+			String^ colour = gcnew System::String(d.getVehicle().getColor().c_str());
+			int year = d.getVehicle().getYear();
 
-				// Consigue todos los viajes del conductors
-				std::vector<Trip> historial = exportarHistoryTrips(*tripManager);
-				String^ dnii = dni;
-				std::vector<Trip> historialDriver;
+			this->profileName->Text = n;
+			this->profileInfo->Text = "Driver ID: " + id + " | Lima metropolitana";
+			this->metric2Value->Text = "" + rating;
+			this->vehicleName->Text = brand;
+			this->vehicleText->Text = "Placa" + plate + " | " + model + " | " + colour + " | " + year;
 
-				for (int i = 0; i < historial.size(); i++) {
-					// Solo mostramos en el historial los viajes que le pertenecen al DNI del pasajero logueado
-					if (historial[i].getDriverDni() == msclr::interop::marshal_as<std::string>(dnii)) {
-						historialDriver.push_back(historial[i]);
-					}
-				}
+			Driver current = authManager->getDriverByDni(dniStr);
 
-				if (!historialDriver.empty()) {
-					String^ ori = gcnew System::String((historialDriver[0].getOrigin()).c_str());
-					String^ desti = gcnew System::String((historialDriver[0].getDestination()).c_str());
 
-					this->lastTripText->Text = "" + ori + " -> " + desti + " | S/ " + historialDriver[0].getPrice();
-					switch (historialDriver[0].getTipe()) {
-					case 1:
-						this->lastTripDot->BackColor = System::Drawing::Color::LightGreen;
-						break;
-					case 2:
-						this->lastTripDot->BackColor = System::Drawing::Color::LightSteelBlue;
-						break;
-					case 3:
-						this->lastTripDot->BackColor = System::Drawing::Color::Goldenrod;
-						break;
-					}
+			this->lblTripsNumber->Text = "" + current.getTotalTrips();
+			this->lblGainsNumber->Text = "" + current.getTotalEarnings();
+			this->lblComisionNumber->Text = "" + current.getTotalEarnings() * 0.20f;
+			this->lblNetGainsNumber->Text = "" + current.getNetEarnings();
 
-					this->lblOtoD->Text = ori + " --- " + desti;
-					this->lblprice->Text = "S/ " + historialDriver[index].getPrice();
+			// Consigue todos los viajes del conductors
+			std::vector<Trip> historial = exportarHistoryTrips(*tripManager);
+			String^ dnii = dni;
+			std::vector<Trip> historialDriver;
 
-					switch (historialDriver[index].getTipe()) {
-					case 1:
-						this->lbltipes->BackColor = System::Drawing::Color::LightGreen;
-						this->lbltipes->Text = "ECONOMICO";
-						break;
-					case 2:
-						this->lbltipes->BackColor = System::Drawing::Color::LightSteelBlue;
-						this->lbltipes->Text = "STANDARD";
-						break;
-					case 3:
-						this->lbltipes->BackColor = System::Drawing::Color::Goldenrod;
-						this->lbltipes->Text = "PREMIUM";
-						break;
-					}
-				}
-
-				try {
-					this->Icon = gcnew System::Drawing::Icon("./resources/LYNX_image.ico");
-					this->pictureBoxIcon->Image = System::Drawing::Image::FromFile("resources/LYNX_image.png");
-					this->pictureBoxIcon->SizeMode = System::Windows::Forms::PictureBoxSizeMode::Zoom;
-				}
-				catch (...) {}
-
-				// RefreshDriverPanel();
-
-				FormsStatus::SaveWindow(this);
-
-				if (FormsStatus::isFullscreen)
-				{
-					FormsStatus::ApplyWindow(this);
+			for (int i = 0; i < historial.size(); i++) {
+				// Solo mostramos en el historial los viajes que le pertenecen al DNI del pasajero logueado
+				if (historial[i].getDriverDni() == msclr::interop::marshal_as<std::string>(dnii)) {
+					historialDriver.push_back(historial[i]);
 				}
 			}
+
+			if (!historialDriver.empty()) {
+				String^ ori = gcnew System::String((historialDriver[0].getOrigin()).c_str());
+				String^ desti = gcnew System::String((historialDriver[0].getDestination()).c_str());
+
+				this->lastTripText->Text = "" + ori + " -> " + desti + " | S/ " + historialDriver[0].getPrice();
+				switch (historialDriver[0].getTipe()) {
+				case 1:
+					this->lastTripDot->BackColor = System::Drawing::Color::LightGreen;
+					break;
+				case 2:
+					this->lastTripDot->BackColor = System::Drawing::Color::LightSteelBlue;
+					break;
+				case 3:
+					this->lastTripDot->BackColor = System::Drawing::Color::Goldenrod;
+					break;
+				}
+
+				this->lblOtoD->Text = ori + " --- " + desti;
+				this->lblprice->Text = "S/ " + historialDriver[index].getPrice();
+
+				switch (historialDriver[index].getTipe()) {
+				case 1:
+					this->lbltipes->BackColor = System::Drawing::Color::LightGreen;
+					this->lbltipes->Text = "ECONOMICO";
+					break;
+				case 2:
+					this->lbltipes->BackColor = System::Drawing::Color::LightSteelBlue;
+					this->lbltipes->Text = "STANDARD";
+					break;
+				case 3:
+					this->lbltipes->BackColor = System::Drawing::Color::Goldenrod;
+					this->lbltipes->Text = "PREMIUM";
+					break;
+				}
+			}
+
+			try {
+				this->Icon = gcnew System::Drawing::Icon("./resources/LYNX_image.ico");
+				this->pictureBoxIcon->Image = System::Drawing::Image::FromFile("resources/LYNX_image.png");
+				this->pictureBoxIcon->SizeMode = System::Windows::Forms::PictureBoxSizeMode::Zoom;
+			}
+			catch (...) {}
+
+			// RefreshDriverPanel();
+
+			FormsStatus::SaveWindow(this);
+
+			if (FormsStatus::isFullscreen)
+			{
+				FormsStatus::ApplyWindow(this);
+			}
+		}
 
 		//
 		// Full screen function
 		//
-			System::Drawing::Size normalSize;
-			System::Drawing::Point normalLocation;
-			System::Windows::Forms::FormWindowState normalState;
+		System::Drawing::Size normalSize;
+		System::Drawing::Point normalLocation;
+		System::Windows::Forms::FormWindowState normalState;
 
-			System::Void DriverMenuForm_KeyDown(System::Object^ sender, System::Windows::Forms::KeyEventArgs^ e)
+		System::Void DriverMenuForm_KeyDown(System::Object^ sender, System::Windows::Forms::KeyEventArgs^ e)
+		{
+			if (e->KeyCode == System::Windows::Forms::Keys::F11)
 			{
-				if (e->KeyCode == System::Windows::Forms::Keys::F11)
+				if (!FormsStatus::isFullscreen)
 				{
-					if (!FormsStatus::isFullscreen)
-					{
-						normalSize = this->Size;
-						normalLocation = this->Location;
-						normalState = this->WindowState;
-						FormsStatus::SaveWindow(this);
+					normalSize = this->Size;
+					normalLocation = this->Location;
+					normalState = this->WindowState;
+					FormsStatus::SaveWindow(this);
 
-						this->FormBorderStyle =System::Windows::Forms::FormBorderStyle::None;
-						this->WindowState = System::Windows::Forms::FormWindowState::Maximized;
-						FormsStatus::isFullscreen = true;
-					}
-					else
-					{
-						this->WindowState = System::Windows::Forms::FormWindowState::Normal;
-						this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::FixedSingle;
-						this->Size = FormsStatus::normalSize;
-						this->Location = FormsStatus::normalLocation;
-						FormsStatus::isFullscreen = false;
-					}
+					this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::None;
+					this->WindowState = System::Windows::Forms::FormWindowState::Maximized;
+					FormsStatus::isFullscreen = true;
 				}
-
-				if (e->KeyCode == System::Windows::Forms::Keys::Escape && FormsStatus::isFullscreen)
+				else
 				{
 					this->WindowState = System::Windows::Forms::FormWindowState::Normal;
 					this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::FixedSingle;
@@ -1381,6 +1395,16 @@ private: System::Windows::Forms::Label^ label4;
 					FormsStatus::isFullscreen = false;
 				}
 			}
+
+			if (e->KeyCode == System::Windows::Forms::Keys::Escape && FormsStatus::isFullscreen)
+			{
+				this->WindowState = System::Windows::Forms::FormWindowState::Normal;
+				this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::FixedSingle;
+				this->Size = FormsStatus::normalSize;
+				this->Location = FormsStatus::normalLocation;
+				FormsStatus::isFullscreen = false;
+			}
+		}
 
 		//
 		// Click functions
@@ -1406,210 +1430,239 @@ private: System::Windows::Forms::Label^ label4;
 				authManager->reloadDrivers();
 		}
 
+		// Reparte el ancho disponible de "Ganancias" entre las 2 columnas de tarjetas (panel4/panel1 a la izquierda,
+		// panel3/panel2 a la derecha) para que las 4 crezcan EXACTAMENTE IGUAL.
+		System::Void queuePanel_Resize(System::Object^ sender, System::EventArgs^ e)
+		{
+			if (queuePanel == nullptr || panel4 == nullptr || panel3 == nullptr || panel2 == nullptr || panel1 == nullptr)
+				return;
+
+			int leftMargin = panel4->Location.X;                                    // margen izquierdo orig (38)
+			int rightMargin = queuePanel->ClientSize.Width - (panel3->Location.X + panel3->Width); // margen derecho orig (55), tomado del ancho de diseño
+			int gap = panel3->Location.X - (panel4->Location.X + panel4->Width);     // separacion origi entre columnas
+
+			// Se fija una sola vez el margen/gap originales para no arrastrar valores ya modificados
+			if (gananciasRightMarginOriginal == -1) gananciasRightMarginOriginal = rightMargin;
+			if (gananciasGapOriginal == -1) gananciasGapOriginal = gap;
+
+			int colWidth = (queuePanel->ClientSize.Width - leftMargin - gananciasRightMarginOriginal - gananciasGapOriginal) / 2;
+			if (colWidth < 100) colWidth = 100; // ancho minimo para que no se vea aplastado
+
+			panel4->Width = colWidth;
+			panel1->Width = colWidth;
+
+			panel3->Location = System::Drawing::Point(leftMargin + colWidth + gananciasGapOriginal, panel3->Location.Y);
+			panel2->Location = System::Drawing::Point(leftMargin + colWidth + gananciasGapOriginal, panel2->Location.Y);
+			panel3->Width = colWidth;
+			panel2->Width = colWidth;
+		}
 
 
-private: System::Void btnPremium_Click(System::Object^ sender, System::EventArgs^ e) {
-	this->btnPremium->BackColor = System::Drawing::Color::Black;
-	this->btnPremium->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
-	this->btnStandard->BackColor = System::Drawing::Color::White;
-	this->btnStandard->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-	this->btnEconomic->BackColor = System::Drawing::Color::White;
-	this->btnEconomic->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-	type = 3;
-}
-	   String^ origin;
-	   String^ destination;
-	   String^ driverName;
-	   String^ driverDni;
-	   int type = 0;
-	   bool update = false;
-	   int originalType = 0;
-	   float distance = 0;
 
-	   bool isNaNString(const std::string& str) {
-		   std::istringstream iss(str);
-		   double num;
-		   return !(iss >> num && iss.eof());
-	   }
-	   string generarTripId(TripManager& tripMgr)
-	   {
-		   return tripMgr.previewNextTripId();
-	   }
-	   string fechaActual()
-	   {
-		   std::time_t now = std::time(nullptr);
-		   std::tm localTime{};
-		   localtime_s(&localTime, &now);
-		   char buffer[16];
-		   std::strftime(buffer, sizeof(buffer), "%d/%m/%Y", &localTime);
-		   return buffer;
-	   }
-	   vector<Trip> exportarWaitingTrips(TripManager& tripMgr)
-	   {
-		   vector<Trip> lista;
-		   auto waitingQueue = tripMgr.getWaitingQueue();
-
-		   while (!waitingQueue.isEmpty()) {
-			   Trip t = waitingQueue.getFront();
-			   lista.push_back(t);
-			   waitingQueue.dequeue();
-		   }
-		   return lista;
-	   }
-
-	   // exportarActiveTrips: pasa los viajes activos de la lista doble a vector
-	   vector<Trip> exportarActiveTrips(TripManager& tripMgr)
-	   {
-		   vector<Trip> lista;
-		   for (int i = 0; i < tripMgr.getActiveTrips().getSize(); i++) {
-			   lista.push_back(tripMgr.getActiveTrips().get(i));
-		   }
-		   return lista;
-	   }
-
-	   // exportarHistoryTrips: extrae el historial de la pila sin perder el contenido original
-	   vector<Trip> exportarHistoryTrips(TripManager& tripMgr)
-	   {
-		   
-		   vector<Trip> lista;
-		   ::Stack<Trip>& history = tripMgr.getHistory();
-		   ::Stack<Trip> temp;
-		   /*
-		   while (!history.isEmpty()) {
-			   Trip t = history.peek();
-			   lista.push_back(t);
-			   temp.push(t);
-			   history.pop();
-		   }*/
-		   while (!history.isEmpty()) {
-			   // Usar const& evita una copia intermedia destructiva en esta línea
-			   const Trip& t = history.peek();
-			   lista.push_back(t);
-			   temp.push(t);
-			   history.pop();
-		   }
-		   while (!temp.isEmpty()) {
-			   history.push(temp.peek());
-			   temp.pop();
-		   }
-		   
-		   return lista;
-	
-	   }
-
-	   vector<Trip> exportarTodosLosTrips(TripManager& tripMgr)
-	   {
-		   vector<Trip> total = exportarWaitingTrips(tripMgr);
-		   vector<Trip> activos = exportarActiveTrips(tripMgr);
-		   vector<Trip> historial = exportarHistoryTrips(tripMgr);
-		   total.insert(total.end(), activos.begin(), activos.end());
-		   total.insert(total.end(), historial.begin(), historial.end());
-		   return total;
-	   }
-
-	   void guardarDatos(FileManager& fileManager, AuthManager& authMgr, TripManager& tripMgr)
-	   {
-		   authMgr.saveAll();
-		   fileManager.guardarTripsTXT(tripMgr.exportAllTrips());
-	   }
-
-private: System::Void btnStandard_Click(System::Object^ sender, System::EventArgs^ e) {
-	this->btnStandard->BackColor = System::Drawing::Color::Black;
-	this->btnStandard->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
-	this->btnEconomic->BackColor = System::Drawing::Color::White;
-	this->btnEconomic->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-	this->btnPremium->BackColor = System::Drawing::Color::White;
-	this->btnPremium->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-	type = 2;
-}
-private: System::Void btnEconomic_Click(System::Object^ sender, System::EventArgs^ e) {
-	this->btnEconomic->BackColor = System::Drawing::Color::Black;
-	this->btnEconomic->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
-	this->btnStandard->BackColor = System::Drawing::Color::White;
-	this->btnStandard->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-	this->btnPremium->BackColor = System::Drawing::Color::White;
-	this->btnPremium->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-	type = 1;
-}
-private: System::Void btnRegister_Click(System::Object^ sender, System::EventArgs^ e) {
-	String^ o = this->tbOrigin->Text->Trim();
-	String^ d = this->tbDestination->Text->Trim();
-
-	
-
-	//si esta vacio retorna y muestra una alerta
-	if (this->tbDistance->Text == "" || this->tbDestination->Text == "" || this->tbOrigin->Text == "" || type == 0) {
-		MessageBox::Show("Por favor llene todos los campos", "Solicitar Viaje", MessageBoxButtons::OK);
-		return;
+	private: System::Void btnPremium_Click(System::Object^ sender, System::EventArgs^ e) {
+		this->btnPremium->BackColor = System::Drawing::Color::Black;
+		this->btnPremium->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
+		this->btnStandard->BackColor = System::Drawing::Color::White;
+		this->btnStandard->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+		this->btnEconomic->BackColor = System::Drawing::Color::White;
+		this->btnEconomic->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+		type = 3;
 	}
+		   String^ origin;
+		   String^ destination;
+		   String^ driverName;
+		   String^ driverDni;
+		   int type = 0;
+		   bool update = false;
+		   int gananciasRightMarginOriginal = -1; // margen derecho original de las tarjetas de Ganancias
+		   int gananciasGapOriginal = -1;         // separacion original entre columnas de tarjetas
+		   int originalType = 0;
+		   float distance = 0;
 
-	// Verifica si la distancia es contiene alguna letra o caracter que no sea numero
-	if (isNaNString(msclr::interop::marshal_as<std::string>(this->tbDistance->Text->Trim()))) {
-		MessageBox::Show("La distancia debe ser un numero", "Solicitar Viaje", MessageBoxButtons::OK);
-		return;
+		   bool isNaNString(const std::string& str) {
+			   std::istringstream iss(str);
+			   double num;
+			   return !(iss >> num && iss.eof());
+		   }
+		   string generarTripId(TripManager& tripMgr)
+		   {
+			   return tripMgr.previewNextTripId();
+		   }
+		   string fechaActual()
+		   {
+			   std::time_t now = std::time(nullptr);
+			   std::tm localTime{};
+			   localtime_s(&localTime, &now);
+			   char buffer[16];
+			   std::strftime(buffer, sizeof(buffer), "%d/%m/%Y", &localTime);
+			   return buffer;
+		   }
+		   vector<Trip> exportarWaitingTrips(TripManager& tripMgr)
+		   {
+			   vector<Trip> lista;
+			   auto waitingQueue = tripMgr.getWaitingQueue();
+
+			   while (!waitingQueue.isEmpty()) {
+				   Trip t = waitingQueue.getFront();
+				   lista.push_back(t);
+				   waitingQueue.dequeue();
+			   }
+			   return lista;
+		   }
+
+		   // exportarActiveTrips: pasa los viajes activos de la lista doble a vector
+		   vector<Trip> exportarActiveTrips(TripManager& tripMgr)
+		   {
+			   vector<Trip> lista;
+			   for (int i = 0; i < tripMgr.getActiveTrips().getSize(); i++) {
+				   lista.push_back(tripMgr.getActiveTrips().get(i));
+			   }
+			   return lista;
+		   }
+
+		   // exportarHistoryTrips: extrae el historial de la pila sin perder el contenido original
+		   vector<Trip> exportarHistoryTrips(TripManager& tripMgr)
+		   {
+
+			   vector<Trip> lista;
+			   ::Stack<Trip>& history = tripMgr.getHistory();
+			   ::Stack<Trip> temp;
+			   /*
+			   while (!history.isEmpty()) {
+				   Trip t = history.peek();
+				   lista.push_back(t);
+				   temp.push(t);
+				   history.pop();
+			   }*/
+			   while (!history.isEmpty()) {
+				   // Usar const& evita una copia intermedia destructiva en esta línea
+				   const Trip& t = history.peek();
+				   lista.push_back(t);
+				   temp.push(t);
+				   history.pop();
+			   }
+			   while (!temp.isEmpty()) {
+				   history.push(temp.peek());
+				   temp.pop();
+			   }
+
+			   return lista;
+
+		   }
+
+		   vector<Trip> exportarTodosLosTrips(TripManager& tripMgr)
+		   {
+			   vector<Trip> total = exportarWaitingTrips(tripMgr);
+			   vector<Trip> activos = exportarActiveTrips(tripMgr);
+			   vector<Trip> historial = exportarHistoryTrips(tripMgr);
+			   total.insert(total.end(), activos.begin(), activos.end());
+			   total.insert(total.end(), historial.begin(), historial.end());
+			   return total;
+		   }
+
+		   void guardarDatos(FileManager& fileManager, AuthManager& authMgr, TripManager& tripMgr)
+		   {
+			   authMgr.saveAll();
+			   fileManager.guardarTripsTXT(tripMgr.exportAllTrips());
+		   }
+
+	private: System::Void btnStandard_Click(System::Object^ sender, System::EventArgs^ e) {
+		this->btnStandard->BackColor = System::Drawing::Color::Black;
+		this->btnStandard->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
+		this->btnEconomic->BackColor = System::Drawing::Color::White;
+		this->btnEconomic->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+		this->btnPremium->BackColor = System::Drawing::Color::White;
+		this->btnPremium->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+		type = 2;
 	}
-	originalType = type;
-	type = 0;
-	distance = std::stof(msclr::interop::marshal_as<std::string>(this->tbDistance->Text->Trim()));
-
-	String^ dnii = dni;
-	Driver current = authManager->getDriverByDni(msclr::interop::marshal_as<std::string>(dnii));
-	
-	Trip nuevo;
-	nuevo.setTripId(generarTripId(*tripManager));
-	nuevo.setOrigin(msclr::interop::marshal_as<std::string>(o)); 
-	nuevo.setDestination(msclr::interop::marshal_as<std::string>(d));
-	nuevo.setTipe(originalType); nuevo.setPassengerDni("");
-	nuevo.setDriverName(current.getName()); 
-	nuevo.setDriverDni(msclr::interop::marshal_as<std::string>(dnii)); 
-	nuevo.setDate(fechaActual());
-	nuevo.setPrice(nuevo.calcPrice(originalType, distance)); 
-	nuevo.setStatus("completado");
-	
-	String^ n = name;
-
-	//tripManager->createTrip2(msclr::interop::marshal_as<std::string>(o), msclr::interop::marshal_as<std::string>(d), originalType, distance, msclr::interop::marshal_as<std::string>(n), msclr::interop::marshal_as<std::string>(dnii), "", fechaActual());
-
-	
-	authManager->driverAcceptRide(msclr::interop::marshal_as<std::string>(dnii), nuevo.getPrice());
-	authManager->driverFinishRide(msclr::interop::marshal_as<std::string>(dnii));
-	tripManager->getHistory().push(nuevo);
-	
-	
-	guardarDatos(*fileManager, *authManager, *tripManager);
-	
-	current = authManager->getDriverByDni(msclr::interop::marshal_as<std::string>(dnii));
-	//limpia el apartado de solicitar viaje
-	this->tbOrigin->Text = "";
-	this->tbDestination->Text = "";
-	this->tbDistance->Text = "";
-
-	
-	//Todos los botones a su color predeterminado
-	this->btnStandard->BackColor = System::Drawing::Color::White;
-	this->btnStandard->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-	this->btnEconomic->BackColor = System::Drawing::Color::White;
-	this->btnEconomic->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-	this->btnPremium->BackColor = System::Drawing::Color::White;
-	this->btnPremium->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+	private: System::Void btnEconomic_Click(System::Object^ sender, System::EventArgs^ e) {
+		this->btnEconomic->BackColor = System::Drawing::Color::Black;
+		this->btnEconomic->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
+		this->btnStandard->BackColor = System::Drawing::Color::White;
+		this->btnStandard->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+		this->btnPremium->BackColor = System::Drawing::Color::White;
+		this->btnPremium->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+		type = 1;
+	}
+	private: System::Void btnRegister_Click(System::Object^ sender, System::EventArgs^ e) {
+		String^ o = this->tbOrigin->Text->Trim();
+		String^ d = this->tbDestination->Text->Trim();
 
 
 
+		//si esta vacio retorna y muestra una alerta
+		if (this->tbDistance->Text == "" || this->tbDestination->Text == "" || this->tbOrigin->Text == "" || type == 0) {
+			MessageBox::Show("Por favor llene todos los campos", "Solicitar Viaje", MessageBoxButtons::OK);
+			return;
+		}
 
-	this->lblTripsNumber->Text = "" + current.getTotalTrips();
-	this->lblGainsNumber->Text = "" + current.getTotalEarnings();
-	this->lblComisionNumber->Text = "" + current.getTotalEarnings() * 0.20f;
-	this->lblNetGainsNumber->Text = "" + current.getNetEarnings();
+		// Verifica si la distancia es contiene alguna letra o caracter que no sea numero
+		if (isNaNString(msclr::interop::marshal_as<std::string>(this->tbDistance->Text->Trim()))) {
+			MessageBox::Show("La distancia debe ser un numero", "Solicitar Viaje", MessageBoxButtons::OK);
+			return;
+		}
+		originalType = type;
+		type = 0;
+		distance = std::stof(msclr::interop::marshal_as<std::string>(this->tbDistance->Text->Trim()));
 
-	try {
+		String^ dnii = dni;
+		Driver current = authManager->getDriverByDni(msclr::interop::marshal_as<std::string>(dnii));
 
-		std::vector<Trip> historial = exportarHistoryTrips(*tripManager);
+		Trip nuevo;
+		nuevo.setTripId(generarTripId(*tripManager));
+		nuevo.setOrigin(msclr::interop::marshal_as<std::string>(o));
+		nuevo.setDestination(msclr::interop::marshal_as<std::string>(d));
+		nuevo.setTipe(originalType); nuevo.setPassengerDni("");
+		nuevo.setDriverName(current.getName());
+		nuevo.setDriverDni(msclr::interop::marshal_as<std::string>(dnii));
+		nuevo.setDate(fechaActual());
+		nuevo.setPrice(nuevo.calcPrice(originalType, distance));
+		nuevo.setStatus("completado");
+
+		String^ n = name;
+
+		//tripManager->createTrip2(msclr::interop::marshal_as<std::string>(o), msclr::interop::marshal_as<std::string>(d), originalType, distance, msclr::interop::marshal_as<std::string>(n), msclr::interop::marshal_as<std::string>(dnii), "", fechaActual());
 
 
-		std::vector<Trip> historialDriver;
+		authManager->driverAcceptRide(msclr::interop::marshal_as<std::string>(dnii), nuevo.getPrice());
+		authManager->driverFinishRide(msclr::interop::marshal_as<std::string>(dnii));
+		tripManager->getHistory().push(nuevo);
 
 
-		for (int i = 0; i < historial.size(); i++) {
+		guardarDatos(*fileManager, *authManager, *tripManager);
+
+		current = authManager->getDriverByDni(msclr::interop::marshal_as<std::string>(dnii));
+		//limpia el apartado de solicitar viaje
+		this->tbOrigin->Text = "";
+		this->tbDestination->Text = "";
+		this->tbDistance->Text = "";
+
+
+		//Todos los botones a su color predeterminado
+		this->btnStandard->BackColor = System::Drawing::Color::White;
+		this->btnStandard->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+		this->btnEconomic->BackColor = System::Drawing::Color::White;
+		this->btnEconomic->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+		this->btnPremium->BackColor = System::Drawing::Color::White;
+		this->btnPremium->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+
+
+
+
+		this->lblTripsNumber->Text = "" + current.getTotalTrips();
+		this->lblGainsNumber->Text = "" + current.getTotalEarnings();
+		this->lblComisionNumber->Text = "" + current.getTotalEarnings() * 0.20f;
+		this->lblNetGainsNumber->Text = "" + current.getNetEarnings();
+
+		try {
+
+			std::vector<Trip> historial = exportarHistoryTrips(*tripManager);
+
+
+			std::vector<Trip> historialDriver;
+
+
+			for (int i = 0; i < historial.size(); i++) {
 
 			if (historial[i].getDriverDni() == msclr::interop::marshal_as<std::string>(dnii)) {
 				historialDriver.push_back(historial[i]);
@@ -1618,21 +1671,78 @@ private: System::Void btnRegister_Click(System::Object^ sender, System::EventArg
 		if (!historialDriver.empty()) {
 			size_t ultimoIdx = historialDriver.size() - 1;
 
-			String^ ori = gcnew System::String((historialDriver[0].getOrigin()).c_str());
-			String^ desti = gcnew System::String((historialDriver[0].getDestination()).c_str());
+				String^ ori = gcnew System::String((historialDriver[0].getOrigin()).c_str());
+				String^ desti = gcnew System::String((historialDriver[0].getDestination()).c_str());
 
-			this->lastTripText->Text = "" + ori + " -> " + desti + " | S/ " + historialDriver[0].getPrice() + " " + historialDriver[0].getTipe();
+				this->lastTripText->Text = "" + ori + " -> " + desti + " | S/ " + historialDriver[0].getPrice() + " " + historialDriver[0].getTipe();
 
-			switch (historialDriver[0].getTipe()) {
-			case 1: this->lastTripDot->BackColor = System::Drawing::Color::LightGreen; break;
-			case 2: this->lastTripDot->BackColor = System::Drawing::Color::LightSteelBlue; break;
-			case 3: this->lastTripDot->BackColor = System::Drawing::Color::Goldenrod; break;
+				switch (historialDriver[0].getTipe()) {
+				case 1: this->lastTripDot->BackColor = System::Drawing::Color::LightGreen; break;
+				case 2: this->lastTripDot->BackColor = System::Drawing::Color::LightSteelBlue; break;
+				case 3: this->lastTripDot->BackColor = System::Drawing::Color::Goldenrod; break;
+				}
+
+				this->lblOtoD->Text = ori + " --- " + desti;
+				this->lblprice->Text = "S/ " + historialDriver[0].getPrice();
+
+				switch (historialDriver[0].getTipe()) {
+				case 1:
+					this->lbltipes->BackColor = System::Drawing::Color::LightGreen;
+					this->lbltipes->Text = "ECONOMICO";
+					break;
+				case 2:
+					this->lbltipes->BackColor = System::Drawing::Color::LightSteelBlue;
+					this->lbltipes->Text = "STANDARD";
+					break;
+				case 3:
+					this->lbltipes->BackColor = System::Drawing::Color::Goldenrod;
+					this->lbltipes->Text = "PREMIUM";
+					break;
+				}
 			}
+			else {
+				// En caso de que el historial por alguna razón se quede vacío, limpias las etiquetas
+				this->lastTripText->Text = "No hay viajes registrados";
+				this->lblOtoD->Text = "-";
+				this->lblprice->Text = "S/ 0.00";
+				this->lbltipes->Text = "NINGUNO";
+			}
+		}
+		catch (...) {}
 
+	}
+	private: System::Void btnRegister_Leave(System::Object^ sender, System::EventArgs^ e) {
+	}
+	private: System::Void btnRegister_MouseDown(System::Object^ sender, System::Windows::Forms::MouseEventArgs^ e) {
+	}
+	private: System::Void btnRegister_MouseMove(System::Object^ sender, System::Windows::Forms::MouseEventArgs^ e) {
+	}
+	private: System::Void btnRegister_MouseLeave(System::Object^ sender, System::EventArgs^ e) {
+	}
+		   int index = 0;
+	private: System::Void btnLeft_Click(System::Object^ sender, System::EventArgs^ e) {
+		std::vector<Trip> historial = exportarHistoryTrips(*tripManager);
+		std::vector<Trip> historialDriver;
+		String^ dnii = dni;
+
+
+		for (int i = 0; i < historial.size(); i++) {
+			// Solo mostramos en el historial los viajes que le pertenecen al DNI del pasajero logueado
+			if (historial[i].getDriverDni() == msclr::interop::marshal_as<std::string>(dnii)) {
+				historialDriver.push_back(historial[i]);
+			}
+		}
+
+		if (!historialDriver.empty()) {
+			if (index > 0) {
+				index--;
+			}
+			String^ ori = gcnew System::String((historialDriver[index].getOrigin()).c_str());
+			String^ desti = gcnew System::String((historialDriver[index].getDestination()).c_str());
 			this->lblOtoD->Text = ori + " --- " + desti;
-			this->lblprice->Text = "S/ " + historialDriver[0].getPrice();
+			this->lblprice->Text = "S/ " + historialDriver[index].getPrice();
 
-			switch (historialDriver[0].getTipe()) {
+			switch (historialDriver[index].getTipe()) {
 			case 1:
 				this->lbltipes->BackColor = System::Drawing::Color::LightGreen;
 				this->lbltipes->Text = "ECONOMICO";
@@ -1647,316 +1757,260 @@ private: System::Void btnRegister_Click(System::Object^ sender, System::EventArg
 				break;
 			}
 		}
-		else {
-			// En caso de que el historial por alguna razón se quede vacío, limpias las etiquetas
-			this->lastTripText->Text = "No hay viajes registrados";
-			this->lblOtoD->Text = "-";
-			this->lblprice->Text = "S/ 0.00";
-			this->lbltipes->Text = "NINGUNO";
+	}
+	private: System::Void btnRight_Click(System::Object^ sender, System::EventArgs^ e) {
+		std::vector<Trip> historial = exportarHistoryTrips(*tripManager);
+		std::vector<Trip> historialDriver;
+		String^ dnii = dni;
+
+
+		for (int i = 0; i < historial.size(); i++) {
+			// Solo mostramos en el historial los viajes que le pertenecen al DNI del pasajero logueado
+			if (historial[i].getDriverDni() == msclr::interop::marshal_as<std::string>(dnii)) {
+				historialDriver.push_back(historial[i]);
+			}
+		}
+
+		if (!historialDriver.empty()) {
+			if (index < historialDriver.size() - 1) {
+				index++;
+			}
+			String^ ori = gcnew System::String((historialDriver[index].getOrigin()).c_str());
+			String^ desti = gcnew System::String((historialDriver[index].getDestination()).c_str());
+			this->lblOtoD->Text = ori + " --- " + desti;
+			this->lblprice->Text = "S/ " + historialDriver[index].getPrice();
+
+			switch (historialDriver[index].getTipe()) {
+			case 1:
+				this->lbltipes->BackColor = System::Drawing::Color::LightGreen;
+				this->lbltipes->Text = "ECONOMICO";
+				break;
+			case 2:
+				this->lbltipes->BackColor = System::Drawing::Color::LightSteelBlue;
+				this->lbltipes->Text = "STANDARD";
+				break;
+			case 3:
+				this->lbltipes->BackColor = System::Drawing::Color::Goldenrod;
+				this->lbltipes->Text = "PREMIUM";
+				break;
+			}
 		}
 	}
-	catch (...) {}
-	
-}
-private: System::Void btnRegister_Leave(System::Object^ sender, System::EventArgs^ e) {
-}
-private: System::Void btnRegister_MouseDown(System::Object^ sender, System::Windows::Forms::MouseEventArgs^ e) {
-}
-private: System::Void btnRegister_MouseMove(System::Object^ sender, System::Windows::Forms::MouseEventArgs^ e) {
-}
-private: System::Void btnRegister_MouseLeave(System::Object^ sender, System::EventArgs^ e) {
-}
-	   int index = 0;
-private: System::Void btnLeft_Click(System::Object^ sender, System::EventArgs^ e) {
-	std::vector<Trip> historial = exportarHistoryTrips(*tripManager);
-	std::vector<Trip> historialDriver;
-	String^ dnii = dni;
+	private: System::Void btnUpdateVehicle_Click(System::Object^ sender, System::EventArgs^ e) {
 
 
-	for (int i = 0; i < historial.size(); i++) {
-		// Solo mostramos en el historial los viajes que le pertenecen al DNI del pasajero logueado
-		if (historial[i].getDriverDni() == msclr::interop::marshal_as<std::string>(dnii)) {
-			historialDriver.push_back(historial[i]);
-		}
 	}
 
-	if (!historialDriver.empty()) {
-		if (index > 0) {
-			index--;
-		}
-		String^ ori = gcnew System::String((historialDriver[index].getOrigin()).c_str());
-		String^ desti = gcnew System::String((historialDriver[index].getDestination()).c_str());
-		this->lblOtoD->Text = ori + " --- " + desti;
-		this->lblprice->Text = "S/ " + historialDriver[index].getPrice();
+	private: System::Void btnUpdate_Click(System::Object^ sender, System::EventArgs^ e) {
+		if (!update) {
+			this->lblBrand->Visible = true;
+			this->lblPlate->Visible = true;
+			this->lblColour->Visible = true;
+			this->lblYear->Visible = true;
+			this->lblModel->Visible = true;
 
-		switch (historialDriver[index].getTipe()) {
-		case 1:
-			this->lbltipes->BackColor = System::Drawing::Color::LightGreen;
-			this->lbltipes->Text = "ECONOMICO";
-			break;
-		case 2:
-			this->lbltipes->BackColor = System::Drawing::Color::LightSteelBlue;
-			this->lbltipes->Text = "STANDARD";
-			break;
-		case 3:
-			this->lbltipes->BackColor = System::Drawing::Color::Goldenrod;
-			this->lbltipes->Text = "PREMIUM";
-			break;
-		}
-	}
-}
-private: System::Void btnRight_Click(System::Object^ sender, System::EventArgs^ e) {
-	std::vector<Trip> historial = exportarHistoryTrips(*tripManager);
-	std::vector<Trip> historialDriver;
-	String^ dnii = dni;
+			this->tbBrand->Visible = true;
+			this->tbPlate->Visible = true;
+			this->tbColour->Visible = true;
+			this->tbYear->Visible = true;
+			this->tbModel->Visible = true;
 
-
-	for (int i = 0; i < historial.size(); i++) {
-		// Solo mostramos en el historial los viajes que le pertenecen al DNI del pasajero logueado
-		if (historial[i].getDriverDni() == msclr::interop::marshal_as<std::string>(dnii)) {
-			historialDriver.push_back(historial[i]);
-		}
-	}
-
-	if (!historialDriver.empty()) {
-		if (index < historialDriver.size() - 1) {
-			index++;
-		}
-		String^ ori = gcnew System::String((historialDriver[index].getOrigin()).c_str());
-		String^ desti = gcnew System::String((historialDriver[index].getDestination()).c_str());
-		this->lblOtoD->Text = ori + " --- " + desti;
-		this->lblprice->Text = "S/ " + historialDriver[index].getPrice();
-
-		switch (historialDriver[index].getTipe()) {
-		case 1:
-			this->lbltipes->BackColor = System::Drawing::Color::LightGreen;
-			this->lbltipes->Text = "ECONOMICO";
-			break;
-		case 2:
-			this->lbltipes->BackColor = System::Drawing::Color::LightSteelBlue;
-			this->lbltipes->Text = "STANDARD";
-			break;
-		case 3:
-			this->lbltipes->BackColor = System::Drawing::Color::Goldenrod;
-			this->lbltipes->Text = "PREMIUM";
-			break;
-		}
-	}
-}
-private: System::Void btnUpdateVehicle_Click(System::Object^ sender, System::EventArgs^ e) {
-	
-
-}
-	   
-private: System::Void btnUpdate_Click(System::Object^ sender, System::EventArgs^ e) {
-	if (!update) {
-		this->lblBrand->Visible = true;
-		this->lblPlate->Visible = true;
-		this->lblColour->Visible = true;
-		this->lblYear->Visible = true;
-		this->lblModel->Visible = true;
-
-		this->tbBrand->Visible = true;
-		this->tbPlate->Visible = true;
-		this->tbColour->Visible = true;
-		this->tbYear->Visible = true;
-		this->tbModel->Visible = true;
-
-		this->vehicleText->Visible = false;
-		update = true;
-		return;
-	}
-
-	if (update) {
-		// Guardar los txt box como Strings^
-		String^ plateText = this->tbPlate->Text->Trim();
-		String^ brandText = this->tbBrand->Text->Trim();
-		String^ modelText = this->tbModel->Text;
-		String^ colourText = this->tbColour->Text;
-		String^ yearText = this->tbYear->Text;
-		// ===============================================================================================
-		// ===============================================================================================
-		// ===============================================================================================
-		// ===============================================================================================
-
-
-		// Verificar que los espacios no esten vacios
-		if (plateText->Length == 0 || brandText->Length == 0 || modelText->Length == 0 || colourText->Length == 0 || yearText->Length == 0) {
-			MessageBox::Show("Por favor llene todos los campos", "Registro", MessageBoxButtons::OK);
+			this->vehicleText->Visible = false;
+			update = true;
 			return;
 		}
 
-		//Verificar si se pudo o no acceder al gestionador de archivos
-		if (authManager == nullptr) {
-			MessageBox::Show("No se pudo acceder al gestor de usuarios", "Registro", MessageBoxButtons::OK);
-			return;
-		}
-
-		if (isNaNString(msclr::interop::marshal_as<std::string>(yearText))) {
-			MessageBox::Show("Anio invalido. Debe ser un numero entero", "Registro", MessageBoxButtons::OK);
-			return;
-		}
-
-		// Converitr con marshal as al tipo de dato que quiero segun un String^
-		std::string plate = msclr::interop::marshal_as<std::string>(plateText);
-		std::string brand = msclr::interop::marshal_as<std::string>(brandText);
-		std::string model = msclr::interop::marshal_as<std::string>(modelText);
-		std::string colour = msclr::interop::marshal_as<std::string>(colourText);
-		int year = std::stoi(msclr::interop::marshal_as<std::string>(yearText));
+		if (update) {
+			// Guardar los txt box como Strings^
+			String^ plateText = this->tbPlate->Text->Trim();
+			String^ brandText = this->tbBrand->Text->Trim();
+			String^ modelText = this->tbModel->Text;
+			String^ colourText = this->tbColour->Text;
+			String^ yearText = this->tbYear->Text;
+			// ===============================================================================================
+			// ===============================================================================================
+			// ===============================================================================================
+			// ===============================================================================================
 
 
-		//Vaciar los campos
-		this->tbBrand->Text = "";
-		this->tbYear->Text = "";
-		this->tbModel->Text = "";
-		this->tbPlate->Text = "";
-		this->tbColour->Text = "";
+			// Verificar que los espacios no esten vacios
+			if (plateText->Length == 0 || brandText->Length == 0 || modelText->Length == 0 || colourText->Length == 0 || yearText->Length == 0) {
+				MessageBox::Show("Por favor llene todos los campos", "Registro", MessageBoxButtons::OK);
+				return;
+			}
+
+			//Verificar si se pudo o no acceder al gestionador de archivos
+			if (authManager == nullptr) {
+				MessageBox::Show("No se pudo acceder al gestor de usuarios", "Registro", MessageBoxButtons::OK);
+				return;
+			}
+
+			if (isNaNString(msclr::interop::marshal_as<std::string>(yearText))) {
+				MessageBox::Show("Anio invalido. Debe ser un numero entero", "Registro", MessageBoxButtons::OK);
+				return;
+			}
+
+			// Converitr con marshal as al tipo de dato que quiero segun un String^
+			std::string plate = msclr::interop::marshal_as<std::string>(plateText);
+			std::string brand = msclr::interop::marshal_as<std::string>(brandText);
+			std::string model = msclr::interop::marshal_as<std::string>(modelText);
+			std::string colour = msclr::interop::marshal_as<std::string>(colourText);
+			int year = std::stoi(msclr::interop::marshal_as<std::string>(yearText));
 
 
-		// Hacer validacion del anio si es un numero o es mayor al 2000 o menor al actual ( 2026 )
-		if (year < 2000 || year >2026) {
-			MessageBox::Show("Anio invalido. El anio del vehiculo debe ser despues del 2000 y antes del anio actual", "Registro", MessageBoxButtons::OK);
+			//Vaciar los campos
+			this->tbBrand->Text = "";
+			this->tbYear->Text = "";
+			this->tbModel->Text = "";
+			this->tbPlate->Text = "";
+			this->tbColour->Text = "";
+
+
+			// Hacer validacion del anio si es un numero o es mayor al 2000 o menor al actual ( 2026 )
+			if (year < 2000 || year >2026) {
+				MessageBox::Show("Anio invalido. El anio del vehiculo debe ser despues del 2000 y antes del anio actual", "Registro", MessageBoxButtons::OK);
+				return;
+			}
+
+
+
+			String^ dn = dni;
+			authManager->updateDriverData(msclr::interop::marshal_as<std::string>(dn), brand, colour, plate, model, year);
+
+			Driver d = authManager->getDriverByDni(msclr::interop::marshal_as<std::string>(dn));
+			String^ models = gcnew System::String(model.c_str());
+			String^ brands = gcnew System::String(brand.c_str());
+			String^ plates = gcnew System::String(plate.c_str());
+			String^ colours = gcnew System::String(colour.c_str());
+			int years = d.getVehicle().getYear();
+
+
+			this->vehicleName->Text = brands;
+			this->vehicleText->Text = "Placa " + plates + " | " + models + " | " + colours + " | " + years;
+
+			this->lblBrand->Visible = false;
+			this->lblPlate->Visible = false;
+			this->lblColour->Visible = false;
+			this->lblYear->Visible = false;
+			this->lblModel->Visible = false;
+
+			this->tbBrand->Visible = false;
+			this->tbPlate->Visible = false;
+			this->tbColour->Visible = false;
+			this->tbYear->Visible = false;
+			this->tbModel->Visible = false;
+
+			this->vehicleText->Visible = true;
+			update = false;
 			return;
 		}
 
 
+	}
+	private: System::Void btnUpdate_Click_1(System::Object^ sender, System::EventArgs^ e) {
+		if (!update) {
+			this->lblBrand->Visible = true;
+			this->lblPlate->Visible = true;
+			this->lblColour->Visible = true;
+			this->lblYear->Visible = true;
+			this->lblModel->Visible = true;
 
-		String^ dn = dni;
-		authManager->updateDriverData(msclr::interop::marshal_as<std::string>(dn), brand, colour, plate, model, year);
+			this->tbBrand->Visible = true;
+			this->tbPlate->Visible = true;
+			this->tbColour->Visible = true;
+			this->tbYear->Visible = true;
+			this->tbModel->Visible = true;
 
-		Driver d = authManager->getDriverByDni(msclr::interop::marshal_as<std::string>(dn));
-		String^ models = gcnew System::String(model.c_str());
-		String^ brands = gcnew System::String(brand.c_str());
-		String^ plates = gcnew System::String(plate.c_str());
-		String^ colours = gcnew System::String(colour.c_str());
-		int years = d.getVehicle().getYear();
+			this->vehicleText->Visible = false;
+			update = true;
+			return;
+		}
 
-		
-		this->vehicleName->Text = brands;
-		this->vehicleText->Text = "Placa " + plates + " | " + models + " | " + colours + " | " + years;
+		if (update) {
+			// Guardar los txt box como Strings^
+			String^ plateText = this->tbPlate->Text->Trim();
+			String^ brandText = this->tbBrand->Text->Trim();
+			String^ modelText = this->tbModel->Text;
+			String^ colourText = this->tbColour->Text;
+			String^ yearText = this->tbYear->Text;
+			// ===============================================================================================
+			// ===============================================================================================
+			// ===============================================================================================
+			// ===============================================================================================
 
-		this->lblBrand->Visible = false;
-		this->lblPlate->Visible = false;
-		this->lblColour->Visible = false;
-		this->lblYear->Visible = false;
-		this->lblModel->Visible = false;
 
-		this->tbBrand->Visible = false;
-		this->tbPlate->Visible = false;
-		this->tbColour->Visible = false;
-		this->tbYear->Visible = false;
-		this->tbModel->Visible = false;
+			// Verificar que los espacios no esten vacios
+			if (plateText->Length == 0 || brandText->Length == 0 || modelText->Length == 0 || colourText->Length == 0 || yearText->Length == 0) {
+				MessageBox::Show("Por favor llene todos los campos", "Registro", MessageBoxButtons::OK);
+				return;
+			}
 
-		this->vehicleText->Visible = true;
-		update = false;
-		return;
+			//Verificar si se pudo o no acceder al gestionador de archivos
+			if (authManager == nullptr) {
+				MessageBox::Show("No se pudo acceder al gestor de usuarios", "Registro", MessageBoxButtons::OK);
+				return;
+			}
+
+			if (isNaNString(msclr::interop::marshal_as<std::string>(yearText))) {
+				MessageBox::Show("Anio invalido. Debe ser un numero entero", "Registro", MessageBoxButtons::OK);
+				return;
+			}
+
+			// Converitr con marshal as al tipo de dato que quiero segun un String^
+			std::string plate = msclr::interop::marshal_as<std::string>(plateText);
+			std::string brand = msclr::interop::marshal_as<std::string>(brandText);
+			std::string model = msclr::interop::marshal_as<std::string>(modelText);
+			std::string colour = msclr::interop::marshal_as<std::string>(colourText);
+			int year = std::stoi(msclr::interop::marshal_as<std::string>(yearText));
+
+
+			//Vaciar los campos
+			this->tbBrand->Text = "";
+			this->tbYear->Text = "";
+			this->tbModel->Text = "";
+			this->tbPlate->Text = "";
+			this->tbColour->Text = "";
+
+
+			// Hacer validacion del anio si es un numero o es mayor al 2000 o menor al actual ( 2026 )
+			if (year < 2000 || year >2026) {
+				MessageBox::Show("Anio invalido. El anio del vehiculo debe ser despues del 2000 y antes del anio actual", "Registro", MessageBoxButtons::OK);
+				return;
+			}
+
+
+
+			String^ dn = dni;
+			authManager->updateDriverData(msclr::interop::marshal_as<std::string>(dn), brand, colour, plate, model, year);
+			authManager->reloadDrivers();
+			Driver d = authManager->getDriverByDni(msclr::interop::marshal_as<std::string>(dn));
+			String^ models = gcnew System::String(d.getVehicle().getModel().c_str());
+			String^ brands = gcnew System::String(d.getVehicle().getBrand().c_str());
+			String^ plates = gcnew System::String(d.getVehicle().getPlate().c_str());
+			String^ colours = gcnew System::String(d.getVehicle().getColor().c_str());
+			int years = d.getVehicle().getYear();
+
+			this->vehicleName->Text = brands;
+			this->vehicleText->Text = "Placa " + plates + " | " + models + " | " + colours + " | " + years;
+
+			this->lblBrand->Visible = false;
+			this->lblPlate->Visible = false;
+			this->lblColour->Visible = false;
+			this->lblYear->Visible = false;
+			this->lblModel->Visible = false;
+
+			this->tbBrand->Visible = false;
+			this->tbPlate->Visible = false;
+			this->tbColour->Visible = false;
+			this->tbYear->Visible = false;
+			this->tbModel->Visible = false;
+
+			this->vehicleText->Visible = true;
+			update = false;
+			return;
+		}
 	}
 
-	
-}
-private: System::Void btnUpdate_Click_1(System::Object^ sender, System::EventArgs^ e) {
-	if (!update) {
-		this->lblBrand->Visible = true;
-		this->lblPlate->Visible = true;
-		this->lblColour->Visible = true;
-		this->lblYear->Visible = true;
-		this->lblModel->Visible = true;
-
-		this->tbBrand->Visible = true;
-		this->tbPlate->Visible = true;
-		this->tbColour->Visible = true;
-		this->tbYear->Visible = true;
-		this->tbModel->Visible = true;
-
-		this->vehicleText->Visible = false;
-		update = true;
-		return;
-	}
-
-	if (update) {
-		// Guardar los txt box como Strings^
-		String^ plateText = this->tbPlate->Text->Trim();
-		String^ brandText = this->tbBrand->Text->Trim();
-		String^ modelText = this->tbModel->Text;
-		String^ colourText = this->tbColour->Text;
-		String^ yearText = this->tbYear->Text;
-		// ===============================================================================================
-		// ===============================================================================================
-		// ===============================================================================================
-		// ===============================================================================================
-
-
-		// Verificar que los espacios no esten vacios
-		if (plateText->Length == 0 || brandText->Length == 0 || modelText->Length == 0 || colourText->Length == 0 || yearText->Length == 0) {
-			MessageBox::Show("Por favor llene todos los campos", "Registro", MessageBoxButtons::OK);
-			return;
-		}
-
-		//Verificar si se pudo o no acceder al gestionador de archivos
-		if (authManager == nullptr) {
-			MessageBox::Show("No se pudo acceder al gestor de usuarios", "Registro", MessageBoxButtons::OK);
-			return;
-		}
-
-		if (isNaNString(msclr::interop::marshal_as<std::string>(yearText))) {
-			MessageBox::Show("Anio invalido. Debe ser un numero entero", "Registro", MessageBoxButtons::OK);
-			return;
-		}
-
-		// Converitr con marshal as al tipo de dato que quiero segun un String^
-		std::string plate = msclr::interop::marshal_as<std::string>(plateText);
-		std::string brand = msclr::interop::marshal_as<std::string>(brandText);
-		std::string model = msclr::interop::marshal_as<std::string>(modelText);
-		std::string colour = msclr::interop::marshal_as<std::string>(colourText);
-		int year = std::stoi(msclr::interop::marshal_as<std::string>(yearText));
-
-
-		//Vaciar los campos
-		this->tbBrand->Text = "";
-		this->tbYear->Text = "";
-		this->tbModel->Text = "";
-		this->tbPlate->Text = "";
-		this->tbColour->Text = "";
-
-
-		// Hacer validacion del anio si es un numero o es mayor al 2000 o menor al actual ( 2026 )
-		if (year < 2000 || year >2026) {
-			MessageBox::Show("Anio invalido. El anio del vehiculo debe ser despues del 2000 y antes del anio actual", "Registro", MessageBoxButtons::OK);
-			return;
-		}
-
-
-
-		String^ dn = dni;
-		authManager->updateDriverData(msclr::interop::marshal_as<std::string>(dn), brand, colour, plate, model, year);
-		authManager->reloadDrivers();
-		Driver d = authManager->getDriverByDni(msclr::interop::marshal_as<std::string>(dn));
-		String^ models = gcnew System::String(d.getVehicle().getModel().c_str());
-		String^ brands = gcnew System::String(d.getVehicle().getBrand().c_str());
-		String^ plates = gcnew System::String(d.getVehicle().getPlate().c_str());
-		String^ colours = gcnew System::String(d.getVehicle().getColor().c_str());
-		int years = d.getVehicle().getYear();
-
-		this->vehicleName->Text = brands;
-		this->vehicleText->Text = "Placa " + plates + " | " + models + " | " + colours + " | " + years;
-
-		this->lblBrand->Visible = false;
-		this->lblPlate->Visible = false;
-		this->lblColour->Visible = false;
-		this->lblYear->Visible = false;
-		this->lblModel->Visible = false;
-
-		this->tbBrand->Visible = false;
-		this->tbPlate->Visible = false;
-		this->tbColour->Visible = false;
-		this->tbYear->Visible = false;
-		this->tbModel->Visible = false;
-
-		this->vehicleText->Visible = true;
-		update = false;
-		return;
-	}
-}
 
 };
 }

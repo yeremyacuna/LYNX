@@ -102,5 +102,5 @@ DRV-0101|Roberto Galvez|39310742|Roberto2020|2.5|1|11|876.7|NTM-117|Volkswagen|V
 DRV-0102|Walter Gomez|65629437|Walter2026|1.1|1|13|1132.3|TAC-538|Ford|Ka|Plata|2018
 DRV-0103|Piero Coronado|53619907|piero862|2.1|1|12|432.5|CQZ-561|Volkswagen|Jetta|Naranja|2015
 DRV-0104|Joaquin Choque|35365617|Joaquin2019|2.2|0|15|2290.2|VCT-376|Mercedes-Benz|GLA|Blanco|2022
-DRV-0105|Javier Yupanqui|19232674|javierx7232|2.4|1|15|303.2|QHD-661|Audi|A3|Beige|2010
+DRV-0105|Javier Yupanqui|19232674|javierx7232|2.4|1|15|303.2|TTX-234|Tesla|SixSeven|Red|2021
 DRV-0106|Fernando Sanchez|39867026|fern1050!|3.7|0|5|168.1|VQN-167|Chevrolet|Spark|Celeste|2019
