@@ -20,8 +20,13 @@ private:
     int rightIdx(int i)  const { return 2 * i + 2; }
 
     void resize(int newCapacity) {
+        if (newCapacity < size_)
+            newCapacity = size_;
+
         T* newBlock = new T[newCapacity];
-        for (int i = 0; i < size_; i++) newBlock[i] = data_[i];
+        for (int i = 0; i < size_; i++) 
+            newBlock[i] = data_[i];
+
         delete[] data_;
         data_ = newBlock;
         capacity_ = newCapacity;
@@ -55,6 +60,13 @@ public:
 
     Heap(int capacity = 16, Compare cmp = [](const T& a, const T& b) { return a > b; })
         : data_(new T[capacity]), size_(0), capacity_(capacity), greater_(cmp) {
+
+        if (capacity < 1)
+            capacity = 1;
+
+        capacity_ = capacity;
+        data_ = new T[capacity_];
+
     }
 
     ~Heap() {
@@ -82,7 +94,9 @@ public:
     }
 
     void buildHeap(T* arr, int n) {
-        if (n > capacity_) resize(n);
+        if (capacity_ < n)
+            resize(n);
+
         for (int i = 0; i < n; i++) data_[i] = arr[i];
         size_ = n;
         for (int i = n / 2 - 1; i >= 0; i--) siftDown(i);

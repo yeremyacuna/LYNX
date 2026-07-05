@@ -194,12 +194,12 @@ namespace LYNX {
 			// 
 			// ActualTripTitle
 			// 
-			this->ActualTripTitle->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 18, System::Drawing::FontStyle::Bold));
-			this->ActualTripTitle->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
-				static_cast<System::Int32>(static_cast<System::Byte>(31)));
+			this->ActualTripTitle->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
+			this->ActualTripTitle->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->ActualTripTitle->Location = System::Drawing::Point(9, 8);
 			this->ActualTripTitle->Name = L"ActualTripTitle";
-			this->ActualTripTitle->Size = System::Drawing::Size(220, 28);
+			this->ActualTripTitle->Size = System::Drawing::Size(220, 52);
 			this->ActualTripTitle->TabIndex = 0;
 			this->ActualTripTitle->Text = L"Viaje Actual";
 			// 
@@ -209,7 +209,6 @@ namespace LYNX {
 			this->vehiclePanel->BackColor = System::Drawing::Color::White;
 			this->vehiclePanel->Controls->Add(this->tbPastPassword);
 			this->vehiclePanel->Controls->Add(this->lblPastPassword);
-			this->vehiclePanel->Controls->Add(this->lblUpdateProfile);
 			this->vehiclePanel->Controls->Add(this->lblRating);
 			this->vehiclePanel->Controls->Add(this->lblDni);
 			this->vehiclePanel->Controls->Add(this->label8);
@@ -220,12 +219,13 @@ namespace LYNX {
 			this->vehiclePanel->Controls->Add(this->lblTrips);
 			this->vehiclePanel->Controls->Add(this->lblName);
 			this->vehiclePanel->Controls->Add(this->btnUpdate);
-			this->vehiclePanel->Controls->Add(this->ProfileTitle);
 			this->vehiclePanel->Controls->Add(this->tbNewName);
 			this->vehiclePanel->Controls->Add(this->lblNewName);
 			this->vehiclePanel->Controls->Add(this->lblNewPassword);
 			this->vehiclePanel->Controls->Add(this->tbNewPassword);
 			this->vehiclePanel->Controls->Add(this->btnConfirm);
+			this->vehiclePanel->Controls->Add(this->lblUpdateProfile);
+			this->vehiclePanel->Controls->Add(this->ProfileTitle);
 			this->vehiclePanel->Location = System::Drawing::Point(1074, 209);
 			this->vehiclePanel->Name = L"vehiclePanel";
 			this->vehiclePanel->Size = System::Drawing::Size(406, 387);
@@ -247,7 +247,8 @@ namespace LYNX {
 			// 
 			this->lblPastPassword->AutoSize = true;
 			this->lblPastPassword->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 10, System::Drawing::FontStyle::Bold));
-			this->lblPastPassword->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->lblPastPassword->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->lblPastPassword->Location = System::Drawing::Point(12, 162);
 			this->lblPastPassword->Name = L"lblPastPassword";
 			this->lblPastPassword->Size = System::Drawing::Size(126, 17);
@@ -257,12 +258,12 @@ namespace LYNX {
 			// 
 			// lblUpdateProfile
 			// 
-			this->lblUpdateProfile->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 18, System::Drawing::FontStyle::Bold));
-			this->lblUpdateProfile->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
-				static_cast<System::Int32>(static_cast<System::Byte>(31)));
-			this->lblUpdateProfile->Location = System::Drawing::Point(12, 4);
+			this->lblUpdateProfile->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
+			this->lblUpdateProfile->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
+			this->lblUpdateProfile->Location = System::Drawing::Point(11, 4);
 			this->lblUpdateProfile->Name = L"lblUpdateProfile";
-			this->lblUpdateProfile->Size = System::Drawing::Size(220, 28);
+			this->lblUpdateProfile->Size = System::Drawing::Size(220, 41);
 			this->lblUpdateProfile->TabIndex = 27;
 			this->lblUpdateProfile->Text = L"Actualizar Perfil";
 			this->lblUpdateProfile->Visible = false;
@@ -272,7 +273,8 @@ namespace LYNX {
 			this->lblRating->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Right));
 			this->lblRating->AutoSize = true;
 			this->lblRating->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
-			this->lblRating->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->lblRating->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->lblRating->Location = System::Drawing::Point(343, 4);
 			this->lblRating->Name = L"lblRating";
 			this->lblRating->Size = System::Drawing::Size(50, 33);
@@ -302,12 +304,11 @@ namespace LYNX {
 			// 
 			// lblNumSpent
 			// 
-			this->lblNumSpent->AutoSize = true;
 			this->lblNumSpent->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
 			this->lblNumSpent->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-			this->lblNumSpent->Location = System::Drawing::Point(235, 183);
+			this->lblNumSpent->Location = System::Drawing::Point(243, 184);
 			this->lblNumSpent->Name = L"lblNumSpent";
-			this->lblNumSpent->Size = System::Drawing::Size(62, 33);
+			this->lblNumSpent->Size = System::Drawing::Size(151, 33);
 			this->lblNumSpent->TabIndex = 32;
 			this->lblNumSpent->Text = L"S/.0";
 			// 
@@ -316,7 +317,7 @@ namespace LYNX {
 			this->lblNumTrips->AutoSize = true;
 			this->lblNumTrips->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
 			this->lblNumTrips->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-			this->lblNumTrips->Location = System::Drawing::Point(77, 183);
+			this->lblNumTrips->Location = System::Drawing::Point(87, 183);
 			this->lblNumTrips->Name = L"lblNumTrips";
 			this->lblNumTrips->Size = System::Drawing::Size(30, 33);
 			this->lblNumTrips->TabIndex = 31;
@@ -326,8 +327,9 @@ namespace LYNX {
 			// 
 			this->lblSpent->AutoSize = true;
 			this->lblSpent->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
-			this->lblSpent->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-			this->lblSpent->Location = System::Drawing::Point(224, 150);
+			this->lblSpent->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
+			this->lblSpent->Location = System::Drawing::Point(247, 150);
 			this->lblSpent->Name = L"lblSpent";
 			this->lblSpent->Size = System::Drawing::Size(113, 33);
 			this->lblSpent->TabIndex = 30;
@@ -348,8 +350,9 @@ namespace LYNX {
 			// 
 			this->lblTrips->AutoSize = true;
 			this->lblTrips->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
-			this->lblTrips->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-			this->lblTrips->Location = System::Drawing::Point(48, 150);
+			this->lblTrips->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
+			this->lblTrips->Location = System::Drawing::Point(60, 150);
 			this->lblTrips->Name = L"lblTrips";
 			this->lblTrips->Size = System::Drawing::Size(87, 33);
 			this->lblTrips->TabIndex = 28;
@@ -359,7 +362,8 @@ namespace LYNX {
 			// 
 			this->lblName->AutoSize = true;
 			this->lblName->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
-			this->lblName->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->lblName->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->lblName->Location = System::Drawing::Point(8, 56);
 			this->lblName->Name = L"lblName";
 			this->lblName->Size = System::Drawing::Size(113, 33);
@@ -375,7 +379,7 @@ namespace LYNX {
 			this->btnUpdate->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnUpdate->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
 			this->btnUpdate->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
-			this->btnUpdate->Location = System::Drawing::Point(147, 275);
+			this->btnUpdate->Location = System::Drawing::Point(134, 275);
 			this->btnUpdate->Name = L"btnUpdate";
 			this->btnUpdate->Size = System::Drawing::Size(154, 44);
 			this->btnUpdate->TabIndex = 27;
@@ -387,7 +391,7 @@ namespace LYNX {
 			// 
 			// ProfileTitle
 			// 
-			this->ProfileTitle->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 18, System::Drawing::FontStyle::Bold));
+			this->ProfileTitle->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
 			this->ProfileTitle->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
 				static_cast<System::Int32>(static_cast<System::Byte>(31)));
 			this->ProfileTitle->Location = System::Drawing::Point(9, 7);
@@ -411,7 +415,8 @@ namespace LYNX {
 			// 
 			this->lblNewName->AutoSize = true;
 			this->lblNewName->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 10, System::Drawing::FontStyle::Bold));
-			this->lblNewName->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->lblNewName->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->lblNewName->Location = System::Drawing::Point(12, 45);
 			this->lblNewName->Name = L"lblNewName";
 			this->lblNewName->Size = System::Drawing::Size(105, 17);
@@ -423,7 +428,8 @@ namespace LYNX {
 			// 
 			this->lblNewPassword->AutoSize = true;
 			this->lblNewPassword->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 10, System::Drawing::FontStyle::Bold));
-			this->lblNewPassword->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->lblNewPassword->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->lblNewPassword->Location = System::Drawing::Point(13, 102);
 			this->lblNewPassword->Name = L"lblNewPassword";
 			this->lblNewPassword->Size = System::Drawing::Size(125, 17);
@@ -445,11 +451,12 @@ namespace LYNX {
 			// 
 			// btnConfirm
 			// 
-			this->btnConfirm->BackColor = System::Drawing::Color::Black;
+			this->btnConfirm->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->btnConfirm->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnConfirm->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
 			this->btnConfirm->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
-			this->btnConfirm->Location = System::Drawing::Point(143, 275);
+			this->btnConfirm->Location = System::Drawing::Point(135, 275);
 			this->btnConfirm->Name = L"btnConfirm";
 			this->btnConfirm->Size = System::Drawing::Size(154, 44);
 			this->btnConfirm->TabIndex = 27;
@@ -486,8 +493,8 @@ namespace LYNX {
 			// HistoryTitle
 			// 
 			this->HistoryTitle->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 18, System::Drawing::FontStyle::Bold));
-			this->HistoryTitle->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
-				static_cast<System::Int32>(static_cast<System::Byte>(31)));
+			this->HistoryTitle->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->HistoryTitle->Location = System::Drawing::Point(10, 12);
 			this->HistoryTitle->Name = L"HistoryTitle";
 			this->HistoryTitle->Size = System::Drawing::Size(220, 28);
@@ -532,9 +539,9 @@ namespace LYNX {
 			this->onlineChip->Font = (gcnew System::Drawing::Font(L"Segoe UI", 9, System::Drawing::FontStyle::Bold));
 			this->onlineChip->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(194)), static_cast<System::Int32>(static_cast<System::Byte>(239)),
 				static_cast<System::Int32>(static_cast<System::Byte>(113)));
-			this->onlineChip->Location = System::Drawing::Point(1271, 32);
+			this->onlineChip->Location = System::Drawing::Point(1217, 32);
 			this->onlineChip->Name = L"onlineChip";
-			this->onlineChip->Size = System::Drawing::Size(190, 34);
+			this->onlineChip->Size = System::Drawing::Size(244, 34);
 			this->onlineChip->TabIndex = 2;
 			this->onlineChip->Text = L"Online";
 			this->onlineChip->TextAlign = System::Drawing::ContentAlignment::MiddleCenter;
@@ -571,6 +578,8 @@ namespace LYNX {
 			// 
 			// cbDestination
 			// 
+			this->cbDestination->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left));
 			this->cbDestination->AutoCompleteSource = System::Windows::Forms::AutoCompleteSource::ListItems;
 			this->cbDestination->BackColor = System::Drawing::Color::WhiteSmoke;
 			this->cbDestination->Cursor = System::Windows::Forms::Cursors::Hand;
@@ -583,11 +592,11 @@ namespace LYNX {
 				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->cbDestination->FormattingEnabled = true;
 			this->cbDestination->IntegralHeight = false;
-			this->cbDestination->Location = System::Drawing::Point(226, 75);
+			this->cbDestination->Location = System::Drawing::Point(235, 98);
 			this->cbDestination->MaxDropDownItems = 6;
 			this->cbDestination->MaxLength = 20;
 			this->cbDestination->Name = L"cbDestination";
-			this->cbDestination->Size = System::Drawing::Size(168, 27);
+			this->cbDestination->Size = System::Drawing::Size(173, 27);
 			this->cbDestination->Sorted = true;
 			this->cbDestination->TabIndex = 29;
 			this->cbDestination->Text = L"Ingresa Destino";
@@ -597,6 +606,8 @@ namespace LYNX {
 			// 
 			// cbOrigin
 			// 
+			this->cbOrigin->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left));
 			this->cbOrigin->AutoCompleteSource = System::Windows::Forms::AutoCompleteSource::ListItems;
 			this->cbOrigin->BackColor = System::Drawing::Color::WhiteSmoke;
 			this->cbOrigin->Cursor = System::Windows::Forms::Cursors::Hand;
@@ -609,7 +620,7 @@ namespace LYNX {
 				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->cbOrigin->FormattingEnabled = true;
 			this->cbOrigin->IntegralHeight = false;
-			this->cbOrigin->Location = System::Drawing::Point(15, 75);
+			this->cbOrigin->Location = System::Drawing::Point(15, 98);
 			this->cbOrigin->MaxDropDownItems = 6;
 			this->cbOrigin->MaxLength = 20;
 			this->cbOrigin->Name = L"cbOrigin";
@@ -623,10 +634,13 @@ namespace LYNX {
 			// 
 			// lblTripType
 			// 
+			this->lblTripType->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left));
 			this->lblTripType->AutoSize = true;
 			this->lblTripType->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 10, System::Drawing::FontStyle::Bold));
-			this->lblTripType->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-			this->lblTripType->Location = System::Drawing::Point(153, 131);
+			this->lblTripType->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
+			this->lblTripType->Location = System::Drawing::Point(163, 164);
 			this->lblTripType->Name = L"lblTripType";
 			this->lblTripType->Size = System::Drawing::Size(90, 17);
 			this->lblTripType->TabIndex = 26;
@@ -634,10 +648,13 @@ namespace LYNX {
 			// 
 			// lblDistance
 			// 
+			this->lblDistance->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left));
 			this->lblDistance->AutoSize = true;
 			this->lblDistance->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 10, System::Drawing::FontStyle::Bold));
-			this->lblDistance->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-			this->lblDistance->Location = System::Drawing::Point(16, 130);
+			this->lblDistance->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
+			this->lblDistance->Location = System::Drawing::Point(16, 163);
 			this->lblDistance->Name = L"lblDistance";
 			this->lblDistance->Size = System::Drawing::Size(99, 17);
 			this->lblDistance->TabIndex = 25;
@@ -645,12 +662,14 @@ namespace LYNX {
 			// 
 			// btnPremium
 			// 
+			this->btnPremium->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left));
 			this->btnPremium->BackColor = System::Drawing::Color::White;
 			this->btnPremium->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnPremium->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 8, System::Drawing::FontStyle::Bold));
 			this->btnPremium->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
 				static_cast<System::Int32>(static_cast<System::Byte>(39)));
-			this->btnPremium->Location = System::Drawing::Point(324, 150);
+			this->btnPremium->Location = System::Drawing::Point(333, 183);
 			this->btnPremium->Name = L"btnPremium";
 			this->btnPremium->Size = System::Drawing::Size(75, 33);
 			this->btnPremium->TabIndex = 24;
@@ -660,12 +679,14 @@ namespace LYNX {
 			// 
 			// btnStandard
 			// 
+			this->btnStandard->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left));
 			this->btnStandard->BackColor = System::Drawing::Color::White;
 			this->btnStandard->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnStandard->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 8, System::Drawing::FontStyle::Bold));
 			this->btnStandard->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
 				static_cast<System::Int32>(static_cast<System::Byte>(39)));
-			this->btnStandard->Location = System::Drawing::Point(240, 150);
+			this->btnStandard->Location = System::Drawing::Point(249, 183);
 			this->btnStandard->Name = L"btnStandard";
 			this->btnStandard->Size = System::Drawing::Size(75, 33);
 			this->btnStandard->TabIndex = 23;
@@ -675,12 +696,14 @@ namespace LYNX {
 			// 
 			// btnEconomic
 			// 
+			this->btnEconomic->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left));
 			this->btnEconomic->BackColor = System::Drawing::Color::White;
 			this->btnEconomic->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnEconomic->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 8, System::Drawing::FontStyle::Bold));
 			this->btnEconomic->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
 				static_cast<System::Int32>(static_cast<System::Byte>(39)));
-			this->btnEconomic->Location = System::Drawing::Point(155, 150);
+			this->btnEconomic->Location = System::Drawing::Point(164, 183);
 			this->btnEconomic->Name = L"btnEconomic";
 			this->btnEconomic->Size = System::Drawing::Size(75, 33);
 			this->btnEconomic->TabIndex = 22;
@@ -695,7 +718,7 @@ namespace LYNX {
 			this->btnSearch->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnSearch->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
 			this->btnSearch->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
-			this->btnSearch->Location = System::Drawing::Point(138, 264);
+			this->btnSearch->Location = System::Drawing::Point(122, 276);
 			this->btnSearch->Name = L"btnSearch";
 			this->btnSearch->Size = System::Drawing::Size(154, 44);
 			this->btnSearch->TabIndex = 21;
@@ -708,22 +731,26 @@ namespace LYNX {
 			// 
 			// tbDistance
 			// 
+			this->tbDistance->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left));
 			this->tbDistance->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 14.25F, System::Drawing::FontStyle::Regular, System::Drawing::GraphicsUnit::Point,
 				static_cast<System::Byte>(0)));
 			this->tbDistance->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
 				static_cast<System::Int32>(static_cast<System::Byte>(39)));
-			this->tbDistance->Location = System::Drawing::Point(15, 153);
+			this->tbDistance->Location = System::Drawing::Point(15, 186);
 			this->tbDistance->Name = L"tbDistance";
 			this->tbDistance->ReadOnly = true;
 			this->tbDistance->Size = System::Drawing::Size(100, 30);
 			this->tbDistance->TabIndex = 20;
+			this->tbDistance->Text = L"    ------";
 			// 
 			// lblDestination
 			// 
 			this->lblDestination->AutoSize = true;
 			this->lblDestination->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 10, System::Drawing::FontStyle::Bold));
-			this->lblDestination->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-			this->lblDestination->Location = System::Drawing::Point(223, 55);
+			this->lblDestination->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
+			this->lblDestination->Location = System::Drawing::Point(232, 78);
 			this->lblDestination->Name = L"lblDestination";
 			this->lblDestination->Size = System::Drawing::Size(57, 17);
 			this->lblDestination->TabIndex = 19;
@@ -733,8 +760,9 @@ namespace LYNX {
 			// 
 			this->lblOrigin->AutoSize = true;
 			this->lblOrigin->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 10, System::Drawing::FontStyle::Bold));
-			this->lblOrigin->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-			this->lblOrigin->Location = System::Drawing::Point(15, 55);
+			this->lblOrigin->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
+			this->lblOrigin->Location = System::Drawing::Point(15, 78);
 			this->lblOrigin->Name = L"lblOrigin";
 			this->lblOrigin->Size = System::Drawing::Size(51, 17);
 			this->lblOrigin->TabIndex = 17;
@@ -742,12 +770,12 @@ namespace LYNX {
 			// 
 			// RequestTripTitle
 			// 
-			this->RequestTripTitle->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 18, System::Drawing::FontStyle::Bold));
-			this->RequestTripTitle->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
-				static_cast<System::Int32>(static_cast<System::Byte>(31)));
+			this->RequestTripTitle->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
+			this->RequestTripTitle->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->RequestTripTitle->Location = System::Drawing::Point(8, 7);
 			this->RequestTripTitle->Name = L"RequestTripTitle";
-			this->RequestTripTitle->Size = System::Drawing::Size(220, 28);
+			this->RequestTripTitle->Size = System::Drawing::Size(220, 53);
 			this->RequestTripTitle->TabIndex = 6;
 			this->RequestTripTitle->Text = L"Solicitar Viaje";
 			// 
@@ -761,24 +789,26 @@ namespace LYNX {
 			this->queuePanel->Controls->Add(this->lblPriceNum);
 			this->queuePanel->Controls->Add(this->lblPrice);
 			this->queuePanel->Controls->Add(this->lblOriginDestination);
-			this->queuePanel->Controls->Add(this->lblNoTrip);
 			this->queuePanel->Controls->Add(this->btnDecline);
 			this->queuePanel->Controls->Add(this->btnAccept);
 			this->queuePanel->Controls->Add(this->lblDriverDni);
 			this->queuePanel->Controls->Add(this->lblDriverName);
 			this->queuePanel->Controls->Add(this->lblFoundDriver);
 			this->queuePanel->Controls->Add(this->ActualTripTitle);
-			this->queuePanel->Location = System::Drawing::Point(471, 209);
+			this->queuePanel->Controls->Add(this->lblNoTrip);
+			this->queuePanel->Location = System::Drawing::Point(460, 209);
 			this->queuePanel->Name = L"queuePanel";
-			this->queuePanel->Size = System::Drawing::Size(560, 387);
+			this->queuePanel->Size = System::Drawing::Size(584, 387);
 			this->queuePanel->TabIndex = 8;
 			this->queuePanel->Paint += gcnew System::Windows::Forms::PaintEventHandler(this, &PassengerMenuForm::queuePanel_Paint);
 			// 
 			// lblTypeTripText
 			// 
+			this->lblTypeTripText->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Right));
+			this->lblTypeTripText->BackColor = System::Drawing::Color::Transparent;
 			this->lblTypeTripText->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 24, System::Drawing::FontStyle::Bold));
 			this->lblTypeTripText->ForeColor = System::Drawing::Color::LightGreen;
-			this->lblTypeTripText->Location = System::Drawing::Point(292, 171);
+			this->lblTypeTripText->Location = System::Drawing::Point(348, 208);
 			this->lblTypeTripText->Name = L"lblTypeTripText";
 			this->lblTypeTripText->Size = System::Drawing::Size(208, 59);
 			this->lblTypeTripText->TabIndex = 48;
@@ -788,11 +818,13 @@ namespace LYNX {
 			// 
 			// lblTypeTrip
 			// 
+			this->lblTypeTrip->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Right));
+			this->lblTypeTrip->BackColor = System::Drawing::Color::Transparent;
 			this->lblTypeTrip->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 22, System::Drawing::FontStyle::Bold));
 			this->lblTypeTrip->ForeColor = System::Drawing::Color::DarkGray;
-			this->lblTypeTrip->Location = System::Drawing::Point(292, 115);
+			this->lblTypeTrip->Location = System::Drawing::Point(332, 164);
 			this->lblTypeTrip->Name = L"lblTypeTrip";
-			this->lblTypeTrip->Size = System::Drawing::Size(208, 59);
+			this->lblTypeTrip->Size = System::Drawing::Size(236, 47);
 			this->lblTypeTrip->TabIndex = 47;
 			this->lblTypeTrip->Text = L"Tipo de Viaje";
 			this->lblTypeTrip->TextAlign = System::Drawing::ContentAlignment::TopCenter;
@@ -800,12 +832,13 @@ namespace LYNX {
 			// 
 			// lblPriceNum
 			// 
+			this->lblPriceNum->BackColor = System::Drawing::Color::Transparent;
 			this->lblPriceNum->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 24, System::Drawing::FontStyle::Bold));
 			this->lblPriceNum->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
 				static_cast<System::Int32>(static_cast<System::Byte>(31)));
-			this->lblPriceNum->Location = System::Drawing::Point(45, 171);
+			this->lblPriceNum->Location = System::Drawing::Point(6, 209);
 			this->lblPriceNum->Name = L"lblPriceNum";
-			this->lblPriceNum->Size = System::Drawing::Size(133, 59);
+			this->lblPriceNum->Size = System::Drawing::Size(244, 59);
 			this->lblPriceNum->TabIndex = 46;
 			this->lblPriceNum->Text = L"S/.0";
 			this->lblPriceNum->TextAlign = System::Drawing::ContentAlignment::TopCenter;
@@ -813,11 +846,12 @@ namespace LYNX {
 			// 
 			// lblPrice
 			// 
+			this->lblPrice->BackColor = System::Drawing::Color::Transparent;
 			this->lblPrice->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 22, System::Drawing::FontStyle::Bold));
 			this->lblPrice->ForeColor = System::Drawing::Color::DarkGray;
-			this->lblPrice->Location = System::Drawing::Point(45, 114);
+			this->lblPrice->Location = System::Drawing::Point(9, 164);
 			this->lblPrice->Name = L"lblPrice";
-			this->lblPrice->Size = System::Drawing::Size(133, 59);
+			this->lblPrice->Size = System::Drawing::Size(238, 43);
 			this->lblPrice->TabIndex = 45;
 			this->lblPrice->Text = L"Precio";
 			this->lblPrice->TextAlign = System::Drawing::ContentAlignment::TopCenter;
@@ -825,12 +859,15 @@ namespace LYNX {
 			// 
 			// lblOriginDestination
 			// 
+			this->lblOriginDestination->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Left)
+				| System::Windows::Forms::AnchorStyles::Right));
+			this->lblOriginDestination->BackColor = System::Drawing::Color::Transparent;
 			this->lblOriginDestination->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 22, System::Drawing::FontStyle::Bold));
-			this->lblOriginDestination->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)),
-				static_cast<System::Int32>(static_cast<System::Byte>(27)), static_cast<System::Int32>(static_cast<System::Byte>(31)));
-			this->lblOriginDestination->Location = System::Drawing::Point(14, 53);
+			this->lblOriginDestination->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)),
+				static_cast<System::Int32>(static_cast<System::Byte>(33)), static_cast<System::Int32>(static_cast<System::Byte>(39)));
+			this->lblOriginDestination->Location = System::Drawing::Point(3, 107);
 			this->lblOriginDestination->Name = L"lblOriginDestination";
-			this->lblOriginDestination->Size = System::Drawing::Size(530, 59);
+			this->lblOriginDestination->Size = System::Drawing::Size(578, 40);
 			this->lblOriginDestination->TabIndex = 44;
 			this->lblOriginDestination->Text = L"Origen -> Destino";
 			this->lblOriginDestination->TextAlign = System::Drawing::ContentAlignment::TopCenter;
@@ -838,24 +875,28 @@ namespace LYNX {
 			// 
 			// lblNoTrip
 			// 
+			this->lblNoTrip->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Left)
+				| System::Windows::Forms::AnchorStyles::Right));
+			this->lblNoTrip->BackColor = System::Drawing::Color::Transparent;
 			this->lblNoTrip->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
-			this->lblNoTrip->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
-				static_cast<System::Int32>(static_cast<System::Byte>(31)));
-			this->lblNoTrip->Location = System::Drawing::Point(3, 142);
+			this->lblNoTrip->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
+			this->lblNoTrip->Location = System::Drawing::Point(1, 137);
 			this->lblNoTrip->Name = L"lblNoTrip";
-			this->lblNoTrip->Size = System::Drawing::Size(541, 57);
+			this->lblNoTrip->Size = System::Drawing::Size(581, 71);
 			this->lblNoTrip->TabIndex = 43;
 			this->lblNoTrip->Text = L"No hay ningun viaje en curso\r\n...\r\n";
 			this->lblNoTrip->TextAlign = System::Drawing::ContentAlignment::TopCenter;
 			// 
 			// btnDecline
 			// 
+			this->btnDecline->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Right));
 			this->btnDecline->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
 				static_cast<System::Int32>(static_cast<System::Byte>(39)));
 			this->btnDecline->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnDecline->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
 			this->btnDecline->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
-			this->btnDecline->Location = System::Drawing::Point(298, 275);
+			this->btnDecline->Location = System::Drawing::Point(319, 303);
 			this->btnDecline->Name = L"btnDecline";
 			this->btnDecline->Size = System::Drawing::Size(154, 44);
 			this->btnDecline->TabIndex = 42;
@@ -871,7 +912,8 @@ namespace LYNX {
 			this->btnAccept->FlatStyle = System::Windows::Forms::FlatStyle::Popup;
 			this->btnAccept->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
 			this->btnAccept->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
-			this->btnAccept->Location = System::Drawing::Point(84, 275);
+			this->btnAccept->Location = System::Drawing::Point(113, 303);
+			this->btnAccept->MaximumSize = System::Drawing::Size(194, 44);
 			this->btnAccept->Name = L"btnAccept";
 			this->btnAccept->Size = System::Drawing::Size(154, 44);
 			this->btnAccept->TabIndex = 27;
@@ -882,12 +924,15 @@ namespace LYNX {
 			// 
 			// lblDriverDni
 			// 
+			this->lblDriverDni->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Left)
+				| System::Windows::Forms::AnchorStyles::Right));
+			this->lblDriverDni->BackColor = System::Drawing::Color::Transparent;
 			this->lblDriverDni->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 18, System::Drawing::FontStyle::Bold));
-			this->lblDriverDni->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
-				static_cast<System::Int32>(static_cast<System::Byte>(31)));
-			this->lblDriverDni->Location = System::Drawing::Point(104, 202);
+			this->lblDriverDni->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
+			this->lblDriverDni->Location = System::Drawing::Point(177, 257);
 			this->lblDriverDni->Name = L"lblDriverDni";
-			this->lblDriverDni->Size = System::Drawing::Size(339, 28);
+			this->lblDriverDni->Size = System::Drawing::Size(222, 28);
 			this->lblDriverDni->TabIndex = 41;
 			this->lblDriverDni->Text = L"dni";
 			this->lblDriverDni->TextAlign = System::Drawing::ContentAlignment::TopCenter;
@@ -895,12 +940,14 @@ namespace LYNX {
 			// 
 			// lblDriverName
 			// 
+			this->lblDriverName->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Left)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->lblDriverName->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 20, System::Drawing::FontStyle::Bold));
 			this->lblDriverName->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
 				static_cast<System::Int32>(static_cast<System::Byte>(31)));
-			this->lblDriverName->Location = System::Drawing::Point(3, 145);
+			this->lblDriverName->Location = System::Drawing::Point(15, 145);
 			this->lblDriverName->Name = L"lblDriverName";
-			this->lblDriverName->Size = System::Drawing::Size(541, 57);
+			this->lblDriverName->Size = System::Drawing::Size(566, 57);
 			this->lblDriverName->TabIndex = 40;
 			this->lblDriverName->Text = L"Conductor";
 			this->lblDriverName->TextAlign = System::Drawing::ContentAlignment::TopCenter;
@@ -908,12 +955,14 @@ namespace LYNX {
 			// 
 			// lblFoundDriver
 			// 
+			this->lblFoundDriver->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Left)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->lblFoundDriver->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 18, System::Drawing::FontStyle::Bold));
-			this->lblFoundDriver->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(27)),
-				static_cast<System::Int32>(static_cast<System::Byte>(31)));
-			this->lblFoundDriver->Location = System::Drawing::Point(93, 62);
+			this->lblFoundDriver->ForeColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(28)), static_cast<System::Int32>(static_cast<System::Byte>(33)),
+				static_cast<System::Int32>(static_cast<System::Byte>(39)));
+			this->lblFoundDriver->Location = System::Drawing::Point(3, 43);
 			this->lblFoundDriver->Name = L"lblFoundDriver";
-			this->lblFoundDriver->Size = System::Drawing::Size(359, 59);
+			this->lblFoundDriver->Size = System::Drawing::Size(578, 48);
 			this->lblFoundDriver->TabIndex = 39;
 			this->lblFoundDriver->Text = L"Se ha encontrado un conductor perfecto para ti!!!";
 			this->lblFoundDriver->TextAlign = System::Drawing::ContentAlignment::TopCenter;
@@ -1143,7 +1192,8 @@ namespace LYNX {
 
 			cbOrigin->Text = "Seleccione origen";
 			cbDestination->Text = "Seleccione destino";
-
+			tbDistance->Text = " ------";
+			
 
 			if (tripManager == nullptr)
 				return;
@@ -1185,7 +1235,7 @@ namespace LYNX {
 
 			if (originText == "" || destinationText == "")
 			{
-				this->tbDistance->Text = "";
+				this->tbDistance->Text = " ------";
 				return false;
 			}
 
@@ -1194,9 +1244,17 @@ namespace LYNX {
 
 			TripManager::RouteResult route = tripManager->validateRoute(origen, destino);
 
+			if (!route.connected && origen == "Seleccione origen" && destino == "Seleccione destino")
+			{
+				this->tbDistance->Text = " ------";
+					if (showMessages)
+						MessageBox::Show("Seleccione una ciudad de origen y destino.", "Solicitar Viaje", MessageBoxButtons::OK);
+					return false;
+			}
+
 			if (!route.originExists)
 			{
-				this->tbDistance->Text = "";
+				this->tbDistance->Text = " ------";
 				if (showMessages)
 					MessageBox::Show("La ciudad de origen no existe.", "Solicitar Viaje", MessageBoxButtons::OK);
 				return false;
@@ -1204,7 +1262,7 @@ namespace LYNX {
 
 			if (!route.destinationExists)
 			{
-				this->tbDistance->Text = "";
+				this->tbDistance->Text = " ------";
 				if (showMessages)
 					MessageBox::Show("La ciudad de destino no existe.", "Solicitar Viaje", MessageBoxButtons::OK);
 				return false;
@@ -1212,7 +1270,8 @@ namespace LYNX {
 
 			if (!route.connected)
 			{
-				this->tbDistance->Text = "";
+				
+				this->tbDistance->Text = " ------";
 				if (showMessages)
 					MessageBox::Show("No existe una ruta permitida entre esas ciudades.", "Solicitar Viaje", MessageBoxButtons::OK);
 				return false;
@@ -1314,34 +1373,34 @@ namespace LYNX {
 		//
 			//Cambiar el color del boton economico y los demas los pone en predeterminado, aparte de asignar el valor al tipo
 		System::Void btnEconomic_Click(System::Object^ sender, System::EventArgs^ e) {
-			this->btnEconomic->BackColor = System::Drawing::Color::Black;
-			this->btnEconomic->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
+			this->btnEconomic->BackColor = System::Drawing::Color::FromArgb(28, 33, 39);
+			this->btnEconomic->ForeColor = System::Drawing::Color::LightGreen;
 			this->btnStandard->BackColor = System::Drawing::Color::White;
-			this->btnStandard->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->btnStandard->ForeColor = System::Drawing::Color::FromArgb(28, 33, 39);
 			this->btnPremium->BackColor = System::Drawing::Color::White;
-			this->btnPremium->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->btnPremium->ForeColor = System::Drawing::Color::FromArgb(28, 33, 39);
 			type = 1;
 		}
 
 		//Cambiar el color del boton standard y los demas los pone en predeterminado, aparte de asignar el valor al tipo
 		System::Void btnStandard_Click(System::Object^ sender, System::EventArgs^ e) {
-			this->btnStandard->BackColor = System::Drawing::Color::Black;
-			this->btnStandard->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
 			this->btnEconomic->BackColor = System::Drawing::Color::White;
-			this->btnEconomic->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->btnEconomic->ForeColor = System::Drawing::Color::FromArgb(28, 33, 39);
+			this->btnStandard->BackColor = System::Drawing::Color::FromArgb(28, 33, 39);
+			this->btnStandard->ForeColor = System::Drawing::Color::LightSteelBlue;
 			this->btnPremium->BackColor = System::Drawing::Color::White;
-			this->btnPremium->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->btnPremium->ForeColor = System::Drawing::Color::FromArgb(28, 33, 39);
 			type = 2;
 		}
 
 		//Cambiar el color del boton premium y los demas los pone en predeterminado, aparte de asignar el valor al tipo
 		System::Void btnPremium_Click(System::Object^ sender, System::EventArgs^ e) {
-			this->btnPremium->BackColor = System::Drawing::Color::Black;
-			this->btnPremium->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
+			this->btnPremium->BackColor = System::Drawing::Color::FromArgb(28, 33, 39);
+			this->btnPremium->ForeColor = System::Drawing::Color::Goldenrod;
 			this->btnStandard->BackColor = System::Drawing::Color::White;
-			this->btnStandard->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->btnStandard->ForeColor = System::Drawing::Color::FromArgb(28, 33, 39);
 			this->btnEconomic->BackColor = System::Drawing::Color::White;
-			this->btnEconomic->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->btnEconomic->ForeColor = System::Drawing::Color::FromArgb(28, 33, 39);
 			type = 3;
 		}
 
@@ -1442,11 +1501,11 @@ namespace LYNX {
 			type = 0;
 			//Todos los botones a su color predeterminado
 			this->btnStandard->BackColor = System::Drawing::Color::White;
-			this->btnStandard->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->btnStandard->ForeColor = System::Drawing::Color::FromArgb(28, 33, 39);
 			this->btnEconomic->BackColor = System::Drawing::Color::White;
-			this->btnEconomic->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->btnEconomic->ForeColor = System::Drawing::Color::FromArgb(28, 33, 39);
 			this->btnPremium->BackColor = System::Drawing::Color::White;
-			this->btnPremium->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->btnPremium->ForeColor = System::Drawing::Color::FromArgb(28, 33, 39);
 			
 		}
 
@@ -1454,19 +1513,17 @@ namespace LYNX {
 		//Animacion para el boton de buscar
 		System::Void btnSearch_MouseDown(System::Object^ sender, System::Windows::Forms::MouseEventArgs^ e) {
 			this->btnSearch->BackColor = System::Drawing::Color::White;
-			this->btnSearch->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+			this->btnSearch->ForeColor = System::Drawing::Color::FromArgb(28, 33, 39);
 		}
 
 		System::Void btnSearch_MouseMove(System::Object^ sender, System::Windows::Forms::MouseEventArgs^ e) {
 			this->btnSearch->BackColor = System::Drawing::Color::SeaGreen;
-			this->btnSearch->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-			this->btnSearch->Location = System::Drawing::Point(138, 261);
+			this->btnSearch->ForeColor = System::Drawing::Color::FromArgb(28, 33, 39);
 		}
 
 		System::Void btnSearch_MouseLeave(System::Object^ sender, System::EventArgs^ e) {
-			this->btnSearch->BackColor = System::Drawing::Color::Black;
-			this->btnSearch->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
-			this->btnSearch->Location = System::Drawing::Point(138, 264);
+			this->btnSearch->BackColor = System::Drawing::Color::FromArgb(28, 33, 39);
+			this->btnSearch->ForeColor = System::Drawing::Color::White;
 		}
 
 		//
@@ -1478,14 +1535,12 @@ namespace LYNX {
 		//Animacion para el boton de Actualizar
 		System::Void btnUpdate_MouseEnter(System::Object^ sender, System::EventArgs^ e) {
 			this->btnUpdate->BackColor = System::Drawing::Color::SeaGreen;
-			this->btnUpdate->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
-			this->btnUpdate->Location = System::Drawing::Point(111, 272);
+			this->btnUpdate->ForeColor = System::Drawing::Color::FromArgb(28, 33, 39);
 		}
 
 		System::Void btnUpdate_MouseLeave(System::Object^ sender, System::EventArgs^ e) {
-			this->btnUpdate->BackColor = System::Drawing::Color::Black;
+			this->btnUpdate->BackColor = System::Drawing::Color::FromArgb(28, 33, 39);
 			this->btnUpdate->ForeColor = System::Drawing::SystemColors::ButtonHighlight;
-			this->btnUpdate->Location = System::Drawing::Point(111, 275);
 		}
 
 		// btnConfirm: valida, actualiza en authManager y refresca UI
@@ -1791,68 +1846,6 @@ namespace LYNX {
 
 		}
 
-		//Layout hecho por gemini
-		/*
-		void AgregarBloqueHistorial(const Trip& trip)
-		{
-			// 1. Crear el Panel Fila contenedor del item
-			Panel^ itemPanel = gcnew Panel();
-			itemPanel->BackColor = System::Drawing::Color::FromArgb(244, 246, 241); // Tu color grisaceo claro 
-			itemPanel->Size = System::Drawing::Size(1410, 72); // Ancho adaptable al scrollbar y alto estandar 
-			itemPanel->Margin = System::Windows::Forms::Padding(0, 0, 0, 9); // Margen inferior de separacion
-
-			// 2. Crear el cuadrito azul decorativo a la izquierda
-
-			Panel^ Cuadradito = gcnew Panel();
-			Cuadradito->Location = System::Drawing::Point(14, 22);
-			Cuadradito->Size = System::Drawing::Size(10, 10);
-
-			switch (trip.getTipe()) {
-			case 1:
-				Cuadradito->BackColor = System::Drawing::Color::LightGreen;
-				break;
-			case 2:
-				Cuadradito->BackColor = System::Drawing::Color::LightSteelBlue;
-				break;
-			case 3:
-				Cuadradito->BackColor = System::Drawing::Color::Goldenrod;
-				break;
-			default:
-				Cuadradito->BackColor = System::Drawing::Color::Blue;
-				break;
-			}
-
-
-			// 3. Crear el Texto de Ruta (Origen -> Destino)
-			Label^ lblRuta = gcnew Label();
-			lblRuta->Font = gcnew System::Drawing::Font(L"Bahnschrift", 14, System::Drawing::FontStyle::Bold);
-			lblRuta->ForeColor = System::Drawing::Color::FromArgb(28, 31, 36);
-			lblRuta->Location = System::Drawing::Point(34, 16);
-			lblRuta->AutoSize = true;
-
-			// Conversion de datos nativos a administrados para la UI
-			String^ origenCLI = gcnew String(trip.getOrigin().c_str());
-			String^ destinoCLI = gcnew String(trip.getDestination().c_str());
-			lblRuta->Text = origenCLI + L" -> " + destinoCLI;
-
-			// 4. Crear el Texto del Precio (A la derecha)
-			Label^ lblPrecioItem = gcnew Label();
-			lblPrecioItem->Font = gcnew System::Drawing::Font(L"Bahnschrift", 14, System::Drawing::FontStyle::Bold);
-			lblPrecioItem->ForeColor = System::Drawing::Color::FromArgb(24, 27, 31);
-			lblPrecioItem->Size = System::Drawing::Size(150, 25);
-			lblPrecioItem->Location = System::Drawing::Point(1250, 16); // Posicion lateral derecha
-			lblPrecioItem->TextAlign = System::Drawing::ContentAlignment::MiddleRight;
-			lblPrecioItem->Text = System::String::Format(L"S/.{0:F2}", trip.getPrice()); // Muestra con dos decimales de moneda
-
-			// 5. Armar la jerarquia de los controles
-			itemPanel->Controls->Add(Cuadradito);
-			itemPanel->Controls->Add(lblRuta);
-			itemPanel->Controls->Add(lblPrecioItem);
-
-			// 6. Meter el bloque final dentro del FlowLayoutPanel inteligente
-			this->flowLayoutPnlHistorialDeViajes->Controls->Add(itemPanel);
-		}
-		*/
 
 		void AgregarBloqueHistorial(const Trip& trip) {
 			// 1. Determinar el ancho dinámico dependiendo si F11 está activo
@@ -1866,21 +1859,21 @@ namespace LYNX {
 
 			// 3. Crear el cuadrito decorativo a la izquierda
 			Panel^ Cuadradito = gcnew Panel();
-			Cuadradito->Location = System::Drawing::Point(14, 22);
-			Cuadradito->Size = System::Drawing::Size(10, 10);
+			Cuadradito->Location = System::Drawing::Point(14, 29);
+			Cuadradito->Size = System::Drawing::Size(12, 12);
 
 			switch (trip.getTipe()) {
 			case 1: Cuadradito->BackColor = System::Drawing::Color::LightGreen; break;
 			case 2: Cuadradito->BackColor = System::Drawing::Color::LightSteelBlue; break;
 			case 3: Cuadradito->BackColor = System::Drawing::Color::Goldenrod; break;
-			default: Cuadradito->BackColor = System::Drawing::Color::Blue; break;
+			default: Cuadradito->BackColor = System::Drawing::Color::Black; break;
 			}
 
 			// 4. Crear el Texto de Ruta (Origen -> Destino)
 			Label^ lblRuta = gcnew Label();
 			lblRuta->Font = gcnew System::Drawing::Font(L"Bahnschrift", 14, System::Drawing::FontStyle::Bold);
 			lblRuta->ForeColor = System::Drawing::Color::FromArgb(28, 31, 36);
-			lblRuta->Location = System::Drawing::Point(34, 16);
+			lblRuta->Location = System::Drawing::Point(32, 22);
 			lblRuta->AutoSize = true;
 
 			String^ origenCLI = gcnew String(trip.getOrigin().c_str());
@@ -1891,10 +1884,10 @@ namespace LYNX {
 			Label^ lblPrecioItem = gcnew Label();
 			lblPrecioItem->Font = gcnew System::Drawing::Font(L"Bahnschrift", 14, System::Drawing::FontStyle::Bold);
 			lblPrecioItem->ForeColor = System::Drawing::Color::FromArgb(24, 27, 31);
-			lblPrecioItem->Size = System::Drawing::Size(150, 25);
+			lblPrecioItem->Size = System::Drawing::Size(142, 25);
 
 			// Anclaje a la derecha
-			lblPrecioItem->Location = System::Drawing::Point(anchoPanel - 160, 16);
+			lblPrecioItem->Location = System::Drawing::Point(anchoPanel - 176, 22);
 			lblPrecioItem->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Right);
 
 			lblPrecioItem->TextAlign = System::Drawing::ContentAlignment::MiddleRight;
@@ -1935,8 +1928,13 @@ namespace LYNX {
 		   
 	   }
 	   
+	   System::Void PassengerMenuForm_Resize(System::Object^ sender, System::EventArgs^ e) {
+	    
+	   }
 
-		System::Void PassengerMenuForm_Resize(System::Object^ sender, System::EventArgs^ e) {
-		}
+
+
+
+
 };
 }

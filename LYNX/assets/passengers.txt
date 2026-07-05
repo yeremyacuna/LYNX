@@ -85,13 +85,13 @@ PAS-0084|Jephthah Vargas|23567893|jephthah123ghi|4.3|14|1078.8
 PAS-0085|Kamala Marin|34678994|kamala456jkl|4|6|450
 PAS-0086|Layla Garcia|45789095|layla789mno|4.4|13|988.4
 PAS-0087|Madeline Gutierrez|56890196|madeline123pqr|4.1|9|675
-PAS-0088|Nora Herrera|67901297|nora456stu|4.2|11|847
-PAS-0089|Opal Ortega|78012398|opal789vwx|3.9|8|576
-PAS-0090|Priscilla Rojas|89123499|priscilla123yz|4.3|15|1425
-PAS-0091|Quintina Reyes|90234500|quintina456abc|4|7|511.6
-PAS-0092|Raquel Barrera|10345601|raquel789def|4.4|12|948
-PAS-0093|Seraphina Saavedra|21456702|seraphina123ghi|4.1|11|875.392
-PAS-0094|Tallulah Aguirre|32567803|tallulah456jkl|4.2|15|1141.66
+PAS-0088|Noa Once|67901297|cabernetttttt|4.2|11|847
+PAS-0089|Opal Orteaga|78012398|odimeyaaaa|3.9|10|2233.77
+PAS-0090|Priscilla Rojas|89123499|priscilla123yz|4.3|17|2642.09
+PAS-0091|Quintero Cobra|90234500|cobrix1111|4|7|511.6
+PAS-0092|Raquel Barrera|10345601|raquel789def|4.4|13|2185.34
+PAS-0093|Seraphina Saavedra|21456702|seraphina123ghi|4.1|13|2900.97
+PAS-0094|Tallulah Aguirre|32567803|tallulah456jkl|4.2|17|2617.14
 PAS-0095|Ursula Sepulveda|43678904|ursula789mno|3.8|7|4905.73
 PAS-0096|Viola Vasquez|54789005|viola123pqr|4.3|16|1835.85
 PAS-0097|Winona Soto|65890106|winona456stu|4|10|1858.1
@@ -107,5 +107,5 @@ PAS-0106|Faye Campos|67789015|faye456stu|4.2|13|1001.8
 PAS-0107|Gilda Vargas|78890116|gilda789vwx|3.9|9|675
 PAS-0108|Helena Marin|89901217|helena123yz|4.3|11|869.2
 PAS-0109|Iris Garcia|90012318|iris456abc|4|8|576
-PAS-0110|Juanita Gutierrez|11123419|juanita789def|4.4|18|1721.71
-PAS-0111|Gabriel Armando Mora|46982315|morapr10|5|6|3781.97
+PAS-0110|Juanita Gutierrez|11123419|juanita789def|4.4|19|2440.86
+PAS-0111|Gabriel Armando Mora|46982315|morapr10|5|7|4803.97

@@ -1616,7 +1616,7 @@ private: System::Void btnRegister_Click(System::Object^ sender, System::EventArg
 			}
 		}
 		if (!historialDriver.empty()) {
-			int ultimoIdx = historialDriver.size() - 1;
+			size_t ultimoIdx = historialDriver.size() - 1;
 
 			String^ ori = gcnew System::String((historialDriver[0].getOrigin()).c_str());
 			String^ desti = gcnew System::String((historialDriver[0].getDestination()).c_str());

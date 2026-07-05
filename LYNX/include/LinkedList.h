@@ -298,14 +298,21 @@ public:
 
     // toArray — exporta el contenido a un array nuevo en heap
     // el caller es responsable de hacer delete[] después de usarlo
-    T* toArray() const {
+    T* toArray() const
+    {
+        if (size == 0)
+            return nullptr;
+
         T* arr = new T[size];
+
         Node<T>* current = head;
-        int i = 0;
-        while (current != nullptr) {
-            arr[i++] = current->data;
+
+        for (int i = 0; i < size && current != nullptr; i++)
+        {
+            arr[i] = current->data;
             current = current->next;
         }
+
         return arr;
     }
 

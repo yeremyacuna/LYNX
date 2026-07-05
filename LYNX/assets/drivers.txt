@@ -1,5 +1,5 @@
 DRV-0001|Yerson Farfan|23550241|yers5030#|3.4|0|17|1392.33|EQH-692|BMW|Serie 1|Gris|2017
-DRV-0002|Diego Escobar|57247111|Diego2020|2.7|1|7|516.4|WHX-172|Peugeot|301|Blanco|2017
+DRV-0002|Diego Escobar|57247111|Diego2020|2.7|0|8|1742.13|WHX-172|Peugeot|301|Blanco|2017
 DRV-0003|Edgar Coronado|15082301|edgar_74|1.9|1|13|1335.4|CJC-387|BMW|Serie 3|Verde|2021
 DRV-0004|Ramiro Romero|21983367|ramiro3367|1.1|0|11|672.7|AGR-509|Ferrari|Roma|Celeste|2024
 DRV-0005|Adrian Sanchez|49935621|adrianx1935|2.7|0|5|221.7|EGJ-530|Ford|Fiesta|Naranja|2004
@@ -11,19 +11,19 @@ DRV-0010|Sergio Yupanqui|23656985|sergio6985|2.4|1|12|1363.6|EML-568|Mazda|2|Plo
 DRV-0011|Rodrigo Begazo|66664401|rodrigo_30|3.5|0|15|2258.5|MYS-602|Tesla|Model 3|Celeste|2020
 DRV-0012|Rodrigo Arriola|66166883|rodr8501_|1.7|1|15|2680|MHS-241|Volkswagen|Gol|Plata|2024
 DRV-0013|Leandro Farfan|90776217|Leandro2021|2.9|0|10|2110.3|QMW-837|Toyota|Hilux|Plomo|2012
-DRV-0014|Emiliano Rosales|74877945|emil2251_|3.2|0|13|3355.9|MEK-704|Ferrari|Portofino|Plomo|2016
+DRV-0014|Emiliano Rosales|74877945|emil2251_|3.2|1|15|4955.32|MEK-704|Ferrari|Portofino|Plomo|2016
 DRV-0015|Ximeno Rojas|69064728|ximenox5064|1.1|0|9|887.9|AMQ-140|Mitsubishi|Mirage|Gris|2017
 DRV-0016|Carlos Ccahuana|12357998|carl7467#|1.3|1|4|852.4|FDT-266|Ford|Fiesta|Negro|2025
 DRV-0017|Patricio Quispe|52252326|Patricio2020|2.3|0|15|1199.1|RJB-992|Daihatsu|Terios|Naranja|2024
 DRV-0018|Hector Olano|67577389|hectorx8577|4.8|0|15|1137.48|RKT-168|Peugeot|2008|Gris|2012
-DRV-0019|Renzo Quenaya|50033385|renzo_91|2.8|1|4|669.6|REJ-958|Audi|A3|Rojo|2016
+DRV-0019|Renzo Quenaya|50033385|renzo_91|2.8|0|6|2126.86|REJ-958|Audi|A3|Rojo|2016
 DRV-0020|Pablo Chavez|29263493|pabl2974_|2.3|1|4|143|YTP-652|Mercedes-Benz|GLA|Verde|2004
 DRV-0021|Ruben Tapia|36794755|Ruben2024|0.9|0|5|810.1|UUG-483|Tesla|Model 3|Negro|2012
 DRV-0022|Jhonny Jimenez|44264220|jhonnyx4264|2.9|0|11|766.4|JKM-540|Tesla|Model 3|Naranja|2010
-DRV-0023|Franco Reyes|44355146|francox8355|3.4|0|5|1925.14|BLK-768|Ferrari|Roma|Vino|2023
+DRV-0023|Franco Reyes|44355146|francox8355|3.4|0|6|3289.62|BLK-768|Ferrari|Roma|Vino|2023
 DRV-0024|Pedro Inca|58081780|pedro_58|3.3|0|5|788.1|BTA-772|Kia|Picanto|Blanco|2006
 DRV-0025|Mauricio Velasquez|87735168|maur8988#|2.1|0|8|802.6|XRU-355|Tesla|Model Y|Blanco|2003
-DRV-0026|Junior Robles|71724633|junior66|2.8|1|15|1473.2|XKK-276|Peugeot|301|Beige|2019
+DRV-0026|Junior Robles|71724633|junior66|2.8|0|16|2213.64|XKK-276|Peugeot|301|Beige|2019
 DRV-0027|Nicolas Ticona|77451454|Nicolas2024|4.4|0|4|308.8|AJE-241|Tesla|Model Y|Plomo|2019
 DRV-0028|Emiliano Rivera|27101553|emiliano907|3.1|0|12|1667.4|ZBC-655|Peugeot|208|Azul|2004
 DRV-0029|Ruben Zapata|67220663|rube6080#|3.4|0|10|573.8|BRX-631|Daihatsu|Terios|Negro|2020
@@ -39,19 +39,19 @@ DRV-0038|Renato Karina|63732875|renatox6732|1.3|0|5|404.1|AVS-906|Peugeot|301|Vi
 DRV-0039|Yimmy Mantilla|17257664|yimmy_76|1.3|0|5|704|NMA-835|Ferrari|Roma|Rojo|2009
 DRV-0040|Ignacio Vasquez|62035408|ignacio155|4.1|0|4|548.5|ALR-809|Honda|Civic|Blanco|2010
 DRV-0041|Ivan Morales|37762885|ivan2532_|4|0|11|522.4|LWM-143|Ford|Fiesta|Azul|2007
-DRV-0042|Wilmer Velasquez|94880814|wilm6150_|3.2|0|18|3305.21|ZGM-832|Mitsubishi|Lancer|Plata|2007
+DRV-0042|Wilmer Velasquez|94880814|wilm6150_|3.2|0|20|5775.8|ZGM-832|Mitsubishi|Lancer|Plata|2007
 DRV-0043|Renato Nina|80681450|renato_21|3.7|0|11|1823.44|SXB-456|Hyundai|i10|Beige|2011
-DRV-0044|Raul Ortiz|48347507|raul_13|3.1|1|9|3357.23|MJT-277|Hyundai|Tucson|Azul|2015
+DRV-0044|Raul Ortiz|48347507|raul_13|3.1|0|12|7025.23|MJT-277|Hyundai|Tucson|Azul|2015
 DRV-0045|Maicol Montoya|15327072|maicol_24|0.9|1|12|778.9|KCA-276|Honda|Civic|Azul|2008
 DRV-0046|Emilio Urbina|32515762|Emilio2022|4.2|0|14|1922.48|TFL-378|Mitsubishi|Lancer|Blanco|2007
-DRV-0047|Renato Salas|21940722|rena4965#|3|1|11|1914.6|EJG-561|Daihatsu|Terios|Negro|2016
+DRV-0047|Renato Salas|21940722|rena4965#|3|0|12|2527.17|EJG-561|Daihatsu|Terios|Negro|2016
 DRV-0048|Yair Achata|56164978|yairx6164|4|0|15|1167.3|NGU-545|Peugeot|301|Plata|2009
 DRV-0049|Renato Velasquez|73683041|renato_62|3.5|0|14|3605.22|PDR-590|Daihatsu|Sirion|Blanco|2015
 DRV-0050|Walter Vargas|34106147|walter6147|4.6|0|17|2439.63|DJM-745|Ford|EcoSport|Plomo|2016
 DRV-0051|Adrian Quiroz|18934829|adri1279!|2.3|1|5|615.2|GLA-339|Ford|Fiesta|Plomo|2013
 DRV-0052|Wagner Gomez|82253653|wagner3653|1.9|0|15|1877.3|JDP-431|Renault|Logan|Gris|2019
 DRV-0053|Eduardo Pacheco|70894559|eduardo4559|2.2|0|7|1019.4|AKS-565|Renault|Duster|Naranja|2006
-DRV-0054|Anibal Gomez|82377171|anib1725#|3.4|0|9|688.596|QEW-765|Suzuki|Baleno|Blanco|2017
+DRV-0054|Anibal Gomez|82377171|anib1725#|3.4|0|10|1823.56|QEW-765|Suzuki|Baleno|Blanco|2017
 DRV-0055|Junior Ccahuana|96628699|juni7999_|4.2|0|9|220.8|TTC-138|Mercedes-Benz|GLA|Celeste|2006
 DRV-0056|Roberto Montoya|83099612|roberto_76|0.8|0|10|1033.6|MFV-127|Suzuki|Alto|Blanco|2004
 DRV-0057|Maicol Carrasco|82219493|maicol145|4.7|0|4|531.9|HTF-847|Renault|Duster|Negro|2017
@@ -86,7 +86,7 @@ DRV-0085|Erick Zapata|21417433|Erick2023|3.5|0|4|229.2|TWA-113|Ferrari|Portofino
 DRV-0086|Aaron Cusi|72890038|Aaron2020|3.7|0|17|3354.58|XYD-801|Daihatsu|Sirion|Naranja|2003
 DRV-0087|Wilson Farfan|59488163|Wilson2026|0.8|0|8|993.5|JTH-985|Honda|City|Rojo|2019
 DRV-0088|Yefferson Alvarez|29985426|Yefferson2020|4.7|0|11|2670.47|HMP-844|Subaru|Impreza|Blanco|2017
-DRV-0089|Daniel Pumacahua|54284161|dani4450#|3.5|0|16|3440.37|EKD-418|Honda|Civic|Verde|2018
+DRV-0089|Daniel Pumacahua|54284161|dani4450#|3.5|0|17|5466.82|EKD-418|Honda|Civic|Verde|2018
 DRV-0090|Edwin Huayllani|33222022|edwi4462_|2.6|1|14|1962.6|KPA-344|Chevrolet|Beat|Rojo|2022
 DRV-0091|Miguel Mantilla|48768315|miguel330|4.3|0|14|2245.1|ELA-318|Renault|Logan|Blanco|2024
 DRV-0092|Ulises Cusi|89278943|Ulises2020|2.7|1|6|596.4|NXY-860|Peugeot|2008|Plata|2020
@@ -104,7 +104,3 @@ DRV-0103|Piero Coronado|53619907|piero862|2.1|1|12|432.5|CQZ-561|Volkswagen|Jett
 DRV-0104|Joaquin Choque|35365617|Joaquin2019|2.2|0|15|2290.2|VCT-376|Mercedes-Benz|GLA|Blanco|2022
 DRV-0105|Javier Yupanqui|19232674|javierx7232|2.4|1|15|303.2|QHD-661|Audi|A3|Beige|2010
 DRV-0106|Fernando Sanchez|39867026|fern1050!|3.7|0|5|168.1|VQN-167|Chevrolet|Spark|Celeste|2019
-DRV-0107|Juan Medina|18107910|Juan2023|2.6|0|7|813.7|s|s|s|s|2019
-DRV-0108|Henry Trujillo|43629901|henry9901|3.1|0|14|2768.5|x|x|x|x|2020
-DRV-0109|Leonardo Ramos|19594327|leon3079!|4.4|0|8|1729.15|a|a|a|a|2002
-DRV-0110|Giancarlo Pumacahua|35505637|giancarlo5637|2.3|0|12|1473.8|a|a|a|a|2001

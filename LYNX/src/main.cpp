@@ -10,6 +10,8 @@ using std::cout;
 [System::STAThread]
 int main()
 {
+    system("mode con cols=160 lines=38");
+
     // Debo cambiar linker Console to variado
     SetConsoleOutputCP(CP_UTF8);
     std::cout << "1. Consola\n";
