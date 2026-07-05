@@ -114,6 +114,9 @@
     <ClInclude Include="include\GraphAdjacencyList.h">
       <Filter>include</Filter>
     </ClInclude>
+    <ClInclude Include="include\AVLTree.h">
+      <Filter>include</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">

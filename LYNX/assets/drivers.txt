@@ -11,7 +11,7 @@ DRV-0010|Sergio Yupanqui|23656985|sergio6985|2.4|1|12|1363.6|EML-568|Mazda|2|Plo
 DRV-0011|Rodrigo Begazo|66664401|rodrigo_30|3.5|0|15|2258.5|MYS-602|Tesla|Model 3|Celeste|2020
 DRV-0012|Rodrigo Arriola|66166883|rodr8501_|1.7|1|15|2680|MHS-241|Volkswagen|Gol|Plata|2024
 DRV-0013|Leandro Farfan|90776217|Leandro2021|2.9|0|10|2110.3|QMW-837|Toyota|Hilux|Plomo|2012
-DRV-0014|Emiliano Rosales|74877945|emil2251_|3.2|1|8|393.834|MEK-704|Ferrari|Portofino|Plomo|2016
+DRV-0014|Emiliano Rosales|74877945|emil2251_|3.2|0|13|3355.9|MEK-704|Ferrari|Portofino|Plomo|2016
 DRV-0015|Ximeno Rojas|69064728|ximenox5064|1.1|0|9|887.9|AMQ-140|Mitsubishi|Mirage|Gris|2017
 DRV-0016|Carlos Ccahuana|12357998|carl7467#|1.3|1|4|852.4|FDT-266|Ford|Fiesta|Negro|2025
 DRV-0017|Patricio Quispe|52252326|Patricio2020|2.3|0|15|1199.1|RJB-992|Daihatsu|Terios|Naranja|2024
@@ -39,9 +39,9 @@ DRV-0038|Renato Karina|63732875|renatox6732|1.3|0|5|404.1|AVS-906|Peugeot|301|Vi
 DRV-0039|Yimmy Mantilla|17257664|yimmy_76|1.3|0|5|704|NMA-835|Ferrari|Roma|Rojo|2009
 DRV-0040|Ignacio Vasquez|62035408|ignacio155|4.1|0|4|548.5|ALR-809|Honda|Civic|Blanco|2010
 DRV-0041|Ivan Morales|37762885|ivan2532_|4|0|11|522.4|LWM-143|Ford|Fiesta|Azul|2007
-DRV-0042|Wilmer Velasquez|94880814|wilm6150_|3.2|0|17|2586.06|ZGM-832|Mitsubishi|Lancer|Plata|2007
+DRV-0042|Wilmer Velasquez|94880814|wilm6150_|3.2|0|18|3305.21|ZGM-832|Mitsubishi|Lancer|Plata|2007
 DRV-0043|Renato Nina|80681450|renato_21|3.7|0|11|1823.44|SXB-456|Hyundai|i10|Beige|2011
-DRV-0044|Raul Ortiz|48347507|raul_13|3.1|1|6|1169.5|MJT-277|Hyundai|Tucson|Azul|2015
+DRV-0044|Raul Ortiz|48347507|raul_13|3.1|1|9|3357.23|MJT-277|Hyundai|Tucson|Azul|2015
 DRV-0045|Maicol Montoya|15327072|maicol_24|0.9|1|12|778.9|KCA-276|Honda|Civic|Azul|2008
 DRV-0046|Emilio Urbina|32515762|Emilio2022|4.2|0|14|1922.48|TFL-378|Mitsubishi|Lancer|Blanco|2007
 DRV-0047|Renato Salas|21940722|rena4965#|3|1|11|1914.6|EJG-561|Daihatsu|Terios|Negro|2016

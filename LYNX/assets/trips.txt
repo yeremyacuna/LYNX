@@ -1,12 +1,3 @@
-TRP-01107|Chachapoyas|Chancay|798.78|1|en_curso|Aaron Cusi|72890038|65890106|04/07/2026
-TRP-01110|Pampas|Cerro de Pasco|443.73|2|en_curso|Yerson Farfan|23550241|54789005|04/07/2026
-TRP-01112|Tacna|Tarma|1237.34|1|en_curso|Daniel Pumacahua|54284161|10345601|04/07/2026
-TRP-01113|Nashville|Florence|1560.84|1|en_curso|Franco Reyes|44355146|21456702|04/07/2026
-TRP-01115|Arequipa|Moquegua|134.796|1|en_curso|Anibal Gomez|82377171|32567803|04/07/2026
-TRP-01117|London|Brighton|94.692|1|en_curso|Yimmy Carrasco|67497379|32123449|04/07/2026
-TRP-01118|Madrid|Valencia|1694.55|2|en_curso|Yonatan Gutierrez|68096865|56234560|04/07/2026
-TRP-01120|Camana|La Pampa|4.956|1|en_curso|Wilmer Velasquez|94880814|11123419|05/07/2026
-TRP-01119|Camana|La Pampa|5.934|2|completado|Emiliano Rosales|74877945|11123419|05/07/2026
 TRP-00001|Lima|Piura|58.45|1|completado|Yerson Farfan|23550241|12345611|09/04/2026
 TRP-00002|Lima|Rome|59.86|2|completado|Yerson Farfan|23550241|87654312|11/05/2026
 TRP-00003|Tacna|Cajamarca|59.19|2|completado|Yerson Farfan|23550241|23456712|23/03/2026
@@ -1113,8 +1104,26 @@ TRP-01103|Huancayo|Berlin|121.77|3|completado|Giancarlo Pumacahua|35505637|23456
 TRP-01104|Iquitos|Junin|121.92|2|completado|Giancarlo Pumacahua|35505637|34567813|19/04/2026
 TRP-01105|Madrid|Iquitos|125.29|2|completado|Giancarlo Pumacahua|35505637|45678914|28/03/2026
 TRP-01106|Abancay|Arequipa|1183.1|3|completado|Yonatan Gutierrez|68096865|65890106|04/07/2026
+TRP-01107|Chachapoyas|Chancay|798.78|1|en_curso|Aaron Cusi|72890038|65890106|04/07/2026
 TRP-01108|Callao|Huacho|145.392|1|completado|Yonatan Gutierrez|68096865|21456702|04/07/2026
 TRP-01109|Pacasmayo|Cerro de Pasco|705.132|1|completado|Daniel Pumacahua|54284161|54789005|04/07/2026
+TRP-01110|Pampas|Cerro de Pasco|443.73|2|en_curso|Yerson Farfan|23550241|54789005|04/07/2026
 TRP-01111|UPC|PUCP|40.26|2|completado|Yimmy Carrasco|67497379||04/07/2026
+TRP-01112|Tacna|Tarma|1237.34|1|en_curso|Daniel Pumacahua|54284161|10345601|04/07/2026
+TRP-01113|Nashville|Florence|1560.84|1|en_curso|Franco Reyes|44355146|21456702|04/07/2026
 TRP-01114|Leverkusen|Monchengladbach|62.856|1|completado|Yonatan Gutierrez|68096865|32567803|04/07/2026
+TRP-01115|Arequipa|Moquegua|134.796|1|en_curso|Anibal Gomez|82377171|32567803|04/07/2026
 TRP-01116|Bordeaux|Paris|625.62|1|completado|Yonatan Gutierrez|68096865|32123449|04/07/2026
+TRP-01117|London|Brighton|94.692|1|en_curso|Yimmy Carrasco|67497379|32123449|04/07/2026
+TRP-01118|Madrid|Valencia|1694.55|2|en_curso|Yonatan Gutierrez|68096865|56234560|04/07/2026
+TRP-01119|Camana|La Pampa|5.934|2|completado|Emiliano Rosales|74877945|11123419|05/07/2026
+TRP-01120|Camana|La Pampa|4.956|1|completado|Wilmer Velasquez|94880814|11123419|05/07/2026
+TRP-01121|Lisbon|Porto|345.828|1|completado|Emiliano Rosales|74877945|11123419|05/07/2026
+TRP-01122|Huanchaco|Pucallpa|719.148|1|en_curso|Wilmer Velasquez|94880814|11123419|05/07/2026
+TRP-01123|Puerto Maldonado|Junin|1063.88|1|completado|Emiliano Rosales|74877945|46982315|05/07/2026
+TRP-01124|Montpellier|Paris|951.684|1|completado|Raul Ortiz|48347507|46982315|05/07/2026
+TRP-01125|Anderlecht|Bruges|160.626|2|completado|Emiliano Rosales|74877945|46982315|05/07/2026
+TRP-01126|Arequipa|Ayacucho|667.02|1|completado|Raul Ortiz|48347507|46982315|05/07/2026
+TRP-01127|Bologna|Milan|369.732|2|completado|Emiliano Rosales|74877945|46982315|05/07/2026
+TRP-01128|Bolzano|Milan|569.025|3|completado|Raul Ortiz|48347507|46982315|05/07/2026
+TRP-01129|Bordeaux|Montpellier|1022|3|en_curso|Emiliano Rosales|74877945|46982315|05/07/2026

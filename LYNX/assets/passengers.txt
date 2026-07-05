@@ -107,4 +107,5 @@ PAS-0106|Faye Campos|67789015|faye456stu|4.2|13|1001.8
 PAS-0107|Gilda Vargas|78890116|gilda789vwx|3.9|9|675
 PAS-0108|Helena Marin|89901217|helena123yz|4.3|11|869.2
 PAS-0109|Iris Garcia|90012318|iris456abc|4|8|576
-PAS-0110|Juanita Gutierrez|11123419|juanita789def|4.4|16|1370.93
+PAS-0110|Juanita Gutierrez|11123419|juanita789def|4.4|18|1721.71
+PAS-0111|Gabriel Armando Mora|46982315|morapr10|5|6|3781.97
