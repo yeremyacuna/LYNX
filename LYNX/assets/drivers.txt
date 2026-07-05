@@ -104,7 +104,7 @@ DRV-0103|Piero Coronado|53619907|piero862|2.1|1|12|432.5|CQZ-561|Volkswagen|Jett
 DRV-0104|Joaquin Choque|35365617|Joaquin2019|2.2|0|15|2290.2|VCT-376|Mercedes-Benz|GLA|Blanco|2022
 DRV-0105|Javier Yupanqui|19232674|javierx7232|2.4|1|15|303.2|QHD-661|Audi|A3|Beige|2010
 DRV-0106|Fernando Sanchez|39867026|fern1050!|3.7|0|5|168.1|VQN-167|Chevrolet|Spark|Celeste|2019
-DRV-0107|Juan Medina|18107910|Juan2023|2.6|0|7|813.7|WHX-241|Mazda|3|Plata|2020
+DRV-0107|Juan Medina|18107910|Juan2023|2.6|0|7|813.7|s|s|s|s|2019
 DRV-0108|Henry Trujillo|43629901|henry9901|3.1|0|14|2768.5|x|x|x|x|2020
 DRV-0109|Leonardo Ramos|19594327|leon3079!|4.4|0|8|1729.15|a|a|a|a|2002
 DRV-0110|Giancarlo Pumacahua|35505637|giancarlo5637|2.3|0|12|1473.8|a|a|a|a|2001

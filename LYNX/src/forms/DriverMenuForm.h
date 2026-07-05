@@ -478,6 +478,8 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// queuePanel
 			// 
+			this->queuePanel->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Left)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->queuePanel->BackColor = System::Drawing::Color::White;
 			this->queuePanel->Controls->Add(this->panel4);
 			this->queuePanel->Controls->Add(this->panel3);
@@ -630,6 +632,7 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// vehiclePanel
 			// 
+			this->vehiclePanel->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Right));
 			this->vehiclePanel->BackColor = System::Drawing::Color::White;
 			this->vehiclePanel->Controls->Add(this->lblYear);
 			this->vehiclePanel->Controls->Add(this->lblColour);
@@ -804,6 +807,8 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// manualPanel
 			// 
+			this->manualPanel->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Left));
 			this->manualPanel->BackColor = System::Drawing::Color::White;
 			this->manualPanel->Controls->Add(this->btnPremium);
 			this->manualPanel->Controls->Add(this->btnStandard);
@@ -961,6 +966,8 @@ private: System::Windows::Forms::Label^ label4;
 			// 
 			// historyPanel
 			// 
+			this->historyPanel->Anchor = static_cast<System::Windows::Forms::AnchorStyles>(((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Bottom)
+				| System::Windows::Forms::AnchorStyles::Right));
 			this->historyPanel->BackColor = System::Drawing::Color::White;
 			this->historyPanel->Controls->Add(this->lblprice);
 			this->historyPanel->Controls->Add(this->lbltipes);
@@ -1863,6 +1870,7 @@ private: System::Void btnUpdate_Click_1(System::Object^ sender, System::EventArg
 
 		this->vehicleText->Visible = false;
 		update = true;
+		return;
 	}
 
 	if (update) {
@@ -1921,7 +1929,7 @@ private: System::Void btnUpdate_Click_1(System::Object^ sender, System::EventArg
 
 		String^ dn = dni;
 		authManager->updateDriverData(msclr::interop::marshal_as<std::string>(dn), brand, colour, plate, model, year);
-
+		authManager->reloadDrivers();
 		Driver d = authManager->getDriverByDni(msclr::interop::marshal_as<std::string>(dn));
 		String^ models = gcnew System::String(d.getVehicle().getModel().c_str());
 		String^ brands = gcnew System::String(d.getVehicle().getBrand().c_str());
@@ -1930,7 +1938,7 @@ private: System::Void btnUpdate_Click_1(System::Object^ sender, System::EventArg
 		int years = d.getVehicle().getYear();
 
 		this->vehicleName->Text = brands;
-		this->vehicleText->Text = "Placa" + plates + " | " + models + " | " + colours + " | " + years;
+		this->vehicleText->Text = "Placa " + plates + " | " + models + " | " + colours + " | " + years;
 
 		this->lblBrand->Visible = false;
 		this->lblPlate->Visible = false;
@@ -1946,6 +1954,7 @@ private: System::Void btnUpdate_Click_1(System::Object^ sender, System::EventArg
 
 		this->vehicleText->Visible = true;
 		update = false;
+		return;
 	}
 }
 
