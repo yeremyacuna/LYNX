@@ -1330,6 +1330,8 @@ private: System::Windows::Forms::Label^ label4;
 				}
 				catch (...) {}
 
+				cout << authManager->getVehicleTree()->getTotalVehiculos();
+				
 				// RefreshDriverPanel();
 
 				FormsStatus::SaveWindow(this);

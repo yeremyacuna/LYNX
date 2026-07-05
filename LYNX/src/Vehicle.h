@@ -40,6 +40,9 @@ public:
     string getColor() { return color; }
     int    getYear() { return year; }
 
+    string getPlates() const { return plate; }
+    int    getYears() const { return year; }
+
     // setters: actualizan los atributos del vehiculo
     void setColor(string _color) { color = _color; }
     void setPlate(string _plate) { plate = _plate; }
