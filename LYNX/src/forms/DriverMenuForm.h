@@ -1354,7 +1354,9 @@ namespace LYNX {
 			}
 			catch (...) {}
 
-			// RefreshDriverPanel();
+				cout << authManager->getVehicleTree()->getTotalVehiculos();
+				
+				// RefreshDriverPanel();
 
 			FormsStatus::SaveWindow(this);
 

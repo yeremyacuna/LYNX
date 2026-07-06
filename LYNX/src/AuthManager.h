@@ -9,6 +9,7 @@
 #include "../include/Heap.h"
 #include "../include/AdvancedSorts.h"
 #include "../include/AVLTree.h"
+#include "../include/BinarySearchTree.h"
 #include "Passenger.h"
 #include "Driver.h"
 #include "Trip.h"
@@ -21,9 +22,11 @@ private:
     LinkedList<Driver>* driverList = new LinkedList<Driver>();
     FileManager* fileManager = new FileManager();
     LinkedList<FileManager::AdminPreview>* adminList = new LinkedList<FileManager::AdminPreview>();
-
+    BinarySearchTree* vehicleTree = new BinarySearchTree();
+    
     // HashTable para buscar pasajeros por DNI en O(1) promedio
     // trabajan en paralelo con las listas enlazadas, no las reemplazan
+    
     HashTable<Passenger> hashPasajeros;
     HashTable<Driver>    hashConductores;
 
@@ -43,6 +46,15 @@ private:
         for (int i = 0; i < driverList->getSize(); i++) {
             Driver d = driverList->get(i);
             hashConductores.insertar(d.getDni(), d);
+        }
+    }
+
+    // se llama despues de reloadDrivers() porque ellos contienen los vehiculos o cuando la lista cambia de golpe
+    void reconstruirArbolVehiculos() {
+        vehicleTree->limpiar();
+        for (int i = 0; i < driverList->getSize(); i++) {
+            Vehicle v = driverList->get(i).getVehicle(); // getter existente en Driver
+            vehicleTree->insertar(v);
         }
     }
 
@@ -386,6 +398,7 @@ public:
         // reconstruimos hash despues de recargar la lista
         reconstruirHashPasajeros();
         reconstruirHashConductores();
+        reconstruirArbolVehiculos();
     }
 
     // libera las estructuras dinamicas principales del modulo
@@ -401,6 +414,7 @@ public:
     LinkedList<Passenger>*& getPassengerList() { return passengerList; }
     LinkedList<Passenger>*& getUserList() { return passengerList; }
     LinkedList<Driver>*& getDriverList() { return driverList; }
+    BinarySearchTree*& getVehicleTree() { return vehicleTree; }
 
     int getTotalUsers() { return passengerList->getSize(); }
     int getTotalDrivers() { return driverList->getSize(); }
@@ -513,6 +527,7 @@ public:
 
         // reconstruimos hash despues de recargar la lista
         reconstruirHashConductores();
+        reconstruirArbolVehiculos();
     }
 
     void reloadAdmins()
@@ -757,6 +772,7 @@ public:
         syncNextGeneratedIds();
         saveDrivers();
         hashConductores.insertar(dni, nuevo);  // agregamos a la tabla hash
+        reconstruirArbolVehiculos();
         return true;
     }
 
@@ -801,6 +817,7 @@ public:
         driverList->remove(i);
         driverList->insert(i, d);
         saveDrivers();
+        reconstruirArbolVehiculos();
     }
 
     // Actualiza el rating

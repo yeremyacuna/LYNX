@@ -121,6 +121,7 @@
     <ClInclude Include="include\AdvancedOrders.h" />
     <ClInclude Include="include\AdvancedSorts.h" />
     <ClInclude Include="include\AVLTree.h" />
+    <ClInclude Include="include\BinarySearchTree.h" />
     <ClInclude Include="include\FileManager.h" />
     <ClInclude Include="include\DoublyLinkedList.h" />
     <ClInclude Include="include\GraphAdjacencyList.h" />

@@ -6,6 +6,7 @@ using std::vector;
 /* Compare tiene criterio de desempate unico (id, dni...), porque este arbol trata
 claves iguales como "actualizar el dato", no como "insertar aparte"*/
 // compare lambda 
+// avl tree structure 
 
 template <typename T, typename Compare = bool(*)(const T&, const T&)>
 class AVLTree {

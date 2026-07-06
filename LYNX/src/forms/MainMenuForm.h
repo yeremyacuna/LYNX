@@ -569,7 +569,11 @@ namespace LYNX {
 				}
 			}
 
+
 			tripManager->rebuildTripCounter(); tripManager->syncUsedTripIds();
+
+
+			cout << authManager->getVehicleTree()->getTotalVehiculos();
 		}
 
 		//
@@ -595,6 +599,7 @@ namespace LYNX {
 			{
 				FormsStatus::ApplyWindow(this);
 			}
+
 		}
 
 		//

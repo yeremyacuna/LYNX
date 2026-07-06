@@ -140,6 +140,7 @@ namespace LYNX {
     private: System::Windows::Forms::TextBox^ txtRatingMin;
     private: System::Windows::Forms::TextBox^ txtRatingMax;
     private: System::Windows::Forms::Button^ btnBuscarRangoRating;
+private: System::Windows::Forms::Button^ btnListVehiculos;
 
     private: System::ComponentModel::Container^ components;
 
@@ -161,6 +162,7 @@ namespace LYNX {
             this->lblResultadoInfo = (gcnew System::Windows::Forms::RichTextBox());
             this->lblResultadoTit = (gcnew System::Windows::Forms::Label());
             this->pnlListados = (gcnew System::Windows::Forms::Panel());
+            this->btnListVehiculos = (gcnew System::Windows::Forms::Button());
             this->btnOrden3 = (gcnew System::Windows::Forms::Button());
             this->btnBuscarDeListado = (gcnew System::Windows::Forms::Button());
             this->btnMinimo = (gcnew System::Windows::Forms::Button());
@@ -421,6 +423,7 @@ namespace LYNX {
                 | System::Windows::Forms::AnchorStyles::Left)
                 | System::Windows::Forms::AnchorStyles::Right));
             this->pnlListados->BackColor = System::Drawing::Color::White;
+            this->pnlListados->Controls->Add(this->btnListVehiculos);
             this->pnlListados->Controls->Add(this->btnOrden3);
             this->pnlListados->Controls->Add(this->btnBuscarDeListado);
             this->pnlListados->Controls->Add(this->btnMinimo);
@@ -445,6 +448,24 @@ namespace LYNX {
             this->pnlListados->Size = System::Drawing::Size(871, 456);
             this->pnlListados->TabIndex = 6;
             // 
+            // btnListVehiculos
+            // 
+            this->btnListVehiculos->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(224)),
+                static_cast<System::Int32>(static_cast<System::Byte>(224)), static_cast<System::Int32>(static_cast<System::Byte>(224)));
+            this->btnListVehiculos->Cursor = System::Windows::Forms::Cursors::Hand;
+            this->btnListVehiculos->FlatAppearance->BorderColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(0)),
+                static_cast<System::Int32>(static_cast<System::Byte>(0)), static_cast<System::Int32>(static_cast<System::Byte>(0)));
+            this->btnListVehiculos->FlatStyle = System::Windows::Forms::FlatStyle::Flat;
+            this->btnListVehiculos->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+            this->btnListVehiculos->ForeColor = System::Drawing::SystemColors::ActiveCaptionText;
+            this->btnListVehiculos->Location = System::Drawing::Point(371, 50);
+            this->btnListVehiculos->Name = L"btnListVehiculos";
+            this->btnListVehiculos->Size = System::Drawing::Size(95, 32);
+            this->btnListVehiculos->TabIndex = 17;
+            this->btnListVehiculos->Text = L"Vehiculos";
+            this->btnListVehiculos->UseVisualStyleBackColor = false;
+            this->btnListVehiculos->Click += gcnew System::EventHandler(this, &AdminMenuForm::btnListVehiculos_Click);
+            // 
             // btnOrden3
             // 
             this->btnOrden3->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(24)), static_cast<System::Int32>(static_cast<System::Byte>(28)),
@@ -465,7 +486,6 @@ namespace LYNX {
             // 
             // btnBuscarDeListado
             // 
-            this->btnBuscarDeListado->Anchor = static_cast<System::Windows::Forms::AnchorStyles>((System::Windows::Forms::AnchorStyles::Top | System::Windows::Forms::AnchorStyles::Left));
             this->btnBuscarDeListado->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(57)),
                 static_cast<System::Int32>(static_cast<System::Byte>(107)), static_cast<System::Int32>(static_cast<System::Byte>(239)));
             this->btnBuscarDeListado->Cursor = System::Windows::Forms::Cursors::Hand;
@@ -481,90 +501,6 @@ namespace LYNX {
             this->btnBuscarDeListado->Visible = false;
             this->btnBuscarDeListado->Click += gcnew System::EventHandler(this, &AdminMenuForm::btnBuscarDeListado_Click);
             // 
-            // txtPrecioMin
-            this->txtPrecioMin->BorderStyle = System::Windows::Forms::BorderStyle::FixedSingle;
-            this->txtPrecioMin->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
-            this->txtPrecioMin->ForeColor = System::Drawing::Color::Gray;
-            this->txtPrecioMin->Location = System::Drawing::Point(545, 93);
-            this->txtPrecioMin->Name = L"txtPrecioMin";
-            this->txtPrecioMin->Size = System::Drawing::Size(85, 24);
-            this->txtPrecioMin->TabIndex = 11;
-            this->txtPrecioMin->Text = L"Precio min";
-            this->txtPrecioMin->Visible = false;
-            this->txtPrecioMin->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtPrecioMin_Enter);
-            this->txtPrecioMin->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtPrecioMin_Leave);
-
-            // txtPrecioMax
-            this->txtPrecioMax->BorderStyle = System::Windows::Forms::BorderStyle::FixedSingle;
-            this->txtPrecioMax->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
-            this->txtPrecioMax->ForeColor = System::Drawing::Color::Gray;
-            this->txtPrecioMax->Location = System::Drawing::Point(637, 93);
-            this->txtPrecioMax->Name = L"txtPrecioMax";
-            this->txtPrecioMax->Size = System::Drawing::Size(85, 24);
-            this->txtPrecioMax->TabIndex = 12;
-            this->txtPrecioMax->Text = L"Precio max";
-            this->txtPrecioMax->Visible = false;
-            this->txtPrecioMax->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtPrecioMax_Enter);
-            this->txtPrecioMax->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtPrecioMax_Leave);
-
-            // btnBuscarRangoPrecio
-            this->btnBuscarRangoPrecio->BackColor = System::Drawing::Color::FromArgb(57, 107, 239);
-            this->btnBuscarRangoPrecio->Cursor = System::Windows::Forms::Cursors::Hand;
-            this->btnBuscarRangoPrecio->FlatAppearance->BorderSize = 0;
-            this->btnBuscarRangoPrecio->FlatStyle = System::Windows::Forms::FlatStyle::Flat;
-            this->btnBuscarRangoPrecio->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 8, System::Drawing::FontStyle::Bold));
-            this->btnBuscarRangoPrecio->ForeColor = System::Drawing::Color::White;
-            this->btnBuscarRangoPrecio->Location = System::Drawing::Point(729, 92);
-            this->btnBuscarRangoPrecio->Name = L"btnBuscarRangoPrecio";
-            this->btnBuscarRangoPrecio->Size = System::Drawing::Size(120, 26);
-            this->btnBuscarRangoPrecio->TabIndex = 13;
-            this->btnBuscarRangoPrecio->Text = L"Buscar rango";
-            this->btnBuscarRangoPrecio->UseVisualStyleBackColor = false;
-            this->btnBuscarRangoPrecio->Visible = false;
-            this->btnBuscarRangoPrecio->Click += gcnew System::EventHandler(this, &AdminMenuForm::btnBuscarRangoPrecio_Click);
-
-            // txtRatingMin
-            this->txtRatingMin->BorderStyle = System::Windows::Forms::BorderStyle::FixedSingle;
-            this->txtRatingMin->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
-            this->txtRatingMin->ForeColor = System::Drawing::Color::Gray;
-            this->txtRatingMin->Location = System::Drawing::Point(545, 93);
-            this->txtRatingMin->Name = L"txtRatingMin";
-            this->txtRatingMin->Size = System::Drawing::Size(85, 24);
-            this->txtRatingMin->TabIndex = 14;
-            this->txtRatingMin->Text = L"Rating min";
-            this->txtRatingMin->Visible = false;
-            this->txtRatingMin->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtRatingMin_Enter);
-            this->txtRatingMin->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtRatingMin_Leave);
-
-            // txtRatingMax
-            this->txtRatingMax->BorderStyle = System::Windows::Forms::BorderStyle::FixedSingle;
-            this->txtRatingMax->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
-            this->txtRatingMax->ForeColor = System::Drawing::Color::Gray;
-            this->txtRatingMax->Location = System::Drawing::Point(637, 93);
-            this->txtRatingMax->Name = L"txtRatingMax";
-            this->txtRatingMax->Size = System::Drawing::Size(85, 24);
-            this->txtRatingMax->TabIndex = 15;
-            this->txtRatingMax->Text = L"Rating max";
-            this->txtRatingMax->Visible = false;
-            this->txtRatingMax->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtRatingMax_Enter);
-            this->txtRatingMax->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtRatingMax_Leave);
-
-            // btnBuscarRangoRating
-            this->btnBuscarRangoRating->BackColor = System::Drawing::Color::FromArgb(39, 50, 120);
-            this->btnBuscarRangoRating->Cursor = System::Windows::Forms::Cursors::Hand;
-            this->btnBuscarRangoRating->FlatAppearance->BorderSize = 0;
-            this->btnBuscarRangoRating->FlatStyle = System::Windows::Forms::FlatStyle::Flat;
-            this->btnBuscarRangoRating->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 8, System::Drawing::FontStyle::Bold));
-            this->btnBuscarRangoRating->ForeColor = System::Drawing::Color::White;
-            this->btnBuscarRangoRating->Location = System::Drawing::Point(729, 92);
-            this->btnBuscarRangoRating->Name = L"btnBuscarRangoRating";
-            this->btnBuscarRangoRating->Size = System::Drawing::Size(120, 26);
-            this->btnBuscarRangoRating->TabIndex = 16;
-            this->btnBuscarRangoRating->Text = L"Buscar rango";
-            this->btnBuscarRangoRating->UseVisualStyleBackColor = false;
-            this->btnBuscarRangoRating->Visible = false;
-            this->btnBuscarRangoRating->Click += gcnew System::EventHandler(this, &AdminMenuForm::btnBuscarRangoRating_Click);
-
             // btnMinimo
             // 
             this->btnMinimo->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(33)), static_cast<System::Int32>(static_cast<System::Byte>(181)),
@@ -751,6 +687,98 @@ namespace LYNX {
             this->txtIDViajeBuscar->Visible = false;
             this->txtIDViajeBuscar->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtIDViajeBuscar_Enter);
             this->txtIDViajeBuscar->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtIDViajeBuscar_Leave);
+            // 
+            // txtPrecioMin
+            // 
+            this->txtPrecioMin->BorderStyle = System::Windows::Forms::BorderStyle::FixedSingle;
+            this->txtPrecioMin->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+            this->txtPrecioMin->ForeColor = System::Drawing::Color::Gray;
+            this->txtPrecioMin->Location = System::Drawing::Point(545, 93);
+            this->txtPrecioMin->Name = L"txtPrecioMin";
+            this->txtPrecioMin->Size = System::Drawing::Size(85, 22);
+            this->txtPrecioMin->TabIndex = 11;
+            this->txtPrecioMin->Text = L"Precio min";
+            this->txtPrecioMin->Visible = false;
+            this->txtPrecioMin->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtPrecioMin_Enter);
+            this->txtPrecioMin->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtPrecioMin_Leave);
+            // 
+            // txtPrecioMax
+            // 
+            this->txtPrecioMax->BorderStyle = System::Windows::Forms::BorderStyle::FixedSingle;
+            this->txtPrecioMax->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+            this->txtPrecioMax->ForeColor = System::Drawing::Color::Gray;
+            this->txtPrecioMax->Location = System::Drawing::Point(637, 93);
+            this->txtPrecioMax->Name = L"txtPrecioMax";
+            this->txtPrecioMax->Size = System::Drawing::Size(85, 22);
+            this->txtPrecioMax->TabIndex = 12;
+            this->txtPrecioMax->Text = L"Precio max";
+            this->txtPrecioMax->Visible = false;
+            this->txtPrecioMax->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtPrecioMax_Enter);
+            this->txtPrecioMax->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtPrecioMax_Leave);
+            // 
+            // btnBuscarRangoPrecio
+            // 
+            this->btnBuscarRangoPrecio->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(57)),
+                static_cast<System::Int32>(static_cast<System::Byte>(107)), static_cast<System::Int32>(static_cast<System::Byte>(239)));
+            this->btnBuscarRangoPrecio->Cursor = System::Windows::Forms::Cursors::Hand;
+            this->btnBuscarRangoPrecio->FlatAppearance->BorderSize = 0;
+            this->btnBuscarRangoPrecio->FlatStyle = System::Windows::Forms::FlatStyle::Flat;
+            this->btnBuscarRangoPrecio->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 8, System::Drawing::FontStyle::Bold));
+            this->btnBuscarRangoPrecio->ForeColor = System::Drawing::Color::White;
+            this->btnBuscarRangoPrecio->Location = System::Drawing::Point(729, 92);
+            this->btnBuscarRangoPrecio->Name = L"btnBuscarRangoPrecio";
+            this->btnBuscarRangoPrecio->Size = System::Drawing::Size(120, 26);
+            this->btnBuscarRangoPrecio->TabIndex = 13;
+            this->btnBuscarRangoPrecio->Text = L"Buscar rango";
+            this->btnBuscarRangoPrecio->UseVisualStyleBackColor = false;
+            this->btnBuscarRangoPrecio->Visible = false;
+            this->btnBuscarRangoPrecio->Click += gcnew System::EventHandler(this, &AdminMenuForm::btnBuscarRangoPrecio_Click);
+            // 
+            // txtRatingMin
+            // 
+            this->txtRatingMin->BorderStyle = System::Windows::Forms::BorderStyle::FixedSingle;
+            this->txtRatingMin->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+            this->txtRatingMin->ForeColor = System::Drawing::Color::Gray;
+            this->txtRatingMin->Location = System::Drawing::Point(545, 93);
+            this->txtRatingMin->Name = L"txtRatingMin";
+            this->txtRatingMin->Size = System::Drawing::Size(85, 22);
+            this->txtRatingMin->TabIndex = 14;
+            this->txtRatingMin->Text = L"Rating min";
+            this->txtRatingMin->Visible = false;
+            this->txtRatingMin->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtRatingMin_Enter);
+            this->txtRatingMin->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtRatingMin_Leave);
+            // 
+            // txtRatingMax
+            // 
+            this->txtRatingMax->BorderStyle = System::Windows::Forms::BorderStyle::FixedSingle;
+            this->txtRatingMax->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+            this->txtRatingMax->ForeColor = System::Drawing::Color::Gray;
+            this->txtRatingMax->Location = System::Drawing::Point(637, 93);
+            this->txtRatingMax->Name = L"txtRatingMax";
+            this->txtRatingMax->Size = System::Drawing::Size(85, 22);
+            this->txtRatingMax->TabIndex = 15;
+            this->txtRatingMax->Text = L"Rating max";
+            this->txtRatingMax->Visible = false;
+            this->txtRatingMax->Enter += gcnew System::EventHandler(this, &AdminMenuForm::txtRatingMax_Enter);
+            this->txtRatingMax->Leave += gcnew System::EventHandler(this, &AdminMenuForm::txtRatingMax_Leave);
+            // 
+            // btnBuscarRangoRating
+            // 
+            this->btnBuscarRangoRating->BackColor = System::Drawing::Color::FromArgb(static_cast<System::Int32>(static_cast<System::Byte>(39)),
+                static_cast<System::Int32>(static_cast<System::Byte>(50)), static_cast<System::Int32>(static_cast<System::Byte>(120)));
+            this->btnBuscarRangoRating->Cursor = System::Windows::Forms::Cursors::Hand;
+            this->btnBuscarRangoRating->FlatAppearance->BorderSize = 0;
+            this->btnBuscarRangoRating->FlatStyle = System::Windows::Forms::FlatStyle::Flat;
+            this->btnBuscarRangoRating->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 8, System::Drawing::FontStyle::Bold));
+            this->btnBuscarRangoRating->ForeColor = System::Drawing::Color::White;
+            this->btnBuscarRangoRating->Location = System::Drawing::Point(729, 92);
+            this->btnBuscarRangoRating->Name = L"btnBuscarRangoRating";
+            this->btnBuscarRangoRating->Size = System::Drawing::Size(120, 26);
+            this->btnBuscarRangoRating->TabIndex = 16;
+            this->btnBuscarRangoRating->Text = L"Buscar rango";
+            this->btnBuscarRangoRating->UseVisualStyleBackColor = false;
+            this->btnBuscarRangoRating->Visible = false;
+            this->btnBuscarRangoRating->Click += gcnew System::EventHandler(this, &AdminMenuForm::btnBuscarRangoRating_Click);
             // 
             // lblInvisible1
             // 
@@ -1448,7 +1476,7 @@ namespace LYNX {
 
             lblEstGanancias->Text =
                 System::String::Format(L"Ganancia plataforma: S/ {0:F2}", tripManager->getTotalPlatformEarnings());
-
+            cout << authManager->getVehicleTree()->getTotalVehiculos();
         }
 
         // 
@@ -1528,16 +1556,22 @@ namespace LYNX {
             }
         }
 
-        System::Void txtIDViajeBuscar_Enter(System::Object^ sender, System::EventArgs^ e) {
-            if (txtIDViajeBuscar->Text == L"Ingresa N de ID de viaje...") {
+        String^ placeholderTxtID = L"Ingresa N° de ID de viaje...";
+
+        System::Void txtIDViajeBuscar_Enter(System::Object^ sender, System::EventArgs^ e)
+        {
+            if (txtIDViajeBuscar->Text == placeholderTxtID)
+            {
                 txtIDViajeBuscar->Text = L"";
-                txtIDViajeBuscar->ForeColor = System::Drawing::Color::FromArgb(57, 107, 239);
+                txtIDViajeBuscar->ForeColor = System::Drawing::Color::FromArgb(24, 27, 31);
             }
         }
 
-        System::Void txtIDViajeBuscar_Leave(System::Object^ sender, System::EventArgs^ e) {
-            if (txtIDViajeBuscar->Text == L"") {
-                txtIDViajeBuscar->Text = L"Ingresa N de ID de viaje...";
+        System::Void txtIDViajeBuscar_Leave(System::Object^ sender, System::EventArgs^ e)
+        {
+            if (txtIDViajeBuscar->Text == L"")
+            {
+                txtIDViajeBuscar->Text = placeholderTxtID;
                 txtIDViajeBuscar->ForeColor = System::Drawing::Color::Gray;
             }
         }
@@ -1773,7 +1807,7 @@ namespace LYNX {
         // Ejecuta busqueda segun el tab activo
         System::Void btnBuscar_Click(System::Object^ sender, System::EventArgs^ e)
         {
-
+            
             if (buscandoPasajero) {
                 String^ dniText = txtDniBuscar->Text->Trim();
 
@@ -1898,6 +1932,10 @@ namespace LYNX {
         System::Void btnListPasajeros_Click(System::Object^ sender, System::EventArgs^ e)
         {
             // order 1 el de viajes y order 2 el de gastos
+            lblOrdenarPor->Visible = true;
+            btnOrden1->Visible = true;
+            btnOrden2->Visible = true;
+            btnOrden3->Visible = true;
             txtIDViajeBuscar->Visible = false;
             btnBuscarDeListado->Visible = false;
             btnMaximo->Visible = false;
@@ -1917,13 +1955,16 @@ namespace LYNX {
             btnListPasajeros->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9, System::Drawing::FontStyle::Bold));
             btnListPasajeros->FlatAppearance->BorderSize = 0;
 
-            // Desactivar los otros dos
+            // Desactivar los otros tres
             btnListConductores->BackColor = System::Drawing::Color::FromArgb(245, 247, 252);
             btnListConductores->ForeColor = System::Drawing::Color::FromArgb(39, 50, 120);
             btnListConductores->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
             btnListViajes->BackColor = System::Drawing::Color::FromArgb(241, 245, 255);
             btnListViajes->ForeColor = System::Drawing::Color::FromArgb(57, 107, 239);
             btnListViajes->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+            btnListVehiculos->BackColor = System::Drawing::Color::FromArgb(224, 224, 224);
+            btnListVehiculos->ForeColor = System::Drawing::Color::Black;
+            btnListVehiculos->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9, System::Drawing::FontStyle::Bold));
 
             btnOrden1->Text = L"Viajes";
             btnOrden2->Text = L"Gasto";
@@ -1982,6 +2023,10 @@ namespace LYNX {
         {
             // limpiamos campos de busqueda al entrar a esta seccion
             ResetearCamposDeBusqueda();
+            lblOrdenarPor->Visible = true;
+            btnOrden1->Visible = true;
+            btnOrden2->Visible = true;
+            btnOrden3->Visible = true;
 
             txtIDViajeBuscar->Visible = false;
             btnBuscarDeListado->Visible = false;
@@ -2002,13 +2047,16 @@ namespace LYNX {
             btnListConductores->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9, System::Drawing::FontStyle::Bold));
             btnListConductores->FlatAppearance->BorderSize = 0;
 
-            // Desactivar los otros dos
+            // Desactivar los otros tres
             btnListPasajeros->BackColor = System::Drawing::Color::FromArgb(235, 248, 238);
             btnListPasajeros->ForeColor = System::Drawing::Color::FromArgb(33, 181, 109);
             btnListPasajeros->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
             btnListViajes->BackColor = System::Drawing::Color::FromArgb(241, 245, 255);
             btnListViajes->ForeColor = System::Drawing::Color::FromArgb(57, 107, 239);
             btnListViajes->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+            btnListVehiculos->BackColor = System::Drawing::Color::FromArgb(224, 224, 224);
+            btnListVehiculos->ForeColor = System::Drawing::Color::Black;
+            btnListVehiculos->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9, System::Drawing::FontStyle::Bold));
 
             btnOrden1->Text = L"Viajes";
             btnOrden2->Text = L"Rating";
@@ -2070,6 +2118,10 @@ namespace LYNX {
             // limpiamos campos de busqueda al entrar a esta seccion
             ResetearCamposDeBusqueda();
 
+            lblOrdenarPor->Visible = true;
+            btnOrden1->Visible = true;
+            btnOrden2->Visible = true;
+            btnOrden3->Visible = true;
             txtIDViajeBuscar->Visible = true;
             btnBuscarDeListado->Visible = true;
             btnMaximo->Visible = false;
@@ -2096,10 +2148,24 @@ namespace LYNX {
             btnListConductores->BackColor = System::Drawing::Color::FromArgb(245, 247, 252);
             btnListConductores->ForeColor = System::Drawing::Color::FromArgb(39, 50, 120);
             btnListConductores->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+            btnListVehiculos->BackColor = System::Drawing::Color::FromArgb(224, 224, 224);
+            btnListVehiculos->ForeColor = System::Drawing::Color::Black;
+            btnListVehiculos->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9, System::Drawing::FontStyle::Bold));
 
             btnOrden1->Text = L"Precio";
             btnOrden2->Visible = false;
             btnOrden3->Visible = false;
+
+            placeholderTxtID = L"Ingresa N de ID de viaje...";
+            txtIDViajeBuscar->Text = placeholderTxtID;
+            txtIDViajeBuscar->ForeColor = System::Drawing::Color::Gray;
+
+            btnBuscarDeListado->Visible = true;
+            btnBuscarDeListado->ForeColor = System::Drawing::SystemColors::ControlText;
+            btnBuscarDeListado->BackColor = System::Drawing::Color::FromArgb(57, 107, 239);
+
+            txtIDViajeBuscar->BackColor = System::Drawing::Color::FromArgb(241, 245, 255);
+            txtIDViajeBuscar->ForeColor = System::Drawing::Color::FromArgb(57, 107, 239);
 
             //1
             string codigo = FormsStatus::ToNormalString(txtIDViajeBuscar->Text);
@@ -2211,12 +2277,26 @@ namespace LYNX {
                 rtbListado->Text = texto;
                 // ------
             }
+            
         }
 
         // Buscar para ID de viaje
         System::Void btnBuscarDeListado_Click(System::Object^ sender, System::EventArgs^ e) {
+            
+
             if (tripManager == nullptr)
                 return;
+
+            if (listaActiva == 3) {
+                string placa = msclr::interop::marshal_as<string>(txtIDViajeBuscar->Text);
+                bool encontrado;
+                Vehicle v = authManager->getVehicleTree()->buscarPorPlaca(placa, encontrado);
+
+                rtbListado->Text = encontrado
+                    ? L"" + FormsStatus::ToManaged(v.toString())
+                    : L"No se encontro ningun vehiculo con esa placa.";
+                return;
+            }
 
             String^ codigoText = txtIDViajeBuscar->Text->Trim();
 
@@ -2421,5 +2501,81 @@ namespace LYNX {
         }
 
 
-    };
+    private: System::Void btnListVehiculos_Click(System::Object^ sender, System::EventArgs^ e) {
+        // deja todo invisible
+        lblOrdenarPor->Visible = false;
+        btnOrden1->Visible = false;
+        btnOrden2->Visible = false;
+        btnOrden3->Visible = false;
+        txtIDViajeBuscar->Visible = false;
+        btnBuscarDeListado->Visible = false;
+        btnMaximo->Visible = false;
+        btnMinimo->Visible = false;
+        txtPrecioMin->Visible = false;
+        txtPrecioMax->Visible = false;
+        btnBuscarRangoPrecio->Visible = false;
+        txtRatingMin->Visible = false;
+        txtRatingMax->Visible = false;
+        btnBuscarRangoRating->Visible = false;
+
+        listaActiva = 3;
+
+
+        // Activar vehiculo (negro)
+        btnListVehiculos->BackColor = System::Drawing::Color::FromArgb(0, 0, 0);
+        btnListVehiculos->ForeColor = System::Drawing::Color::White;
+        btnListVehiculos->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9, System::Drawing::FontStyle::Bold));
+        btnListVehiculos->FlatAppearance->BorderSize = 0;
+
+        // Desactivar los otros tres
+        btnListConductores->BackColor = System::Drawing::Color::FromArgb(245, 247, 252);
+        btnListConductores->ForeColor = System::Drawing::Color::FromArgb(39, 50, 120);
+        btnListConductores->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+        btnListViajes->BackColor = System::Drawing::Color::FromArgb(241, 245, 255);
+        btnListViajes->ForeColor = System::Drawing::Color::FromArgb(57, 107, 239);
+        btnListViajes->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+        btnListPasajeros->BackColor = System::Drawing::Color::FromArgb(235, 248, 238);
+        btnListPasajeros->ForeColor = System::Drawing::Color::FromArgb(33, 181, 109);
+        btnListPasajeros->Font = (gcnew System::Drawing::Font(L"Bahnschrift", 9));
+
+        placeholderTxtID = L"Ingresa Placa del Vehiculo...";
+        txtIDViajeBuscar->ForeColor = System::Drawing::Color::Gray;
+        txtIDViajeBuscar->Text = placeholderTxtID;
+
+        txtIDViajeBuscar->Visible = true;
+        txtIDViajeBuscar->BackColor = System::Drawing::Color::FromArgb(224, 224, 224);
+
+        btnBuscarDeListado->Visible = true;
+        btnBuscarDeListado->ForeColor = System::Drawing::SystemColors::ControlText;
+        btnBuscarDeListado->BackColor = System::Drawing::Color::FromArgb(224, 224, 224);
+
+        MostrarVehiculos(nullptr);
+    }
+           void MostrarVehiculos(String^ criterio)
+           {
+               if (authManager == nullptr) return;
+
+               rtbListado->Text = L"==============LISTA DE VEHICULOS==============";
+
+               int total = authManager->getVehicleTree()->getTotalVehiculos();
+               if (total == 0) {
+                   rtbListado->Text = L"Sin vehiculos registrados.\n";
+                   return;
+               }
+               vector<Vehicle> lista = authManager->getVehicleTree()->exportarOrdenado();
+
+               String^ texto = L"";
+               for (int i = 0; i < (int)lista.size(); i++) {
+                   Vehicle v = lista[i];
+                   texto += L"[" + (i + 1).ToString() + L"] " +
+                       FormsStatus::ToManaged(v.getPlate()) +
+                       L" | Marca: " + FormsStatus::ToManaged(v.getBrand()) +
+                       L" | Modelo: " + FormsStatus::ToManaged(v.getModel()) +
+                       L" | Color: " + FormsStatus::ToManaged(v.getColor()) +
+                       L" | Anio: " + v.getYear().ToString() + L"\n";
+               }
+
+               rtbListado->Text = texto;
+           }
+};
 }
