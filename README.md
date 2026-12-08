@@ -8,6 +8,7 @@
 
 [![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)](https://github.com/yeremyacuna/LYNX)
 [![Data Structures](https://img.shields.io/badge/Data_Structures-Algorithm-orange)](https://github.com/yeremyacuna/LYNX)
+[![Demo web](https://img.shields.io/badge/Demo-Web-green)](https://yeremyacuna.github.io/LYNX/)
 
 **Estructuras de Datos**
 
@@ -18,6 +19,8 @@
 ## Descripción
 
 **LYNX** es un sistema de gestión de viajes que implementa estructuras de datos fundamentales desde cero para administrar pasajeros, vehículos y rutas de manera eficiente, sin utilizar la Standard Template Library (STL).
+
+[Acceder a LYNX Web](https://yeremyacuna.github.io/LYNX/)
 
 ### Características principales
 
